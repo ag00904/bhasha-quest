@@ -1024,6 +1024,8 @@ function startDaily(){
 }
 let arrivedShown=false;
 function arrived(){
+  if(cloud.cfg&&!cloud.err&&!cloud.known){if((arrived.n=(arrived.n||0)+1)<25)setTimeout(arrived,400);return}
+  if(document.querySelector('.modal')||S)return;
   const d=getDaily();if(arrivedShown||!d||d.done)return;arrivedShown=true;
   const m=document.createElement('div');m.className='modal';
   m.innerHTML=`<div style="text-align:center"><div style="color:var(--r)">${IC.cal.replace('<svg','<svg width="72" height="72"')}</div><b style="font-size:22px;line-height:1.2">${esc(t('arrived'))}</b><p class="note" style="margin:0">${esc(t('arrivedP'))}</p><p style="margin:0;font-weight:700">${d.keys.length+(d.match?1:0)} ${esc(t('qs'))} · ${esc(t(d.lvl))}</p><button class="btn" id="dy">${esc(t('start'))}</button><button class="btn alt" id="dn">${esc(t('later'))}</button></div>`;
@@ -1048,6 +1050,22 @@ render();
    (firestore.rules) allow only that signed-in user to read/write/delete it.
    No email or name is written to the database. Cloud data is validated before use. */
 const FBV='13.5.1',FBB='https://www.gstatic.com/firebasejs/'+FBV+'/';
+/* first-visit sign-in prompt: asked once per browser; "Not now" is remembered until site data is cleared */
+const LP='bhashaquest.loginPrompt';let lpMem='';
+function loginPref(v){if(v!==undefined){lpMem=v;try{localStorage.setItem(LP,v)}catch(e){}}else{try{return localStorage.getItem(LP)||lpMem}catch(e){return lpMem}}}
+function askLogin(){
+  if(!cloud.ready||cloud.user||loginPref()||S||document.querySelector('.modal'))return;
+  const en=st.base==='en',m=document.createElement('div');m.className='modal';
+  m.innerHTML=`<div style="text-align:center"><b class="kn" style="display:grid;place-items:center;width:64px;height:64px;margin:auto;border-radius:18px;background:var(--r);color:#fff;font-size:38px;box-shadow:0 4px 0 var(--rd)">${esc(C.logo)}</b>
+   <b style="font-size:22px;line-height:1.2">${en?'Keep your progress safe':'अपनी प्रगति सुरक्षित रखें'}</b>
+   <p class="note" style="margin:0">${en?'Sign in with Google to save your progress and continue on any device. Only your learning progress is stored, privately.':'Google से साइन इन करें, ताकि प्रगति सेव रहे और किसी भी डिवाइस पर जारी रहे। सिर्फ़ आपकी प्रगति निजी रूप से सेव होती है।'}</p>
+   <button class="btn" id="lgY">${en?'Sign in with Google':'Google से साइन इन करें'}</button>
+   <button class="btn alt" id="lgN">${en?'Not now':'अभी नहीं'}</button>
+   <p class="note" style="margin:0">${en?'You can sign in any time from Profile.':'आप कभी भी प्रोफ़ाइल से साइन इन कर सकते हैं।'}</p></div>`;
+  document.body.appendChild(m);
+  m.querySelector('#lgN').onclick=()=>{loginPref('no');m.remove();arrived()};
+  m.querySelector('#lgY').onclick=()=>{m.remove();signIn().then(()=>{if(!cloud.user)setTimeout(arrived,300)})};
+}
 async function initCloud(){
   if(!cloud.cfg)return;
   try{
@@ -1057,8 +1075,8 @@ async function initCloud(){
     Object.assign(cloud,{auth,fs,A:auth.getAuth(a),db:fs.getFirestore(a),ready:true});
     await auth.setPersistence(cloud.A,auth.browserLocalPersistence).catch(()=>{});
     auth.getRedirectResult(cloud.A).catch(e=>toast(authMsg(e)));
-    auth.onAuthStateChanged(cloud.A,async u=>{cloud.user=u;cloud.status='';if(u)await pullMerge();if(tab==='me'&&!S)render()});
-  }catch(e){cloud.err=true}
+    auth.onAuthStateChanged(cloud.A,async u=>{const first=!cloud.known;cloud.user=u;cloud.known=true;cloud.status='';if(u){loginPref('yes');await pullMerge()}else if(first)askLogin();if(tab==='me'&&!S)render()});
+  }catch(e){cloud.err=true;cloud.known=true}
   if(tab==='me'&&!S)render();
 }
 function authMsg(e){const c=(e&&e.code)||'';return c==='auth/unauthorized-domain'?'This website is not on the sign-in allow list yet.':c==='auth/network-request-failed'?'No internet connection.':c==='auth/popup-closed-by-user'||c==='auth/cancelled-popup-request'?'Sign-in cancelled.':'Sign-in failed. Please try again.'}
