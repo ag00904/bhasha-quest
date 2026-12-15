@@ -685,7 +685,16 @@ function fx(type){
 const SS='speechSynthesis' in window;
 function voice(){if(!SS)return null;const v=speechSynthesis.getVoices();return v.find(x=>x.lang.toLowerCase().startsWith(C.code))||v.find(x=>/^hi/i.test(x.lang))||v.find(x=>/^en-IN/i.test(x.lang))||null}
 function voiceKind(){const v=voice();if(!SS)return 'none';if(!v)return speechSynthesis.getVoices().length?'en':'none';return v.lang.toLowerCase().startsWith(C.code)?'kn':/^hi/i.test(v.lang)?'hi':'en'}
+/* native-speaker recordings (audio/manifest.json, built from Lingua Libre); device voice is the fallback */
+let AUD={};const audEl=new Audio();audEl.preload='auto';
+fetch('audio/manifest.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).then(j=>{AUD=j||{}}).catch(()=>{});
+const hasRec=it=>!!(AUD[C.code]&&AUD[C.code][it.k]);
 function speak(it,slow){
+  const f=AUD[C.code]&&AUD[C.code][it.k];
+  if(f){try{if(SS)speechSynthesis.cancel();audEl.pause();audEl.src=f;audEl.playbackRate=slow?.75:1;const p=audEl.play();if(p)p.catch(()=>speakTTS(it,slow));return}catch(e){}}
+  speakTTS(it,slow);
+}
+function speakTTS(it,slow){
   if(!SS)return;try{speechSynthesis.cancel();const v=voice(),u=new SpeechSynthesisUtterance();const k=v?v.lang.slice(0,2).toLowerCase():'';
   if(k===C.code){u.text=it.sk||it.k;u.lang=v.lang}else if(k==='hi'){u.text=(it.sd||it.d).replace(/ऎ/g,'ए').replace(/ऒ/g,'ओ').replace(/ॆ/g,'े').replace(/ॊ/g,'ो').replace(/ळ/g,'ल').replace(/ऱ/g,'र');u.lang=v.lang}else{u.text=it.t;u.lang='en-IN'}
   if(v)u.voice=v;u.rate=slow?.6:.85;speechSynthesis.speak(u)}catch(e){}
@@ -796,7 +805,7 @@ function rMe(){
   <div class="row"><b>${esc(t('base'))}</b>${seg2('base',st.base,[['en','English'],['hi','Hindi']])}</div>
   <div class="row"><b>${esc(t('dgoal'))}</b>${seg2('goal',st.goal,[[10,'10'],[30,'30'],[50,'50']])}</div>
   <div class="row"><b>${esc(t('sound'))}</b>${seg2('snd',st.sound,[[true,t('on')]].concat([[false,t('off')]]))}</div>
-  <div class="row" style="flex-wrap:wrap"><div><b>${esc(t('voice'))}</b><div class="note">${esc(vk==='kn'?t('kannadaVoice'):vk==='hi'?t('hindiVoice'):vk==='en'?'English voice':t('noVoice'))}${vk!=='kn'?' · '+esc(t('voiceTip')):''}</div></div><button class="spk" data-a="test-voice" aria-label="Test voice">${IC.spk}</button></div>
+  <div class="row" style="flex-wrap:wrap"><div><b>${esc(t('voice'))}</b><div class="note" style="color:var(--ok);font-weight:700">${(()=>{const n=ALL.filter(hasRec).length;return n?`Native-speaker recordings: ${n} of ${ALL.length} items`:''})()}</div><div class="note">${ALL.filter(hasRec).length?'Other items use: ':''}${esc(vk==='kn'?t('kannadaVoice'):vk==='hi'?t('hindiVoice'):vk==='en'?'English voice':t('noVoice'))}${vk!=='kn'?' · '+esc(t('voiceTip')):''}</div></div><button class="spk" data-a="test-voice" aria-label="Test voice">${IC.spk}</button></div>
   <h3 style="margin:22px 0 4px">${esc(t('course'))}</h3><div class="langs">${Object.values(COURSES).map(c=>`<button data-a="course" data-v="${c.code}" style="display:flex;justify-content:space-between;align-items:center;border:2px solid ${c.code===st.course?'var(--ok)':'var(--line)'};border-radius:14px;padding:8px 14px;background:${c.code===st.course?'var(--okbg)':'var(--bg)'};min-height:48px"><b>${c.name}</b><span>${coursePct(c.code)}%</span></button>`).join('')}
   ${['Tamil','Malayalam','Marathi'].map(a=>`<div><span>${a}</span><span class="note">${esc(t('soon'))}</span></div>`).join('')}</div>
   ${accountHTML()}<button class="btn alt" style="margin-top:22px" data-a="reset">${esc(t('reset'))}</button></div>`;}

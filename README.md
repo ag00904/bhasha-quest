@@ -16,6 +16,8 @@ A Duolingo-style game for learning **Kannada (ಕನ್ನಡ)** and **Telugu (�
 Progress is always saved in your browser's localStorage. Optional **Sign in with Google** (Firebase) syncs it across devices, with owner-only database rules. See [SETUP-LOGIN.md](SETUP-LOGIN.md) for setup and the security model.
 
 ## Audio
+Where available, the app plays **native-speaker recordings** from Lingua Libre / Wikimedia Commons (see [audio/CREDITS.md](audio/CREDITS.md), CC BY-SA 4.0). These are built by `.github/workflows/audio-build.yml`, and coverage is listed in [audio/COVERAGE.md](audio/COVERAGE.md). Items without a recording fall back to the device voice.
+
 The app uses your device's text-to-speech. If a Kannada voice is installed it uses that. Otherwise it uses a Hindi voice to read the Devanagari spelling. On Android you can install Google Text-to-speech and add Kannada.
 
 ## Run
