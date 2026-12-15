@@ -13,4 +13,4 @@ window.BQ_FIREBASE = {
 };
 // Optional but recommended: reCAPTCHA Enterprise (Fraud Defense) site key for Firebase App Check.
 // It's a public key. Enterprise keys have no secret in the app or the Firebase console.
-window.BQ_APPCHECK_SITE_KEY = '';
+window.BQ_APPCHECK_SITE_KEY = '6LeQVEguAAAAACkVWKqVlmSDsTGvWznRqBiAtCBA';
