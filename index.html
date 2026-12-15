@@ -1074,8 +1074,9 @@ function schedulePush(){if(!cloud.user)return;clearTimeout(cloud.tm);cloud.tm=se
 async function pushNow(){
   if(!cloud.user)return;
   try{const body=JSON.stringify(exportState());if(body.length>190000)return;
+    if(body===cloud.last){if(!cloud.status)cloud.status=new Date().toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'});return}
     await cloud.fs.setDoc(userDoc(),{v:1,progress:body,updatedAt:cloud.fs.serverTimestamp()});
-    cloud.status=new Date().toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'});if(tab==='me'&&!S){const e=document.getElementById('syncSt');if(e)e.textContent=syncText()}}
+    cloud.last=body;cloud.status=new Date().toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'});if(tab==='me'&&!S){const e=document.getElementById('syncSt');if(e)e.textContent=syncText()}}
   catch(e){cloud.status='error'}
 }
 /* strict validation of anything read from the cloud */
@@ -1109,7 +1110,7 @@ async function pullMerge(){
   try{
     const snap=await cloud.fs.getDoc(userDoc());
     if(snap.exists()){
-      let r={};try{r=obj(JSON.parse(snap.data().progress))}catch(e){}
+      let r={};try{r=obj(JSON.parse(snap.data().progress))}catch(e){}cloud.last=snap.data().progress;
       save0();
       for(const code in COURSES){const local=cleanCourse(code,st.cs[code]),remote=cleanCourse(code,obj(r.cs)[code]);st.cs[code]=mergeCourse(local,remote)}
       st.xp=Math.max(st.xp,num(r.xp));const rl=str(r.last);if(rl>st.last){st.streak=num(r.streak);st.last=rl}
