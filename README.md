@@ -13,7 +13,7 @@ A Duolingo-style game for learning **Kannada (ಕನ್ನಡ)** and **Telugu (�
 - A script chart where each letter is coloured by how well you know it
 - Base language switch: English or हिंदी (Hindi mode shows pronunciation in Devanagari)
 
-Progress is saved in your browser's localStorage.
+Progress is always saved in your browser's localStorage. Optional **Sign in with Google** (Firebase) syncs it across devices, with owner-only database rules. See [SETUP-LOGIN.md](SETUP-LOGIN.md) for setup and the security model.
 
 ## Audio
 The app uses your device's text-to-speech. If a Kannada voice is installed it uses that. Otherwise it uses a Hindi voice to read the Devanagari spelling. On Android you can install Google Text-to-speech and add Kannada.

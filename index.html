@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Bhasha Quest</title>
 <meta name="claude:search" content="A game-style language learning app for Kannada and Telugu, taught from English or Hindi, in the spirit of Duolingo. Learners move along a winding level map from vowels and consonants to vowel signs, words and real sentences, with learn cards, quizzes, matching, word building, listening, unit tests, hearts, XP, streaks and a timed speed round. Bright yellow and red theme with chunky rounded buttons and a Kannada script chart.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.gstatic.com https://apis.google.com https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://*.googleapis.com https://*.firebaseapp.com https://www.google.com; frame-src https://*.firebaseapp.com https://accounts.google.com https://apis.google.com https://www.google.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<script src="firebase-config.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Baloo+Tamma+2:wght@500;600;700;800&family=Baloo+Tammudu+2:wght@500;600;700;800&display=swap" rel="stylesheet">
@@ -631,7 +634,8 @@ let st=fresh();
 try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s)st=Object.assign(fresh(),s)}catch(e){}
 if(!st.cs||!Object.keys(st.cs).length)st.cs={kn:pickC()};
 Object.assign(st,freshC(),st.cs[st.course]||{});loadCourse(st.course);
-const save=()=>{st.cs[st.course]=pickC();try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const cloud={cfg:window.BQ_FIREBASE&&window.BQ_FIREBASE.apiKey?window.BQ_FIREBASE:null,ready:false,user:null,status:'',busy:false};
+const save=()=>{st.cs[st.course]=pickC();try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}if(typeof schedulePush==='function')schedulePush()};
 const t=k=>{const v=T[st.base][k],L=st.base==='en'?C.name:C.hname,f=x=>typeof x==='string'?x.replace(/\{L\}/g,L):x;return Array.isArray(v)?v.map(f):f(v)};
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -731,6 +735,9 @@ $('#view').addEventListener('click',e=>{
   else if(a==='speed')startSpeed();
   else if(a==='daily')startDaily();
   else if(a==='course')switchCourse(b.dataset.v);
+  else if(a==='signin')signIn();
+  else if(a==='signout')signOut();
+  else if(a==='delacct')confirmDelete();
   else if(a==='base'){st.base=b.dataset.v;save();render()}
   else if(a==='goal'){st.goal=+b.dataset.v;save();render()}
   else if(a==='snd'){st.sound=!st.sound;save();render()}
@@ -775,7 +782,7 @@ function rMe(){
   <div class="row" style="flex-wrap:wrap"><div><b>${esc(t('voice'))}</b><div class="note">${esc(vk==='kn'?t('kannadaVoice'):vk==='hi'?t('hindiVoice'):vk==='en'?'English voice':t('noVoice'))}${vk!=='kn'?' · '+esc(t('voiceTip')):''}</div></div><button class="spk" data-a="test-voice" aria-label="Test voice">${IC.spk}</button></div>
   <h3 style="margin:22px 0 4px">${esc(t('course'))}</h3><div class="langs">${Object.values(COURSES).map(c=>`<button data-a="course" data-v="${c.code}" style="display:flex;justify-content:space-between;align-items:center;border:2px solid ${c.code===st.course?'var(--ok)':'var(--line)'};border-radius:14px;padding:8px 14px;background:${c.code===st.course?'var(--okbg)':'var(--bg)'};min-height:48px"><b>${c.name} <span class="kn">${esc(c.native)}</span></b><span>${coursePct(c.code)}%</span></button>`).join('')}
   ${[['Tamil','தமிழ்'],['Malayalam','മലയാളം'],['Marathi','मराठी']].map(([a,b])=>`<div><span>${a} ${b}</span><span class="note">${esc(t('soon'))}</span></div>`).join('')}</div>
-  <button class="btn alt" style="margin-top:22px" data-a="reset">${esc(t('reset'))}</button></div>`;}
+  ${accountHTML()}<button class="btn alt" style="margin-top:22px" data-a="reset">${esc(t('reset'))}</button></div>`;}
 function confirmReset(){
   const m=document.createElement('div');m.className='modal';m.innerHTML=`<div><b style="font-size:19px">${esc(t('resetQ'))}</b><button class="btn red" id="ry">${esc(t('yes'))}</button><button class="btn alt" id="rn">${esc(t('cancel'))}</button></div>`;
   document.body.appendChild(m);m.querySelector('#rn').onclick=()=>m.remove();m.querySelector('#ry').onclick=()=>{Object.assign(st,freshC());save();m.remove();render()};
@@ -1036,6 +1043,106 @@ $('#hCourse').onclick=()=>{
 };
 
 render();
+/* ---------- optional Google sign-in + cloud sync (Firebase) ----------
+   Security model: each user's progress lives in users/{uid}; Firestore rules
+   (firestore.rules) allow only that signed-in user to read/write/delete it.
+   No email or name is written to the database. Cloud data is validated before use. */
+const FBV='10.12.2',FBB='https://www.gstatic.com/firebasejs/'+FBV+'/';
+async function initCloud(){
+  if(!cloud.cfg)return;
+  try{
+    const [app,auth,fs]=await Promise.all([import(FBB+'firebase-app.js'),import(FBB+'firebase-auth.js'),import(FBB+'firebase-firestore.js')]);
+    const a=app.initializeApp(cloud.cfg);
+    if(window.BQ_APPCHECK_SITE_KEY){const ac=await import(FBB+'firebase-app-check.js');ac.initializeAppCheck(a,{provider:new ac.ReCaptchaV3Provider(window.BQ_APPCHECK_SITE_KEY),isTokenAutoRefreshEnabled:true})}
+    Object.assign(cloud,{auth,fs,A:auth.getAuth(a),db:fs.getFirestore(a),ready:true});
+    await auth.setPersistence(cloud.A,auth.browserLocalPersistence).catch(()=>{});
+    auth.getRedirectResult(cloud.A).catch(e=>toast(authMsg(e)));
+    auth.onAuthStateChanged(cloud.A,async u=>{cloud.user=u;cloud.status='';if(u)await pullMerge();if(tab==='me'&&!S)render()});
+  }catch(e){cloud.err=true}
+  if(tab==='me'&&!S)render();
+}
+function authMsg(e){const c=(e&&e.code)||'';return c==='auth/unauthorized-domain'?'This website is not on the sign-in allow list yet.':c==='auth/network-request-failed'?'No internet connection.':c==='auth/popup-closed-by-user'||c==='auth/cancelled-popup-request'?'Sign-in cancelled.':'Sign-in failed. Please try again.'}
+async function signIn(){
+  if(!cloud.ready)return;const {auth}=cloud,p=new auth.GoogleAuthProvider();p.setCustomParameters({prompt:'select_account'});
+  try{await auth.signInWithPopup(cloud.A,p)}catch(e){if(e.code==='auth/popup-blocked'||e.code==='auth/operation-not-supported-in-this-environment')await auth.signInWithRedirect(cloud.A,p).catch(x=>toast(authMsg(x)));else toast(authMsg(e))}
+}
+async function signOut(){if(!cloud.ready)return;clearTimeout(cloud.tm);await pushNow();await cloud.auth.signOut(cloud.A);toast(st.base==='en'?'Signed out. Progress stays on this device.':'साइन आउट। प्रगति इस डिवाइस पर रहेगी।')}
+const userDoc=()=>cloud.fs.doc(cloud.db,'users',cloud.user.uid);
+function exportState(){save0();const o={};['base','xp','streak','last','day','dxp','goal','sound','course'].forEach(k=>o[k]=st[k]);o.cs=st.cs;return o}
+function save0(){st.cs[st.course]=pickC();try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
+function schedulePush(){if(!cloud.user)return;clearTimeout(cloud.tm);cloud.tm=setTimeout(pushNow,1500)}
+async function pushNow(){
+  if(!cloud.user)return;
+  try{const body=JSON.stringify(exportState());if(body.length>190000)return;
+    await cloud.fs.setDoc(userDoc(),{v:1,progress:body,updatedAt:cloud.fs.serverTimestamp()});
+    cloud.status=new Date().toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'});if(tab==='me'&&!S){const e=document.getElementById('syncSt');if(e)e.textContent=syncText()}}
+  catch(e){cloud.status='error'}
+}
+/* strict validation of anything read from the cloud */
+const num=(v,d=0)=>Number.isFinite(v)&&v>=0&&v<1e9?Math.floor(v):d;
+const str=(v,d='')=>typeof v==='string'&&v.length<40?v:d;
+const obj=v=>v&&typeof v==='object'&&!Array.isArray(v)?v:{};
+function cleanCourse(code,c){
+  c=obj(c);const keys=new Set();COURSES[code].units.forEach(u=>u.ls.forEach(l=>l.forEach(it=>keys.add(it.k))));
+  const o=freshC();
+  for(const k in obj(c.done))if(/^\d{1,2}-\d{1,2}$/.test(k)&&c.done[k])o.done[k]=1;
+  for(const k in obj(c.tests))if(/^\d{1,2}$/.test(k))o.tests[k]=Math.min(100,num(c.tests[k]));
+  for(const k in obj(c.str))if(keys.has(k)){const r=obj(c.str[k]);o.str[k]={s:Math.min(5,num(r.s)),c:num(r.c),w:num(r.w),t:num(r.t,0)}}
+  o.bestSpeed=Math.min(999,num(c.bestSpeed));o.dstreak=num(c.dstreak);o.dlast=str(c.dlast);
+  for(const k in obj(c.dhist))if(/^\d{4}-\d{2}-\d{2}$/.test(k))o.dhist[k]=Math.min(100,num(c.dhist[k]));
+  const d=obj(c.daily);if(/^\d{4}-\d{2}-\d{2}$/.test(d.date||'')&&Array.isArray(d.keys)&&Array.isArray(d.types)){
+    const ks=d.keys.filter(k=>keys.has(k)).slice(0,20),ty=d.types.slice(0,ks.length).map(x=>['k2m','m2k','listen','build','sen'].includes(x)?x:'k2m');
+    if(ks.length)o.daily={date:d.date,keys:ks,types:ty,match:!!d.match,lvl:['easy','mid','hard'].includes(d.lvl)?d.lvl:'mid',acc:Math.min(100,num(d.acc)),done:!!d.done,score:Math.min(100,num(d.score))}}
+  return o;
+}
+function mergeCourse(a,b){
+  const o=freshC();o.done={...b.done,...a.done};
+  for(const k of new Set([...Object.keys(a.tests),...Object.keys(b.tests)]))o.tests[k]=Math.max(a.tests[k]||0,b.tests[k]||0);
+  o.str={...b.str};for(const k in a.str)if(!o.str[k]||(a.str[k].t||0)>=(o.str[k].t||0))o.str[k]=a.str[k];
+  o.bestSpeed=Math.max(a.bestSpeed,b.bestSpeed);o.dhist={...b.dhist,...a.dhist};
+  const [x,y]=a.dlast>=b.dlast?[a,b]:[b,a];o.dstreak=x.dstreak;o.dlast=x.dlast;
+  const da=a.daily,db=b.daily;o.daily=!da?db:!db?da:da.date!==db.date?(da.date>db.date?da:db):(db.done&&!da.done?db:da);
+  return o;
+}
+async function pullMerge(){
+  if(!cloud.user)return;cloud.busy=true;
+  try{
+    const snap=await cloud.fs.getDoc(userDoc());
+    if(snap.exists()){
+      let r={};try{r=obj(JSON.parse(snap.data().progress))}catch(e){}
+      save0();
+      for(const code in COURSES){const local=cleanCourse(code,st.cs[code]),remote=cleanCourse(code,obj(r.cs)[code]);st.cs[code]=mergeCourse(local,remote)}
+      st.xp=Math.max(st.xp,num(r.xp));const rl=str(r.last);if(rl>st.last){st.streak=num(r.streak);st.last=rl}
+      const rd=str(r.day);if(rd>st.day){st.day=rd;st.dxp=num(r.dxp)}else if(rd===st.day)st.dxp=Math.max(st.dxp,num(r.dxp));
+      Object.assign(st,freshC(),st.cs[st.course]);
+    }
+    save0();await pushNow();cloud.busy=false;if(!S)render();
+  }catch(e){cloud.busy=false;cloud.status='error'}
+}
+function syncText(){const en=st.base==='en';return cloud.status==='error'?(en?'Sync problem, will retry':'सिंक में दिक्कत, फिर कोशिश होगी'):cloud.busy?(en?'Syncing…':'सिंक हो रहा है…'):cloud.status?(en?'Synced at ':'सिंक हुआ ')+cloud.status:(en?'Synced':'सिंक हुआ')}
+function accountHTML(){
+  if(!cloud.cfg)return '';const en=st.base==='en';
+  let h=`<h3 style="margin:22px 0 4px">${en?'Account and sync':'खाता और सिंक'}</h3>`;
+  if(!cloud.ready)return h+`<p class="note">${cloud.err?(en?'Sign-in could not load. Progress is still saved on this device.':'साइन-इन लोड नहीं हुआ। प्रगति इस डिवाइस पर सेव है।'):(en?'Loading sign-in…':'साइन-इन लोड हो रहा है…')}</p>`;
+  if(!cloud.user)return h+`<p class="note" style="margin:0 0 10px">${en?'Optional. Without signing in, progress is saved only in this browser. Sign in to keep it safe and use it on any device.':'वैकल्पिक। साइन इन के बिना प्रगति सिर्फ़ इस ब्राउज़र में रहती है। हर डिवाइस पर इस्तेमाल के लिए साइन इन करें।'}</p>
+    <button class="btn alt" data-a="signin" style="display:flex;align-items:center;justify-content:center;gap:10px"><svg width="22" height="22" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>${en?'Sign in with Google':'Google से साइन इन करें'}</button>`;
+  const u=cloud.user;
+  return h+`<div class="row" style="border:0;padding-top:4px"><div><b>${esc(u.displayName||'')}</b><div class="note">${esc(u.email||'')}</div><div class="note" id="syncSt" style="color:var(--ok);font-weight:700">${esc(syncText())}</div></div></div>
+   <p class="note" style="margin:0 0 10px">${en?'Only your learning progress is stored, in a private record that only your account can open.':'सिर्फ़ आपकी सीखने की प्रगति सेव होती है, एक निजी रिकॉर्ड में जिसे सिर्फ़ आपका खाता खोल सकता है।'}</p>
+   <button class="btn alt" data-a="signout">${en?'Sign out':'साइन आउट'}</button>
+   <button class="btn alt" data-a="delacct" style="margin-top:10px;color:var(--r)">${en?'Delete my cloud data and account':'मेरा क्लाउड डेटा और खाता मिटाएँ'}</button>`;
+}
+function confirmDelete(){
+  const en=st.base==='en',m=document.createElement('div');m.className='modal';
+  m.innerHTML=`<div><b style="font-size:19px">${en?'Delete your cloud data and sign-in account?':'क्लाउड डेटा और खाता मिटा दें?'}</b><p class="note" style="margin:0">${en?'This permanently removes your saved progress from the server and deletes your Bhasha Quest sign-in. Progress on this device stays. This cannot be undone.':'यह सर्वर से आपकी प्रगति और साइन-इन खाता हमेशा के लिए मिटा देगा। इस डिवाइस की प्रगति रहेगी। यह वापस नहीं होगा।'}</p><button class="btn red" id="dy">${en?'Delete permanently':'हमेशा के लिए मिटाएँ'}</button><button class="btn alt" id="dn">${esc(t('cancel'))}</button></div>`;
+  document.body.appendChild(m);m.querySelector('#dn').onclick=()=>m.remove();
+  m.querySelector('#dy').onclick=async()=>{m.remove();clearTimeout(cloud.tm);const {auth,fs}=cloud,u=cloud.user;
+    try{await fs.deleteDoc(userDoc())}catch(e){return toast(en?'Could not delete. Check your connection.':'मिटा नहीं सके। इंटरनेट जाँचें।')}
+    try{await auth.deleteUser(u)}catch(e){if(e.code==='auth/requires-recent-login'){try{await auth.reauthenticateWithPopup(u,new auth.GoogleAuthProvider());await fs.deleteDoc(userDoc()).catch(()=>{});await auth.deleteUser(u)}catch(x){return toast(en?'Please sign in again to finish deleting.':'मिटाने के लिए फिर से साइन इन करें।')}}else return toast(en?'Could not delete the account.':'खाता नहीं मिटा।')}
+    cloud.user=null;toast(en?'Your cloud data and account are deleted.':'क्लाउड डेटा और खाता मिट गया।');render()};
+}
+initCloud();
+document.addEventListener('visibilitychange',()=>{if(cloud.user){if(document.hidden){clearTimeout(cloud.tm);pushNow()}else if(!S)pullMerge()}});
 setTimeout(arrived,500);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&st.daily&&st.daily.date!==today()){arrivedShown=false;if(!S){render();arrived()}}});
 }
