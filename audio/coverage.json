@@ -1,0 +1,4498 @@
+{
+ "kn": [
+  {
+   "k": "ಅ",
+   "t": "a",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [],
+   "corpus_hits": 3,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಆ",
+   "t": "aa",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [],
+   "corpus_hits": 56,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಇ",
+   "t": "i",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [],
+   "corpus_hits": 2,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಈ",
+   "t": "ii",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [],
+   "corpus_hits": 535,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಉ",
+   "t": "u",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಊ",
+   "t": "uu",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಋ",
+   "t": "ru",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಎ",
+   "t": "e",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [
+    "File:LL-Q33673 (kan)-Shilpa Bhat N H-ಎ.wav",
+    "File:LL-Q33673 (kan)-Ashoka KG-ಎ.wav",
+    "File:LL-Q33673 (kan)-Shruthi D S-ಎ.wav"
+   ],
+   "corpus_hits": 2,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಏ",
+   "t": "ee",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಐ",
+   "t": "ai",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [],
+   "corpus_hits": 5,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಒ",
+   "t": "o",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [],
+   "corpus_hits": 1,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಓ",
+   "t": "oo",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಔ",
+   "t": "au",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಅಂ",
+   "t": "am",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [],
+   "corpus_hits": 1,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಅಃ",
+   "t": "ah",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಕ",
+   "t": "ka",
+   "kind": "let",
+   "unit": "Consonants 1",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಖ",
+   "t": "kha",
+   "kind": "let",
+   "unit": "Consonants 1",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಗ",
+   "t": "ga",
+   "kind": "let",
+   "unit": "Consonants 1",
+   "commons": [],
+   "corpus_hits": 1,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಘ",
+   "t": "gha",
+   "kind": "let",
+   "unit": "Consonants 1",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಙ",
+   "t": "nga",
+   "kind": "let",
+   "unit": "Consonants 1",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಚ",
+   "t": "cha",
+   "kind": "let",
+   "unit": "Consonants 1",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಛ",
+   "t": "chha",
+   "kind": "let",
+   "unit": "Consonants 1",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಜ",
+   "t": "ja",
+   "kind": "let",
+   "unit": "Consonants 1",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಝ",
+   "t": "jha",
+   "kind": "let",
+   "unit": "Consonants 1",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಞ",
+   "t": "nya",
+   "kind": "let",
+   "unit": "Consonants 1",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಟ",
+   "t": "Ta",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಠ",
+   "t": "Tha",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಡ",
+   "t": "Da",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಢ",
+   "t": "Dha",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಣ",
+   "t": "Na",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ತ",
+   "t": "ta",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಥ",
+   "t": "tha",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ದ",
+   "t": "da",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [],
+   "corpus_hits": 11,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಧ",
+   "t": "dha",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ನ",
+   "t": "na",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [],
+   "corpus_hits": 39,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಪ",
+   "t": "pa",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಫ",
+   "t": "pha",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಬ",
+   "t": "ba",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಭ",
+   "t": "bha",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಮ",
+   "t": "ma",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಯ",
+   "t": "ya",
+   "kind": "let",
+   "unit": "Consonants 3",
+   "commons": [],
+   "corpus_hits": 7,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ರ",
+   "t": "ra",
+   "kind": "let",
+   "unit": "Consonants 3",
+   "commons": [],
+   "corpus_hits": 39,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಲ",
+   "t": "la",
+   "kind": "let",
+   "unit": "Consonants 3",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ವ",
+   "t": "va",
+   "kind": "let",
+   "unit": "Consonants 3",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಶ",
+   "t": "sha",
+   "kind": "let",
+   "unit": "Consonants 3",
+   "commons": [],
+   "corpus_hits": 2,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಷ",
+   "t": "Sha",
+   "kind": "let",
+   "unit": "Consonants 3",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಸ",
+   "t": "sa",
+   "kind": "let",
+   "unit": "Consonants 3",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಹ",
+   "t": "ha",
+   "kind": "let",
+   "unit": "Consonants 3",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಳ",
+   "t": "La",
+   "kind": "let",
+   "unit": "Consonants 3",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಕಾ",
+   "t": "kaa",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಕಿ",
+   "t": "ki",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಕೀ",
+   "t": "kii",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಕು",
+   "t": "ku",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಕೂ",
+   "t": "kuu",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಕೃ",
+   "t": "kru",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಕೆ",
+   "t": "ke",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [],
+   "corpus_hits": 1,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಕೇ",
+   "t": "kee",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಕೈ",
+   "t": "kai",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ಕೈ.wav"
+   ],
+   "corpus_hits": 2,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಕೊ",
+   "t": "ko",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಕೋ",
+   "t": "koo",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಕೌ",
+   "t": "kau",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಕಂ",
+   "t": "kam",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಕಃ",
+   "t": "kah",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಮಾ",
+   "t": "maa",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ನೀ",
+   "t": "nii",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ರು",
+   "t": "ru",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಬೆ",
+   "t": "be",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ತೋ",
+   "t": "too",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಹೂ",
+   "t": "huu",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ಹೂ.wav"
+   ],
+   "corpus_hits": 10,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಪೈ",
+   "t": "pai",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಗಿ",
+   "t": "gi",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ದೊ",
+   "t": "do",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಲೀ",
+   "t": "lii",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [],
+   "corpus_hits": 1,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ವೇ",
+   "t": "vee",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಸೌ",
+   "t": "sau",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಕ್ಕ",
+   "t": "kka",
+   "kind": "let",
+   "unit": "Double letters",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ತ್ತ",
+   "t": "tta",
+   "kind": "let",
+   "unit": "Double letters",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ನ್ನ",
+   "t": "nna",
+   "kind": "let",
+   "unit": "Double letters",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಮ್ಮ",
+   "t": "mma",
+   "kind": "let",
+   "unit": "Double letters",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಪ್ಪ",
+   "t": "ppa",
+   "kind": "let",
+   "unit": "Double letters",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಲ್ಲ",
+   "t": "lla",
+   "kind": "let",
+   "unit": "Double letters",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಣ್ಣ",
+   "t": "NNa",
+   "kind": "let",
+   "unit": "Double letters",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಸ್ವ",
+   "t": "swa",
+   "kind": "let",
+   "unit": "Double letters",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ನ್ಯ",
+   "t": "nya",
+   "kind": "let",
+   "unit": "Double letters",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಸ್ಕ",
+   "t": "ska",
+   "kind": "let",
+   "unit": "Double letters",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಕ್ಷ",
+   "t": "ksha",
+   "kind": "let",
+   "unit": "Double letters",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಲ್ಕ",
+   "t": "lka",
+   "kind": "let",
+   "unit": "Double letters",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ನಮಸ್ಕಾರ",
+   "t": "namaskaara",
+   "kind": "word",
+   "unit": "Greetings",
+   "commons": [
+    "File:LL-Q33673 (kan)-Ashoka KG-ನಮಸ್ಕಾರ.wav",
+    "File:LL-Q33673 (kan)-Yakshitha-ನಮಸ್ಕಾರ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಹೌದು",
+   "t": "houdu",
+   "kind": "word",
+   "unit": "Greetings",
+   "commons": [
+    "File:LL-Q33673 (kan)-Ashoka KG-ಹೌದು.wav",
+    "File:LL-Q33673 (kan)-Shruthi D S-ಹೌದು.wav",
+    "File:LL-Q33673 (kan)-Shilpa Bhat N H-ಹೌದು.wav"
+   ],
+   "corpus_hits": 2,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಇಲ್ಲ",
+   "t": "illa",
+   "kind": "word",
+   "unit": "Greetings",
+   "commons": [
+    "File:LL-Q33673 (kan)-Shilpa Bhat N H-ಇಲ್ಲ.wav",
+    "File:LL-Q33673 (kan)-Shruthi D S-ಇಲ್ಲ.wav",
+    "File:LL-Q33673 (kan)-Ashoka KG-ಇಲ್ಲ.wav"
+   ],
+   "corpus_hits": 4,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಸರಿ",
+   "t": "sari",
+   "kind": "word",
+   "unit": "Greetings",
+   "commons": [
+    "File:LL-Q33673 (kan)-Shilpa Bhat N H-ಸರಿ.wav",
+    "File:LL-Q33673 (kan)-Shruthi D S-ಸರಿ.wav",
+    "File:LL-Q33673 (kan)-Ashoka KG-ಸರಿ.wav"
+   ],
+   "corpus_hits": 3,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಧನ್ಯವಾದಗಳು",
+   "t": "dhanyavaadagaLu",
+   "kind": "word",
+   "unit": "Greetings",
+   "commons": [
+    "File:LL-Q33673 (kan)-Ashoka KG-ಧನ್ಯವಾದಗಳು.wav",
+    "File:LL-Q33673 (kan)-Shilpa Bhat N H-ಧನ್ಯವಾದಗಳು.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಕ್ಷಮಿಸಿ",
+   "t": "kshamisi",
+   "kind": "word",
+   "unit": "Greetings",
+   "commons": [
+    "File:LL-Q33673 (kan)-Shilpa Bhat N H-ಕ್ಷಮಿಸಿ.wav",
+    "File:LL-Q33673 (kan)-Ashoka KG-ಕ್ಷಮಿಸಿ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಹೇಗಿದ್ದೀರಾ?",
+   "t": "hEgiddeeraa?",
+   "kind": "word",
+   "unit": "Greetings",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ನಾನು ಚೆನ್ನಾಗಿದ್ದೀನಿ",
+   "t": "naanu chennaagiddeeni",
+   "kind": "word",
+   "unit": "Greetings",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ನಿಮ್ಮ ಹೆಸರು ಏನು?",
+   "t": "nimma hesaru Enu?",
+   "kind": "word",
+   "unit": "Greetings",
+   "commons": [],
+   "corpus_hits": 999,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ನನ್ನ ಹೆಸರು",
+   "t": "nanna hesaru",
+   "kind": "word",
+   "unit": "Greetings",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಹೋಗಿ ಬನ್ನಿ",
+   "t": "hOgi banni",
+   "kind": "word",
+   "unit": "Greetings",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಗೊತ್ತಿಲ್ಲ",
+   "t": "gottilla",
+   "kind": "word",
+   "unit": "Greetings",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "೦",
+   "t": "0",
+   "kind": "let",
+   "unit": "Kannada digits",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "೧",
+   "t": "1",
+   "kind": "let",
+   "unit": "Kannada digits",
+   "commons": [],
+   "corpus_hits": 1,
+   "sentence_exact": 0
+  },
+  {
+   "k": "೨",
+   "t": "2",
+   "kind": "let",
+   "unit": "Kannada digits",
+   "commons": [],
+   "corpus_hits": 1,
+   "sentence_exact": 0
+  },
+  {
+   "k": "೩",
+   "t": "3",
+   "kind": "let",
+   "unit": "Kannada digits",
+   "commons": [],
+   "corpus_hits": 1,
+   "sentence_exact": 0
+  },
+  {
+   "k": "೪",
+   "t": "4",
+   "kind": "let",
+   "unit": "Kannada digits",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "೫",
+   "t": "5",
+   "kind": "let",
+   "unit": "Kannada digits",
+   "commons": [],
+   "corpus_hits": 1,
+   "sentence_exact": 0
+  },
+  {
+   "k": "೬",
+   "t": "6",
+   "kind": "let",
+   "unit": "Kannada digits",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "೭",
+   "t": "7",
+   "kind": "let",
+   "unit": "Kannada digits",
+   "commons": [],
+   "corpus_hits": 1,
+   "sentence_exact": 0
+  },
+  {
+   "k": "೮",
+   "t": "8",
+   "kind": "let",
+   "unit": "Kannada digits",
+   "commons": [],
+   "corpus_hits": 1,
+   "sentence_exact": 0
+  },
+  {
+   "k": "೯",
+   "t": "9",
+   "kind": "let",
+   "unit": "Kannada digits",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಒಂದು",
+   "t": "ondu",
+   "kind": "word",
+   "unit": "Counting 1–10",
+   "commons": [
+    "File:LL-Q33673 (kan)-Ashoka KG-ಒಂದು.wav",
+    "File:LL-Q33673 (kan)-Shruthi D S-ಒಂದು.wav",
+    "File:LL-Q33673 (kan)-Shilpa Bhat N H-ಒಂದು.wav"
+   ],
+   "corpus_hits": 283,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಎರಡು",
+   "t": "eraDu",
+   "kind": "word",
+   "unit": "Counting 1–10",
+   "commons": [
+    "File:LL-Q33673 (kan)-Shilpa Bhat N H-ಎರಡು.wav",
+    "File:LL-Q33673 (kan)-Ashoka KG-ಎರಡು.wav"
+   ],
+   "corpus_hits": 121,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಮೂರು",
+   "t": "mooru",
+   "kind": "word",
+   "unit": "Counting 1–10",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ಮೂರು.wav"
+   ],
+   "corpus_hits": 44,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ನಾಲ್ಕು",
+   "t": "naalku",
+   "kind": "word",
+   "unit": "Counting 1–10",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ನಾಲ್ಕು.wav"
+   ],
+   "corpus_hits": 23,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಐದು",
+   "t": "aidu",
+   "kind": "word",
+   "unit": "Counting 1–10",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ಐದು.wav"
+   ],
+   "corpus_hits": 10,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಆರು",
+   "t": "aaru",
+   "kind": "word",
+   "unit": "Counting 1–10",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ಆರು.wav"
+   ],
+   "corpus_hits": 6,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಏಳು",
+   "t": "eeLu",
+   "kind": "word",
+   "unit": "Counting 1–10",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ಏಳು.wav"
+   ],
+   "corpus_hits": 2,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಎಂಟು",
+   "t": "enTu",
+   "kind": "word",
+   "unit": "Counting 1–10",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ಎಂಟು.wav"
+   ],
+   "corpus_hits": 5,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಒಂಬತ್ತು",
+   "t": "ombattu",
+   "kind": "word",
+   "unit": "Counting 1–10",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ಒಂಬತ್ತು.wav"
+   ],
+   "corpus_hits": 5,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಹತ್ತು",
+   "t": "hattu",
+   "kind": "word",
+   "unit": "Counting 1–10",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ಹತ್ತು.wav"
+   ],
+   "corpus_hits": 5,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ನಾನು",
+   "t": "naanu",
+   "kind": "word",
+   "unit": "Me and you",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ನಾನು.wav",
+    "File:LL-Q33673 (kan)-Shruthi D S-ನಾನು.wav",
+    "File:LL-Q33673 (kan)-Shilpa Bhat N H-ನಾನು.wav",
+    "File:LL-Q33673 (kan)-Ashoka KG-ನಾನು.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ನೀನು",
+   "t": "neenu",
+   "kind": "word",
+   "unit": "Me and you",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ನೀನು.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ನೀವು",
+   "t": "neevu",
+   "kind": "word",
+   "unit": "Me and you",
+   "commons": [
+    "File:LL-Q33673 (kan)-Ashoka KG-ನೀವು.wav",
+    "File:LL-Q33673 (kan)-A826-ನೀವು.wav",
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ನೀವು.wav",
+    "File:LL-Q33673 (kan)-Shruthi D S-ನೀವು.wav"
+   ],
+   "corpus_hits": 9,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ನಾವು",
+   "t": "naavu",
+   "kind": "word",
+   "unit": "Me and you",
+   "commons": [
+    "File:LL-Q33673 (kan)-Ashoka KG-ನಾವು.wav",
+    "File:LL-Q33673 (kan)-Shilpa Bhat N H-ನಾವು.wav",
+    "File:LL-Q33673 (kan)-Shruthi D S-ನಾವು.wav"
+   ],
+   "corpus_hits": 7,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಅವನು",
+   "t": "avanu",
+   "kind": "word",
+   "unit": "Me and you",
+   "commons": [
+    "File:LL-Q33673 (kan)-Shilpa Bhat N H-ಅವನು.wav",
+    "File:LL-Q33673 (kan)-Shruthi D S-ಅವನು.wav",
+    "File:LL-Q33673 (kan)-Ashoka KG-ಅವನು.wav"
+   ],
+   "corpus_hits": 6,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಅವಳು",
+   "t": "avaLu",
+   "kind": "word",
+   "unit": "Me and you",
+   "commons": [
+    "File:LL-Q33673 (kan)-Shruthi D S-ಅವಳು.wav",
+    "File:LL-Q33673 (kan)-Shilpa Bhat N H-ಅವಳು.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಅವರು",
+   "t": "avaru",
+   "kind": "word",
+   "unit": "Me and you",
+   "commons": [
+    "File:LL-Q33673 (kan)-Shruthi D S-ಅವರು.wav",
+    "File:LL-Q33673 (kan)-Shilpa Bhat N H-ಅವರು.wav",
+    "File:LL-Q33673 (kan)-Ashoka KG-ಅವರು.wav"
+   ],
+   "corpus_hits": 44,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಇದು",
+   "t": "idu",
+   "kind": "word",
+   "unit": "Me and you",
+   "commons": [
+    "File:LL-Q33673 (kan)-Shilpa Bhat N H-ಇದು.wav",
+    "File:LL-Q33673 (kan)-Ashoka KG-ಇದು.wav",
+    "File:LL-Q33673 (kan)-Shruthi D S-ಇದು.wav"
+   ],
+   "corpus_hits": 184,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಅದು",
+   "t": "adu",
+   "kind": "word",
+   "unit": "Me and you",
+   "commons": [
+    "File:LL-Q33673 (kan)-Ashoka KG-ಅದು.wav",
+    "File:LL-Q33673 (kan)-Shilpa Bhat N H-ಅದು.wav",
+    "File:LL-Q33673 (kan)-Shruthi D S-ಅದು.wav"
+   ],
+   "corpus_hits": 42,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಅಮ್ಮ",
+   "t": "amma",
+   "kind": "word",
+   "unit": "Family",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ಅಮ್ಮ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಅಪ್ಪ",
+   "t": "appa",
+   "kind": "word",
+   "unit": "Family",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ಅಪ್ಪ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಅಣ್ಣ",
+   "t": "aNNa",
+   "kind": "word",
+   "unit": "Family",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ಅಣ್ಣ.wav"
+   ],
+   "corpus_hits": 1,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಅಕ್ಕ",
+   "t": "akka",
+   "kind": "word",
+   "unit": "Family",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ಅಕ್ಕ.wav"
+   ],
+   "corpus_hits": 2,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ತಮ್ಮ",
+   "t": "tamma",
+   "kind": "word",
+   "unit": "Family",
+   "commons": [],
+   "corpus_hits": 41,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ತಂಗಿ",
+   "t": "tangi",
+   "kind": "word",
+   "unit": "Family",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಮಗ",
+   "t": "maga",
+   "kind": "word",
+   "unit": "Family",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ಮಗ.wav"
+   ],
+   "corpus_hits": 6,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಮಗಳು",
+   "t": "magaLu",
+   "kind": "word",
+   "unit": "Family",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ಮಗಳು.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಅಜ್ಜ",
+   "t": "ajja",
+   "kind": "word",
+   "unit": "Family",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಅಜ್ಜಿ",
+   "t": "ajji",
+   "kind": "word",
+   "unit": "Family",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ಅಜ್ಜಿ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಸ್ನೇಹಿತ",
+   "t": "snEhita",
+   "kind": "word",
+   "unit": "Family",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ಸ್ನೇಹಿತ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಮನೆ",
+   "t": "mane",
+   "kind": "word",
+   "unit": "Family",
+   "commons": [
+    "File:LL-Q33673 (kan)-Ashoka KG-ಮನೆ.wav",
+    "File:LL-Q33673 (kan)-Shilpa Bhat N H-ಮನೆ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ನೀರು",
+   "t": "neeru",
+   "kind": "word",
+   "unit": "Food and drink",
+   "commons": [
+    "File:LL-Q33673 (kan)-Brusquedandelion-ನೀರು.wav"
+   ],
+   "corpus_hits": 39,
+   "sentence_exact": 1
+  },
+  {
+   "k": "ಹಾಲು",
+   "t": "haalu",
+   "kind": "word",
+   "unit": "Food and drink",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ಹಾಲು.wav"
+   ],
+   "corpus_hits": 4,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಊಟ",
+   "t": "ooTa",
+   "kind": "word",
+   "unit": "Food and drink",
+   "commons": [],
+   "corpus_hits": 2,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಅನ್ನ",
+   "t": "anna",
+   "kind": "word",
+   "unit": "Food and drink",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ಅನ್ನ.wav"
+   ],
+   "corpus_hits": 1,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಕಾಫಿ",
+   "t": "kaaphi",
+   "kind": "word",
+   "unit": "Food and drink",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ಕಾಫಿ.wav"
+   ],
+   "corpus_hits": 2,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಚಹಾ",
+   "t": "chahaa",
+   "kind": "word",
+   "unit": "Food and drink",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ಚಹಾ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಹಣ್ಣು",
+   "t": "haNNu",
+   "kind": "word",
+   "unit": "Food and drink",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ಹಣ್ಣು.wav"
+   ],
+   "corpus_hits": 21,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಬಾಳೆಹಣ್ಣು",
+   "t": "baaLehaNNu",
+   "kind": "word",
+   "unit": "Food and drink",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಉಪ್ಪು",
+   "t": "uppu",
+   "kind": "word",
+   "unit": "Food and drink",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ಉಪ್ಪು.wav"
+   ],
+   "corpus_hits": 3,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಸಕ್ಕರೆ",
+   "t": "sakkare",
+   "kind": "word",
+   "unit": "Food and drink",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ಸಕ್ಕರೆ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ತರಕಾರಿ",
+   "t": "tarakaari",
+   "kind": "word",
+   "unit": "Food and drink",
+   "commons": [],
+   "corpus_hits": 1,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ರೊಟ್ಟಿ",
+   "t": "roTTi",
+   "kind": "word",
+   "unit": "Food and drink",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ರೊಟ್ಟಿ.wav"
+   ],
+   "corpus_hits": 1,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಕೆಂಪು",
+   "t": "kempu",
+   "kind": "word",
+   "unit": "Colours",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ಕೆಂಪು.wav"
+   ],
+   "corpus_hits": 2,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಹಸಿರು",
+   "t": "hasiru",
+   "kind": "word",
+   "unit": "Colours",
+   "commons": [],
+   "corpus_hits": 2,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ನೀಲಿ",
+   "t": "neeli",
+   "kind": "word",
+   "unit": "Colours",
+   "commons": [],
+   "corpus_hits": 1,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಹಳದಿ",
+   "t": "haLadi",
+   "kind": "word",
+   "unit": "Colours",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ಹಳದಿ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಬಿಳಿ",
+   "t": "biLi",
+   "kind": "word",
+   "unit": "Colours",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ಬಿಳಿ.wav"
+   ],
+   "corpus_hits": 1,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಕಪ್ಪು",
+   "t": "kappu",
+   "kind": "word",
+   "unit": "Colours",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ಕಪ್ಪು.wav"
+   ],
+   "corpus_hits": 2,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಕಿತ್ತಳೆ",
+   "t": "kittaLe",
+   "kind": "word",
+   "unit": "Colours",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ಕಿತ್ತಳೆ.wav"
+   ],
+   "corpus_hits": 1,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಬನ್ನಿ",
+   "t": "banni",
+   "kind": "word",
+   "unit": "Action words",
+   "commons": [
+    "File:LL-Q33673 (kan)-Shilpa Bhat N H-ಬನ್ನಿ.wav",
+    "File:LL-Q33673 (kan)-Ashoka KG-ಬನ್ನಿ.wav",
+    "File:LL-Q33673 (kan)-Shruthi D S-ಬನ್ನಿ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಹೋಗು",
+   "t": "hOgu",
+   "kind": "word",
+   "unit": "Action words",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ತಿನ್ನು",
+   "t": "tinnu",
+   "kind": "word",
+   "unit": "Action words",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ತಿನ್ನು.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಕುಡಿ",
+   "t": "kuDi",
+   "kind": "word",
+   "unit": "Action words",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ಕುಡಿ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ನೋಡು",
+   "t": "nODu",
+   "kind": "word",
+   "unit": "Action words",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಮಾಡು",
+   "t": "maaDu",
+   "kind": "word",
+   "unit": "Action words",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ಮಾಡು.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಕುಳಿತುಕೊಳ್ಳಿ",
+   "t": "kuLitukoLLi",
+   "kind": "word",
+   "unit": "Action words",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಬೇಕು",
+   "t": "bEku",
+   "kind": "word",
+   "unit": "Action words",
+   "commons": [
+    "File:LL-Q33673 (kan)-Ashoka KG-ಬೇಕು.wav",
+    "File:LL-Q33673 (kan)-Shilpa Bhat N H-ಬೇಕು.wav",
+    "File:LL-Q33673 (kan)-Shruthi D S-ಬೇಕು.wav"
+   ],
+   "corpus_hits": 4,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಬೇಡ",
+   "t": "bEDa",
+   "kind": "word",
+   "unit": "Action words",
+   "commons": [],
+   "corpus_hits": 4,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಗೊತ್ತು",
+   "t": "gottu",
+   "kind": "word",
+   "unit": "Action words",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಏನು",
+   "t": "Enu",
+   "kind": "word",
+   "unit": "Questions and places",
+   "commons": [
+    "File:LL-Q33673 (kan)-Shruthi D S-ಏನು.wav",
+    "File:LL-Q33673 (kan)-Ashoka KG-ಏನು.wav",
+    "File:LL-Q33673 (kan)-Shilpa Bhat N H-ಏನು.wav"
+   ],
+   "corpus_hits": 5,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಯಾರು",
+   "t": "yaaru",
+   "kind": "word",
+   "unit": "Questions and places",
+   "commons": [
+    "File:LL-Q33673 (kan)-Shilpa Bhat N H-ಯಾರು.wav",
+    "File:LL-Q33673 (kan)-Shruthi D S-ಯಾರು.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಎಲ್ಲಿ",
+   "t": "elli",
+   "kind": "word",
+   "unit": "Questions and places",
+   "commons": [
+    "File:LL-Q33673 (kan)-Ashoka KG-ಎಲ್ಲಿ.wav",
+    "File:LL-Q33673 (kan)-Shilpa Bhat N H-ಎಲ್ಲಿ.wav"
+   ],
+   "corpus_hits": 1,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಯಾವಾಗ",
+   "t": "yaavaaga",
+   "kind": "word",
+   "unit": "Questions and places",
+   "commons": [
+    "File:LL-Q33673 (kan)-Ashoka KG-ಯಾವಾಗ.wav",
+    "File:LL-Q33673 (kan)-Shruthi D S-ಯಾವಾಗ.wav",
+    "File:LL-Q33673 (kan)-Shilpa Bhat N H-ಯಾವಾಗ.wav"
+   ],
+   "corpus_hits": 3,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಎಷ್ಟು",
+   "t": "eshTu",
+   "kind": "word",
+   "unit": "Questions and places",
+   "commons": [],
+   "corpus_hits": 3,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಯಾಕೆ",
+   "t": "yaake",
+   "kind": "word",
+   "unit": "Questions and places",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಬಲಕ್ಕೆ",
+   "t": "balakke",
+   "kind": "word",
+   "unit": "Questions and places",
+   "commons": [],
+   "corpus_hits": 11,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಎಡಕ್ಕೆ",
+   "t": "eDakke",
+   "kind": "word",
+   "unit": "Questions and places",
+   "commons": [],
+   "corpus_hits": 17,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ನೇರವಾಗಿ",
+   "t": "nEravaagi",
+   "kind": "word",
+   "unit": "Questions and places",
+   "commons": [],
+   "corpus_hits": 19,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಇಲ್ಲಿ",
+   "t": "illi",
+   "kind": "word",
+   "unit": "Questions and places",
+   "commons": [
+    "File:LL-Q33673 (kan)-Ashoka KG-ಇಲ್ಲಿ.wav",
+    "File:LL-Q33673 (kan)-Shruthi D S-ಇಲ್ಲಿ.wav",
+    "File:LL-Q33673 (kan)-Shilpa Bhat N H-ಇಲ್ಲಿ.wav"
+   ],
+   "corpus_hits": 30,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಅಲ್ಲಿ",
+   "t": "alli",
+   "kind": "word",
+   "unit": "Questions and places",
+   "commons": [
+    "File:LL-Q33673 (kan)-Ashoka KG-ಅಲ್ಲಿ.wav",
+    "File:LL-Q33673 (kan)-Shilpa Bhat N H-ಅಲ್ಲಿ.wav",
+    "File:LL-Q33673 (kan)-Shruthi D S-ಅಲ್ಲಿ.wav"
+   ],
+   "corpus_hits": 11,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಅಂಗಡಿ",
+   "t": "angaDi",
+   "kind": "word",
+   "unit": "Questions and places",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ಅಂಗಡಿ.wav"
+   ],
+   "corpus_hits": 3,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಸೋಮವಾರ",
+   "t": "sOmavaara",
+   "kind": "word",
+   "unit": "Days and time",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ಸೋಮವಾರ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಮಂಗಳವಾರ",
+   "t": "mangaLavaara",
+   "kind": "word",
+   "unit": "Days and time",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ಮಂಗಳವಾರ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಬುಧವಾರ",
+   "t": "budhavaara",
+   "kind": "word",
+   "unit": "Days and time",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ಬುಧವಾರ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಗುರುವಾರ",
+   "t": "guruvaara",
+   "kind": "word",
+   "unit": "Days and time",
+   "commons": [
+    "File:LL-Q33673 (kan)-Brusquedandelion-ಗುರುವಾರ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಶುಕ್ರವಾರ",
+   "t": "shukravaara",
+   "kind": "word",
+   "unit": "Days and time",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ಶುಕ್ರವಾರ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಶನಿವಾರ",
+   "t": "shanivaara",
+   "kind": "word",
+   "unit": "Days and time",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ಶನಿವಾರ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಭಾನುವಾರ",
+   "t": "bhaanuvaara",
+   "kind": "word",
+   "unit": "Days and time",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ಭಾನುವಾರ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಇವತ್ತು",
+   "t": "ivattu",
+   "kind": "word",
+   "unit": "Days and time",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ನಾಳೆ",
+   "t": "naaLe",
+   "kind": "word",
+   "unit": "Days and time",
+   "commons": [
+    "File:LL-Q33673 (kan)-AnshulBhagwat-ನಾಳೆ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ನಿನ್ನೆ",
+   "t": "ninne",
+   "kind": "word",
+   "unit": "Days and time",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಬೆಳಿಗ್ಗೆ",
+   "t": "beLigge",
+   "kind": "word",
+   "unit": "Days and time",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ರಾತ್ರಿ",
+   "t": "raatri",
+   "kind": "word",
+   "unit": "Days and time",
+   "commons": [
+    "File:LL-Q33673 (kan)-Ashoka KG-ರಾತ್ರಿ.wav",
+    "File:LL-Q33673 (kan)-Shilpa Bhat N H-ರಾತ್ರಿ.wav"
+   ],
+   "corpus_hits": 3,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ನನಗೆ ನೀರು ಬೇಕು",
+   "t": "nanage neeru bEku",
+   "kind": "sen",
+   "unit": "Real conversations",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಇದು ಎಷ್ಟು?",
+   "t": "idu eshTu?",
+   "kind": "sen",
+   "unit": "Real conversations",
+   "commons": [],
+   "corpus_hits": 999,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಅಂಗಡಿ ಎಲ್ಲಿದೆ?",
+   "t": "angaDi ellide?",
+   "kind": "sen",
+   "unit": "Real conversations",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಊಟ ಆಯ್ತಾ?",
+   "t": "ooTa aaytaa?",
+   "kind": "sen",
+   "unit": "Real conversations",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ನನಗೆ ಕನ್ನಡ ಸ್ವಲ್ಪ ಬರುತ್ತೆ",
+   "t": "nanage kannaDa swalpa barutte",
+   "kind": "sen",
+   "unit": "Real conversations",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ನಿಮಗೆ ಕನ್ನಡ ಬರುತ್ತಾ?",
+   "t": "nimage kannaDa baruttaa?",
+   "kind": "sen",
+   "unit": "Real conversations",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಸ್ವಲ್ಪ ನಿಧಾನವಾಗಿ ಮಾತಾಡಿ",
+   "t": "swalpa nidhaanavaagi maataaDi",
+   "kind": "sen",
+   "unit": "Real conversations",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ಬನ್ನಿ, ಕುಳಿತುಕೊಳ್ಳಿ",
+   "t": "banni, kuLitukoLLi",
+   "kind": "sen",
+   "unit": "Real conversations",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  }
+ ],
+ "te": [
+  {
+   "k": "అ",
+   "t": "a",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [
+    "File:LL-Q8097 (tel)-Divya4232-అ.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-అ.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-అ.wav",
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-అ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఆ",
+   "t": "aa",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [
+    "File:LL-Q8097 (tel)-Tmamatha-ఆ.wav",
+    "File:LL-Q8097 (tel)-Jithu EnrichIndegi-ఆ.wav",
+    "File:LL-Q8097 (tel)-Pavani916-ఆ.wav",
+    "File:LL-Q8097 (tel)-Kasyap-ఆ.wav",
+    "File:LL-Q8097 (tel)-Baswameenakshi-ఆ.wav",
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-ఆ.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-ఆ.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-ఆ.wav"
+   ],
+   "corpus_hits": 126,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఇ",
+   "t": "i",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-ఇ.wav",
+    "File:LL-Q8097 (tel)-Kasyap-ఇ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఈ",
+   "t": "ii",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [
+    "File:LL-Q8097 (tel)-Kasyap-ఈ.wav",
+    "File:LL-Q8097 (tel)-Baswameenakshi-ఈ.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-ఈ.wav",
+    "File:LL-Q8097 (tel)-Divya4232-వాల్-ఈ.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-ఈ.wav",
+    "File:LL-Q8097 (tel)-Bhuvanaalla-ఈ.wav",
+    "File:LL-Q8097 (tel)-Jithu EnrichIndegi-ఈ.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-ఈ.wav"
+   ],
+   "corpus_hits": 396,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఉ",
+   "t": "u",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-ఉ.wav",
+    "File:LL-Q8097 (tel)-Kasyap-ఉ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఊ",
+   "t": "uu",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-ఊ.wav",
+    "File:LL-Q8097 (tel)-Kasyap-ఊ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఋ",
+   "t": "ru",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-ఋ.wav",
+    "File:LL-Q8097 (tel)-Kasyap-ఋ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఎ",
+   "t": "e",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [],
+   "corpus_hits": 4,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఏ",
+   "t": "ee",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [
+    "File:LL-Q8097 (tel)-Mounika Mudigonda-ఏ.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-ఏ.wav",
+    "File:LL-Q8097 (tel)-Baswameenakshi-ఏ.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-ఏ.wav",
+    "File:LL-Q8097 (tel)-Kasyap-ఏ.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-ఏ.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-లోమో ఎల్ సి-ఏ.wav"
+   ],
+   "corpus_hits": 22,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఐ",
+   "t": "ai",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-ఐ.wav",
+    "File:LL-Q8097 (tel)-Kasyap-ఐ.wav"
+   ],
+   "corpus_hits": 3,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఒ",
+   "t": "o",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-ఒ.wav",
+    "File:LL-Q8097 (tel)-Kasyap-ఒ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఓ",
+   "t": "oo",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [
+    "File:LL-Q8097 (tel)-Jaganeddala-ఓ.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-ఓ.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-ఓ.wav",
+    "File:LL-Q8097 (tel)-N Lakshmi devi-ఓ.wav",
+    "File:LL-Q8097 (tel)-Kasyap-ఓ.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-ఓ.wav"
+   ],
+   "corpus_hits": 17,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఔ",
+   "t": "au",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [
+    "File:LL-Q8097 (tel)-Kasyap-ఔ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "అం",
+   "t": "am",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-అం.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "అః",
+   "t": "ah",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [
+    "File:LL-Q8097 (tel)-Kasyap-అః.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-అః.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "క",
+   "t": "ka",
+   "kind": "let",
+   "unit": "Consonants 1",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-క.wav",
+    "File:LL-Q8097 (tel)-Kasyap-క.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఖ",
+   "t": "kha",
+   "kind": "let",
+   "unit": "Consonants 1",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-ఖ.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-ఖ.wav",
+    "File:LL-Q8097 (tel)-Kasyap-ఖ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "గ",
+   "t": "ga",
+   "kind": "let",
+   "unit": "Consonants 1",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-గ.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-గ.wav",
+    "File:LL-Q8097 (tel)-Kasyap-గ.wav"
+   ],
+   "corpus_hits": 3,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఘ",
+   "t": "gha",
+   "kind": "let",
+   "unit": "Consonants 1",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-ఘ.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-ఘ.wav",
+    "File:LL-Q8097 (tel)-Kasyap-ఘ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఙ",
+   "t": "nga",
+   "kind": "let",
+   "unit": "Consonants 1",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-ఙ.wav",
+    "File:LL-Q8097 (tel)-Kasyap-ఙ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "చ",
+   "t": "cha",
+   "kind": "let",
+   "unit": "Consonants 1",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-చ.wav",
+    "File:LL-Q8097 (tel)-Kasyap-చ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఛ",
+   "t": "chha",
+   "kind": "let",
+   "unit": "Consonants 1",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-ఛ.wav",
+    "File:LL-Q8097 (tel)-Kasyap-ఛ.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-ఛ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "జ",
+   "t": "ja",
+   "kind": "let",
+   "unit": "Consonants 1",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-జ.wav",
+    "File:LL-Q8097 (tel)-Kasyap-జ.wav"
+   ],
+   "corpus_hits": 2,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఝ",
+   "t": "jha",
+   "kind": "let",
+   "unit": "Consonants 1",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-ఝ.wav",
+    "File:LL-Q8097 (tel)-Kasyap-ఝ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఞ",
+   "t": "nya",
+   "kind": "let",
+   "unit": "Consonants 1",
+   "commons": [
+    "File:LL-Q8097 (tel)-Kasyap-ఞ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ట",
+   "t": "Ta",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-ట.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-ట.wav",
+    "File:LL-Q8097 (tel)-Kasyap-ట.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఠ",
+   "t": "Tha",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-ఠ.wav",
+    "File:LL-Q8097 (tel)-Kasyap-ఠ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "డ",
+   "t": "Da",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-డ.wav",
+    "File:LL-Q8097 (tel)-Kasyap-డ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఢ",
+   "t": "Dha",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-ఢ.wav",
+    "File:LL-Q8097 (tel)-Kasyap-ఢ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ణ",
+   "t": "Na",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [
+    "File:LL-Q8097 (tel)-Kasyap-ణ.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-ణ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "త",
+   "t": "ta",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-త.wav",
+    "File:LL-Q8097 (tel)-Kasyap-త.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-త.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "థ",
+   "t": "tha",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-థ.wav",
+    "File:LL-Q8097 (tel)-Kasyap-థ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ద",
+   "t": "da",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-ద.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-ద.wav",
+    "File:LL-Q8097 (tel)-Kasyap-ద.wav"
+   ],
+   "corpus_hits": 5,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ధ",
+   "t": "dha",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-ధ.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-ధ.wav",
+    "File:LL-Q8097 (tel)-Kasyap-ధ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "న",
+   "t": "na",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-న.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-న.wav",
+    "File:LL-Q8097 (tel)-Kasyap-న.wav"
+   ],
+   "corpus_hits": 5,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ప",
+   "t": "pa",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-ప.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-ప.wav",
+    "File:LL-Q8097 (tel)-Kasyap-ప.wav"
+   ],
+   "corpus_hits": 6,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఫ",
+   "t": "pha",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [
+    "File:LL-Q8097 (tel)-Kasyap-ఫ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "బ",
+   "t": "ba",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [
+    "File:LL-Q8097 (tel)-Kasyap-బ.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-బ.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-బ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "భ",
+   "t": "bha",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-భ.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-భ.wav",
+    "File:LL-Q8097 (tel)-Kasyap-భ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "మ",
+   "t": "ma",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-మ.wav",
+    "File:LL-Q8097 (tel)-Kasyap-మ.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-మ.wav"
+   ],
+   "corpus_hits": 6,
+   "sentence_exact": 0
+  },
+  {
+   "k": "య",
+   "t": "ya",
+   "kind": "let",
+   "unit": "Consonants 3",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-య.wav",
+    "File:LL-Q8097 (tel)-Kasyap-య.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-య.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ర",
+   "t": "ra",
+   "kind": "let",
+   "unit": "Consonants 3",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-ర.wav",
+    "File:LL-Q8097 (tel)-Kasyap-ర.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-ర.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ల",
+   "t": "la",
+   "kind": "let",
+   "unit": "Consonants 3",
+   "commons": [
+    "File:LL-Q8097 (tel)-Kasyap-ల.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-ల.wav"
+   ],
+   "corpus_hits": 4,
+   "sentence_exact": 0
+  },
+  {
+   "k": "వ",
+   "t": "va",
+   "kind": "let",
+   "unit": "Consonants 3",
+   "commons": [
+    "File:LL-Q8097 (tel)-Kasyap-వ.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-వ.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-వ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "శ",
+   "t": "sha",
+   "kind": "let",
+   "unit": "Consonants 3",
+   "commons": [
+    "File:LL-Q8097 (tel)-Kasyap-శ.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-శ.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-శ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ష",
+   "t": "Sha",
+   "kind": "let",
+   "unit": "Consonants 3",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-ష.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-ష.wav",
+    "File:LL-Q8097 (tel)-Dollyrajupslp-ష.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "స",
+   "t": "sa",
+   "kind": "let",
+   "unit": "Consonants 3",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-స.wav",
+    "File:LL-Q8097 (tel)-Dollyrajupslp-స.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-స.wav"
+   ],
+   "corpus_hits": 3,
+   "sentence_exact": 0
+  },
+  {
+   "k": "హ",
+   "t": "ha",
+   "kind": "let",
+   "unit": "Consonants 3",
+   "commons": [
+    "File:LL-Q8097 (tel)-Pravallika16-హ.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-హ.wav",
+    "File:LL-Q8097 (tel)-Dollyrajupslp-హ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ళ",
+   "t": "La",
+   "kind": "let",
+   "unit": "Consonants 3",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-ళ.wav",
+    "File:LL-Q8097 (tel)-Kasyap-ళ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "కా",
+   "t": "kaa",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "కి",
+   "t": "ki",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-కి.wav"
+   ],
+   "corpus_hits": 6,
+   "sentence_exact": 0
+  },
+  {
+   "k": "కీ",
+   "t": "kii",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-కీ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "కు",
+   "t": "ku",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-కు.wav"
+   ],
+   "corpus_hits": 16,
+   "sentence_exact": 0
+  },
+  {
+   "k": "కూ",
+   "t": "kuu",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-కూ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "కృ",
+   "t": "kru",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-కృ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "కె",
+   "t": "ke",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-కె.wav"
+   ],
+   "corpus_hits": 8,
+   "sentence_exact": 0
+  },
+  {
+   "k": "కే",
+   "t": "kee",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-కే.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "కై",
+   "t": "kai",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-కై.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "కొ",
+   "t": "ko",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-కొ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "కో",
+   "t": "koo",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-కో.wav"
+   ],
+   "corpus_hits": 1,
+   "sentence_exact": 0
+  },
+  {
+   "k": "కౌ",
+   "t": "kau",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-కౌ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "కం",
+   "t": "kam",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "కః",
+   "t": "kah",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-కః.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "మా",
+   "t": "maa",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q8097 (tel)-Baswameenakshi-మా.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-మా.wav",
+    "File:LL-Q8097 (tel)-Mounika Mudigonda-మా.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-మా.wav"
+   ],
+   "corpus_hits": 12,
+   "sentence_exact": 0
+  },
+  {
+   "k": "నీ",
+   "t": "nii",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q8097 (tel)-Mounika Mudigonda-నీ.wav",
+    "File:LL-Q8097 (tel)-Bhuvanaalla-నీ.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-నీ.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-నీ.wav",
+    "File:LL-Q8097 (tel)-Jithu EnrichIndegi-నీ.wav",
+    "File:LL-Q8097 (tel)-Baswameenakshi-నీ.wav",
+    "File:LL-Q8097 (tel)-Pavani916-నీ.wav",
+    "File:LL-Q8097 (tel)-Kasyap-నీ.wav"
+   ],
+   "corpus_hits": 10,
+   "sentence_exact": 0
+  },
+  {
+   "k": "రు",
+   "t": "ru",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [],
+   "corpus_hits": 4,
+   "sentence_exact": 0
+  },
+  {
+   "k": "బె",
+   "t": "be",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-బె.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "తో",
+   "t": "too",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-తో.wav"
+   ],
+   "corpus_hits": 5,
+   "sentence_exact": 0
+  },
+  {
+   "k": "హూ",
+   "t": "huu",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [],
+   "corpus_hits": 2,
+   "sentence_exact": 0
+  },
+  {
+   "k": "పై",
+   "t": "pai",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q8097 (tel)-Jithu EnrichIndegi-పై.wav",
+    "File:LL-Q8097 (tel)-Jishnu12684-పై.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-పై.wav",
+    "File:LL-Q8097 (tel)-Bhuvanaalla-పై.wav"
+   ],
+   "corpus_hits": 21,
+   "sentence_exact": 0
+  },
+  {
+   "k": "గి",
+   "t": "gi",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-గి.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "దొ",
+   "t": "do",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-దొ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "లీ",
+   "t": "lii",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "వే",
+   "t": "vee",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-వే.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "సౌ",
+   "t": "sau",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "క్క",
+   "t": "kka",
+   "kind": "let",
+   "unit": "Double letters",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "త్త",
+   "t": "tta",
+   "kind": "let",
+   "unit": "Double letters",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "న్న",
+   "t": "nna",
+   "kind": "let",
+   "unit": "Double letters",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "మ్మ",
+   "t": "mma",
+   "kind": "let",
+   "unit": "Double letters",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ప్ప",
+   "t": "ppa",
+   "kind": "let",
+   "unit": "Double letters",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ల్ల",
+   "t": "lla",
+   "kind": "let",
+   "unit": "Double letters",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ట్ట",
+   "t": "TTa",
+   "kind": "let",
+   "unit": "Double letters",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ద్ద",
+   "t": "dda",
+   "kind": "let",
+   "unit": "Double letters",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ళ్ళ",
+   "t": "LLa",
+   "kind": "let",
+   "unit": "Double letters",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "న్య",
+   "t": "nya",
+   "kind": "let",
+   "unit": "Double letters",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "స్క",
+   "t": "ska",
+   "kind": "let",
+   "unit": "Double letters",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "క్ష",
+   "t": "ksha",
+   "kind": "let",
+   "unit": "Double letters",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-క్ష.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "నమస్కారం",
+   "t": "namaskaaram",
+   "kind": "word",
+   "unit": "Greetings",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-నమస్కారం.wav"
+   ],
+   "corpus_hits": 2,
+   "sentence_exact": 0
+  },
+  {
+   "k": "అవును",
+   "t": "avunu",
+   "kind": "word",
+   "unit": "Greetings",
+   "commons": [
+    "File:LL-Q8097 (tel)-Pavani916-అవును.wav",
+    "File:LL-Q8097 (tel)-Jaganeddala-అవును.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-అవును.wav",
+    "File:LL-Q8097 (tel)-Divya4232-అవును.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-అవును.wav",
+    "File:LL-Q8097 (tel)-Kasyap-అవును.wav"
+   ],
+   "corpus_hits": 5,
+   "sentence_exact": 0
+  },
+  {
+   "k": "కాదు",
+   "t": "kaadu",
+   "kind": "word",
+   "unit": "Greetings",
+   "commons": [
+    "File:LL-Q8097 (tel)-Baswameenakshi-కాదు.wav",
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-కాదు.wav",
+    "File:LL-Q8097 (tel)-Mounika Mudigonda-కాదు.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-కాదు.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-కాదు.wav"
+   ],
+   "corpus_hits": 28,
+   "sentence_exact": 0
+  },
+  {
+   "k": "సరే",
+   "t": "sare",
+   "kind": "word",
+   "unit": "Greetings",
+   "commons": [
+    "File:LL-Q8097 (tel)-Tmamatha-సరే.wav",
+    "File:LL-Q8097 (tel)-Jaganeddala-సరే.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-సరే.wav"
+   ],
+   "corpus_hits": 3,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ధన్యవాదాలు",
+   "t": "dhanyavaadaalu",
+   "kind": "word",
+   "unit": "Greetings",
+   "commons": [
+    "File:LL-Q8097 (tel)-Kasyap-ధన్యవాదాలు.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-ధన్యవాదాలు.wav"
+   ],
+   "corpus_hits": 2,
+   "sentence_exact": 0
+  },
+  {
+   "k": "క్షమించండి",
+   "t": "kshaminchanDi",
+   "kind": "word",
+   "unit": "Greetings",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఎలా ఉన్నారు?",
+   "t": "elaa unnaaru?",
+   "kind": "word",
+   "unit": "Greetings",
+   "commons": [],
+   "corpus_hits": 999,
+   "sentence_exact": 0
+  },
+  {
+   "k": "నేను బాగున్నాను",
+   "t": "nEnu baagunnaanu",
+   "kind": "word",
+   "unit": "Greetings",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "మీ పేరు ఏమిటి?",
+   "t": "mee pEru Emiti?",
+   "kind": "word",
+   "unit": "Greetings",
+   "commons": [],
+   "corpus_hits": 999,
+   "sentence_exact": 0
+  },
+  {
+   "k": "నా పేరు",
+   "t": "naa pEru",
+   "kind": "word",
+   "unit": "Greetings",
+   "commons": [],
+   "corpus_hits": 999,
+   "sentence_exact": 0
+  },
+  {
+   "k": "వెళ్ళొస్తాను",
+   "t": "veLLostaanu",
+   "kind": "word",
+   "unit": "Greetings",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "తెలియదు",
+   "t": "teliyadu",
+   "kind": "word",
+   "unit": "Greetings",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-తెలియదు.wav",
+    "File:LL-Q8097 (tel)-Jaganeddala-తెలియదు.wav",
+    "File:LL-Q8097 (tel)-N Lakshmi devi-తెలియదు.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-తెలియదు.wav"
+   ],
+   "corpus_hits": 7,
+   "sentence_exact": 0
+  },
+  {
+   "k": "౦",
+   "t": "0",
+   "kind": "let",
+   "unit": "Telugu digits",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "౧",
+   "t": "1",
+   "kind": "let",
+   "unit": "Telugu digits",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-౧.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "౨",
+   "t": "2",
+   "kind": "let",
+   "unit": "Telugu digits",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-౨.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "౩",
+   "t": "3",
+   "kind": "let",
+   "unit": "Telugu digits",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-౩.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "౪",
+   "t": "4",
+   "kind": "let",
+   "unit": "Telugu digits",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-౪.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "౫",
+   "t": "5",
+   "kind": "let",
+   "unit": "Telugu digits",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-౫.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "౬",
+   "t": "6",
+   "kind": "let",
+   "unit": "Telugu digits",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-౬.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "౭",
+   "t": "7",
+   "kind": "let",
+   "unit": "Telugu digits",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-౭.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "౮",
+   "t": "8",
+   "kind": "let",
+   "unit": "Telugu digits",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-౮.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "౯",
+   "t": "9",
+   "kind": "let",
+   "unit": "Telugu digits",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-౯.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఒకటి",
+   "t": "okaTi",
+   "kind": "word",
+   "unit": "Counting 1–10",
+   "commons": [
+    "File:LL-Q8097 (tel)-Tmamatha-ఒకటి.wav",
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-ఒకటి.wav",
+    "File:LL-Q8097 (tel)-Jaganeddala-ఒకటి.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-ఒకటి.wav"
+   ],
+   "corpus_hits": 63,
+   "sentence_exact": 0
+  },
+  {
+   "k": "రెండు",
+   "t": "renDu",
+   "kind": "word",
+   "unit": "Counting 1–10",
+   "commons": [
+    "File:LL-Q8097 (tel)-Mounika Mudigonda-రెండు.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-రెండు.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-రెండు.wav",
+    "File:LL-Q8097 (tel)-Pavani916-రెండు.wav",
+    "File:LL-Q8097 (tel)-Baswameenakshi-రెండు.wav",
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-రెండు.wav"
+   ],
+   "corpus_hits": 179,
+   "sentence_exact": 0
+  },
+  {
+   "k": "మూడు",
+   "t": "mooDu",
+   "kind": "word",
+   "unit": "Counting 1–10",
+   "commons": [
+    "File:LL-Q8097 (tel)-N Lakshmi devi-మూడు.wav",
+    "File:LL-Q8097 (tel)-Mounika Mudigonda-మూడు.wav",
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-మూడు.wav",
+    "File:LL-Q8097 (tel)-Jaganeddala-మూడు.wav",
+    "File:LL-Q8097 (tel)-Rukmini Induru-మూడు.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-మూడు.wav",
+    "File:LL-Q8097 (tel)-Pavani916-మూడు.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-మూడు.wav"
+   ],
+   "corpus_hits": 94,
+   "sentence_exact": 0
+  },
+  {
+   "k": "నాలుగు",
+   "t": "naalugu",
+   "kind": "word",
+   "unit": "Counting 1–10",
+   "commons": [
+    "File:LL-Q8097 (tel)-Mounika Mudigonda-నాలుగు.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-నాలుగు.wav",
+    "File:LL-Q8097 (tel)-Jaganeddala-నాలుగు.wav",
+    "File:LL-Q8097 (tel)-N Lakshmi devi-నాలుగు.wav",
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-నాలుగు.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-నాలుగు.wav",
+    "File:LL-Q8097 (tel)-Pavani916-నాలుగు.wav"
+   ],
+   "corpus_hits": 73,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఐదు",
+   "t": "aidu",
+   "kind": "word",
+   "unit": "Counting 1–10",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-ఐదు.wav",
+    "File:LL-Q8097 (tel)-Jaganeddala-ఐదు.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-ఐదు.wav",
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-ఐదు.wav"
+   ],
+   "corpus_hits": 16,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఆరు",
+   "t": "aaru",
+   "kind": "word",
+   "unit": "Counting 1–10",
+   "commons": [
+    "File:LL-Q8097 (tel)-Jaganeddala-ఆరు.wav",
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-ఆరు.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-ఆరు.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-ఆరు.wav"
+   ],
+   "corpus_hits": 46,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఏడు",
+   "t": "EDu",
+   "kind": "word",
+   "unit": "Counting 1–10",
+   "commons": [
+    "File:LL-Q8097 (tel)-Pavani916-ఏడు.wav",
+    "File:LL-Q8097 (tel)-N Lakshmi devi-ఏడు.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-ఏడు.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-ఏడు.wav",
+    "File:LL-Q8097 (tel)-Rukmini Induru-ఏడు.wav",
+    "File:LL-Q8097 (tel)-Jaganeddala-ఏడు.wav",
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-ఏడు.wav"
+   ],
+   "corpus_hits": 37,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఎనిమిది",
+   "t": "enimidi",
+   "kind": "word",
+   "unit": "Counting 1–10",
+   "commons": [
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-ఎనిమిది.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-ఎనిమిది.wav"
+   ],
+   "corpus_hits": 53,
+   "sentence_exact": 0
+  },
+  {
+   "k": "తొమ్మిది",
+   "t": "tommidi",
+   "kind": "word",
+   "unit": "Counting 1–10",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-తొమ్మిది.wav",
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-తొమ్మిది.wav"
+   ],
+   "corpus_hits": 83,
+   "sentence_exact": 0
+  },
+  {
+   "k": "పది",
+   "t": "padi",
+   "kind": "word",
+   "unit": "Counting 1–10",
+   "commons": [
+    "File:LL-Q8097 (tel)-Jaganeddala-పది.wav",
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-పది.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-పది.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-పది.wav"
+   ],
+   "corpus_hits": 12,
+   "sentence_exact": 0
+  },
+  {
+   "k": "నేను",
+   "t": "nEnu",
+   "kind": "word",
+   "unit": "Me and you",
+   "commons": [
+    "File:LL-Q8097 (tel)-Divya4232-నేను.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-నేను.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-నేను.wav",
+    "File:LL-Q8097 (tel)-Pravallika16-నేను.wav",
+    "File:LL-Q8097 (tel)-Mounika Mudigonda-నేను.wav",
+    "File:LL-Q8097 (tel)-Kasyap-నేను.wav",
+    "File:LL-Q8097 (tel)-Jithu EnrichIndegi-నేను.wav",
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-నేను.wav",
+    "File:LL-Q8097 (tel)-Bhuvanaalla-నేను.wav",
+    "File:LL-Q8097 (tel)-Baswameenakshi-నేను.wav"
+   ],
+   "corpus_hits": 30,
+   "sentence_exact": 0
+  },
+  {
+   "k": "నువ్వు",
+   "t": "nuvvu",
+   "kind": "word",
+   "unit": "Me and you",
+   "commons": [
+    "File:LL-Q8097 (tel)-Jaganeddala-నువ్వు.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-నువ్వు.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-నువ్వు.wav",
+    "File:LL-Q8097 (tel)-Kasyap-నువ్వు.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "మీరు",
+   "t": "meeru",
+   "kind": "word",
+   "unit": "Me and you",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-మీరు.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-మీరు.wav",
+    "File:LL-Q8097 (tel)-Jithu EnrichIndegi-మీరు.wav",
+    "File:LL-Q8097 (tel)-Baswameenakshi-మీరు.wav",
+    "File:LL-Q8097 (tel)-Pavani916-మీరు.wav",
+    "File:LL-Q8097 (tel)-Kasyap-మీరు.wav",
+    "File:LL-Q8097 (tel)-Mounika Mudigonda-మీరు.wav"
+   ],
+   "corpus_hits": 34,
+   "sentence_exact": 0
+  },
+  {
+   "k": "మేము",
+   "t": "mEmu",
+   "kind": "word",
+   "unit": "Me and you",
+   "commons": [
+    "File:LL-Q8097 (tel)-Mounika Mudigonda-మేము.wav",
+    "File:LL-Q8097 (tel)-Pavani916-మేము.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-మేము.wav",
+    "File:LL-Q8097 (tel)-Kasyap-మేము.wav",
+    "File:LL-Q8097 (tel)-Bhuvanaalla-మేము.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-మేము.wav",
+    "File:LL-Q8097 (tel)-Baswameenakshi-మేము.wav"
+   ],
+   "corpus_hits": 3,
+   "sentence_exact": 0
+  },
+  {
+   "k": "అతను",
+   "t": "atanu",
+   "kind": "word",
+   "unit": "Me and you",
+   "commons": [
+    "File:LL-Q8097 (tel)-Kasyap-అతను.wav",
+    "File:LL-Q8097 (tel)-Baswameenakshi-అతను.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-అతను.wav",
+    "File:LL-Q8097 (tel)-Pravallika16-అతను.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-అతను.wav",
+    "File:LL-Q8097 (tel)-N Lakshmi devi-అతను.wav",
+    "File:LL-Q8097 (tel)-Mounika Mudigonda-అతను.wav"
+   ],
+   "corpus_hits": 13,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఆమె",
+   "t": "aame",
+   "kind": "word",
+   "unit": "Me and you",
+   "commons": [
+    "File:LL-Q8097 (tel)-Mounika Mudigonda-ఆమె.wav",
+    "File:LL-Q8097 (tel)-Baswameenakshi-ఆమె.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-ఆమె.wav",
+    "File:LL-Q8097 (tel)-Kasyap-ఆమె.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-ఆమె.wav",
+    "File:LL-Q8097 (tel)-Pravallika16-ఆమె.wav",
+    "File:LL-Q8097 (tel)-Divya4232-ఆమె.wav"
+   ],
+   "corpus_hits": 39,
+   "sentence_exact": 0
+  },
+  {
+   "k": "వాళ్ళు",
+   "t": "vaaLLu",
+   "kind": "word",
+   "unit": "Me and you",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-వాళ్ళు.wav",
+    "File:LL-Q8097 (tel)-Bhuvanaalla-వాళ్ళు.wav",
+    "File:LL-Q8097 (tel)-Mounika Mudigonda-వాళ్ళు.wav",
+    "File:LL-Q8097 (tel)-Baswameenakshi-వాళ్ళు.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-వాళ్ళు.wav",
+    "File:LL-Q8097 (tel)-Jithu EnrichIndegi-వాళ్ళు.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఇది",
+   "t": "idi",
+   "kind": "word",
+   "unit": "Me and you",
+   "commons": [
+    "File:LL-Q8097 (tel)-Pavani916-ఇది.wav",
+    "File:LL-Q8097 (tel)-Mounika Mudigonda-ఇది.wav",
+    "File:LL-Q8097 (tel)-Kasyap-ఇది.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-ఇది.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-ఇది.wav",
+    "File:LL-Q8097 (tel)-Baswameenakshi-ఇది.wav",
+    "File:LL-Q8097 (tel)-Bhuvanaalla-ఇది.wav"
+   ],
+   "corpus_hits": 165,
+   "sentence_exact": 0
+  },
+  {
+   "k": "అది",
+   "t": "adi",
+   "kind": "word",
+   "unit": "Me and you",
+   "commons": [
+    "File:LL-Q8097 (tel)-Mounika Mudigonda-అది.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-అది.wav",
+    "File:LL-Q8097 (tel)-Kasyap-అది.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-అది.wav",
+    "File:LL-Q8097 (tel)-Bhuvanaalla-అది.wav",
+    "File:LL-Q8097 (tel)-Baswameenakshi-అది.wav"
+   ],
+   "corpus_hits": 39,
+   "sentence_exact": 0
+  },
+  {
+   "k": "అమ్మ",
+   "t": "amma",
+   "kind": "word",
+   "unit": "Family",
+   "commons": [
+    "File:LL-Q8097 (tel)-Vjsuseela-అమ్మ.wav",
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-అమ్మ.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-అమ్మ.wav"
+   ],
+   "corpus_hits": 2,
+   "sentence_exact": 0
+  },
+  {
+   "k": "నాన్న",
+   "t": "naanna",
+   "kind": "word",
+   "unit": "Family",
+   "commons": [
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-నాన్న.wav"
+   ],
+   "corpus_hits": 2,
+   "sentence_exact": 0
+  },
+  {
+   "k": "అన్న",
+   "t": "anna",
+   "kind": "word",
+   "unit": "Family",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-అన్న.wav",
+    "File:LL-Q8097 (tel)-Pravallika16-అన్న.wav",
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-అన్న.wav",
+    "File:LL-Q8097 (tel)-Pavani916-అన్న.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-అన్న.wav",
+    "File:LL-Q8097 (tel)-Jaganeddala-అన్న.wav",
+    "File:LL-Q8097 (tel)-Divya4232-అన్న.wav"
+   ],
+   "corpus_hits": 6,
+   "sentence_exact": 0
+  },
+  {
+   "k": "అక్క",
+   "t": "akka",
+   "kind": "word",
+   "unit": "Family",
+   "commons": [
+    "File:LL-Q8097 (tel)-Poonam (PashamPoonam)-అక్క.wav",
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-అక్క.wav",
+    "File:LL-Q8097 (tel)-Pravallika16-అక్క.wav"
+   ],
+   "corpus_hits": 1,
+   "sentence_exact": 0
+  },
+  {
+   "k": "తమ్ముడు",
+   "t": "tammuDu",
+   "kind": "word",
+   "unit": "Family",
+   "commons": [
+    "File:LL-Q8097 (tel)-Kasyap-తమ్ముడు.wav",
+    "File:LL-Q8097 (tel)-Divya4232-తమ్ముడు.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-తమ్ముడు.wav"
+   ],
+   "corpus_hits": 4,
+   "sentence_exact": 0
+  },
+  {
+   "k": "చెల్లి",
+   "t": "chelli",
+   "kind": "word",
+   "unit": "Family",
+   "commons": [
+    "File:LL-Q8097 (tel)-Kasyap-చెల్లి.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "కొడుకు",
+   "t": "koDuku",
+   "kind": "word",
+   "unit": "Family",
+   "commons": [
+    "File:LL-Q8097 (tel)-Tmamatha-కొడుకు.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-కొడుకు.wav",
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-కొడుకు.wav",
+    "File:LL-Q8097 (tel)-Pavani916-కొడుకు.wav",
+    "File:LL-Q8097 (tel)-Divya4232-కొడుకు.wav",
+    "File:LL-Q8097 (tel)-Jaganeddala-కొడుకు.wav"
+   ],
+   "corpus_hits": 3,
+   "sentence_exact": 0
+  },
+  {
+   "k": "కూతురు",
+   "t": "kooturu",
+   "kind": "word",
+   "unit": "Family",
+   "commons": [
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-కూతురు.wav",
+    "File:LL-Q8097 (tel)-Divya4232-కూతురు.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "తాత",
+   "t": "taata",
+   "kind": "word",
+   "unit": "Family",
+   "commons": [
+    "File:LL-Q8097 (tel)-Kasyap-తాత.wav"
+   ],
+   "corpus_hits": 1,
+   "sentence_exact": 0
+  },
+  {
+   "k": "అమ్మమ్మ",
+   "t": "ammamma",
+   "kind": "word",
+   "unit": "Family",
+   "commons": [
+    "File:LL-Q8097 (tel)-Kasyap-అమ్మమ్మ.wav",
+    "File:LL-Q8097 (tel)-Pravallika16-అమ్మమ్మ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "స్నేహితుడు",
+   "t": "snEhituDu",
+   "kind": "word",
+   "unit": "Family",
+   "commons": [
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-స్నేహితుడు.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఇల్లు",
+   "t": "illu",
+   "kind": "word",
+   "unit": "Family",
+   "commons": [
+    "File:LL-Q8097 (tel)-Jaganeddala-ఇల్లు.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-ఇల్లు.wav",
+    "File:LL-Q8097 (tel)-Pavani916-ఇల్లు.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-ఇల్లు.wav",
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-ఇల్లు.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "నీళ్ళు",
+   "t": "neeLLu",
+   "kind": "word",
+   "unit": "Food and drink",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-నీళ్ళు.wav",
+    "File:LL-Q8097 (tel)-Kasyap-నీళ్ళు.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "పాలు",
+   "t": "paalu",
+   "kind": "word",
+   "unit": "Food and drink",
+   "commons": [
+    "File:LL-Q8097 (tel)-Divya4232-పాలు.wav",
+    "File:LL-Q8097 (tel)-Kasyap-పాలు.wav",
+    "File:LL-Q8097 (tel)-Vjsuseela-పాలు.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-పాలు.wav",
+    "File:LL-Q8097 (tel)-Pravallika16-పాలు.wav",
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-పాలు.wav",
+    "File:LL-Q8097 (tel)-ప్రశాంతి-పాలు.wav"
+   ],
+   "corpus_hits": 3,
+   "sentence_exact": 0
+  },
+  {
+   "k": "భోజనం",
+   "t": "bhOjanam",
+   "kind": "word",
+   "unit": "Food and drink",
+   "commons": [
+    "File:LL-Q8097 (tel)-Tmamatha-భోజనం.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-భోజనం.wav",
+    "File:LL-Q8097 (tel)-ప్రశాంతి-భోజనం.wav",
+    "File:LL-Q8097 (tel)-Mounika Mudigonda-భోజనం.wav",
+    "File:LL-Q8097 (tel)-Jaganeddala-భోజనం.wav",
+    "File:LL-Q8097 (tel)-Kasyap-భోజనం.wav",
+    "File:LL-Q8097 (tel)-N Lakshmi devi-భోజనం.wav",
+    "File:LL-Q8097 (tel)-Pavani916-భోజనం.wav"
+   ],
+   "corpus_hits": 3,
+   "sentence_exact": 0
+  },
+  {
+   "k": "అన్నం",
+   "t": "annam",
+   "kind": "word",
+   "unit": "Food and drink",
+   "commons": [
+    "File:LL-Q8097 (tel)-Divya4232-అన్నం.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-అన్నం.wav"
+   ],
+   "corpus_hits": 1,
+   "sentence_exact": 0
+  },
+  {
+   "k": "కాఫీ",
+   "t": "kaafee",
+   "kind": "word",
+   "unit": "Food and drink",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-కాఫీ.wav",
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-కాఫీ.wav",
+    "File:LL-Q8097 (tel)-ప్రశాంతి-కాఫీ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "టీ",
+   "t": "Tee",
+   "kind": "word",
+   "unit": "Food and drink",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-టీ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "పండు",
+   "t": "panDu",
+   "kind": "word",
+   "unit": "Food and drink",
+   "commons": [
+    "File:LL-Q8097 (tel)-Divya4232-పండు.wav",
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-పండు.wav",
+    "File:LL-Q8097 (tel)-ప్రశాంతి-పండు.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-పండు.wav"
+   ],
+   "corpus_hits": 3,
+   "sentence_exact": 0
+  },
+  {
+   "k": "అరటిపండు",
+   "t": "araTipanDu",
+   "kind": "word",
+   "unit": "Food and drink",
+   "commons": [
+    "File:LL-Q8097 (tel)-Pravallika16-అరటిపండు.wav",
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-అరటిపండు.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-అరటిపండు.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఉప్పు",
+   "t": "uppu",
+   "kind": "word",
+   "unit": "Food and drink",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-ఉప్పు.wav",
+    "File:LL-Q8097 (tel)-Divya4232-ఉప్పు.wav",
+    "File:LL-Q8097 (tel)-ప్రశాంతి-ఉప్పు.wav",
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-ఉప్పు.wav"
+   ],
+   "corpus_hits": 3,
+   "sentence_exact": 0
+  },
+  {
+   "k": "చక్కెర",
+   "t": "chakkera",
+   "kind": "word",
+   "unit": "Food and drink",
+   "commons": [
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-చక్కెర.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-చక్కెర.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "కూరగాయలు",
+   "t": "kooragaayalu",
+   "kind": "word",
+   "unit": "Food and drink",
+   "commons": [
+    "File:LL-Q8097 (tel)-ప్రశాంతి-కూరగాయలు.wav",
+    "File:LL-Q8097 (tel)-Kasyap-కూరగాయలు.wav",
+    "File:LL-Q8097 (tel)-Jangu madavi-కూరగాయలు.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-కూరగాయలు.wav"
+   ],
+   "corpus_hits": 4,
+   "sentence_exact": 0
+  },
+  {
+   "k": "రొట్టె",
+   "t": "roTTe",
+   "kind": "word",
+   "unit": "Food and drink",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-రొట్టె.wav",
+    "File:LL-Q8097 (tel)-Jaganeddala-రొట్టె.wav",
+    "File:LL-Q8097 (tel)-ప్రశాంతి-రొట్టె.wav",
+    "File:LL-Q8097 (tel)-Pavani916-రొట్టె.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-రొట్టె.wav",
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-రొట్టె.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఎరుపు",
+   "t": "erupu",
+   "kind": "word",
+   "unit": "Colours",
+   "commons": [
+    "File:LL-Q8097 (tel)-ప్రశాంతి-ఎరుపు.wav",
+    "File:LL-Q8097 (tel)-Kasyap-ఎరుపు.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-ఎరుపు.wav",
+    "File:LL-Q8097 (tel)-Divya4232-ఎరుపు.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఆకుపచ్చ",
+   "t": "aakupachcha",
+   "kind": "word",
+   "unit": "Colours",
+   "commons": [
+    "File:LL-Q8097 (tel)-Divya4232-ఆకుపచ్చ.wav",
+    "File:LL-Q8097 (tel)-ప్రశాంతి-ఆకుపచ్చ.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-ఆకుపచ్చ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "నీలం",
+   "t": "neelam",
+   "kind": "word",
+   "unit": "Colours",
+   "commons": [
+    "File:LL-Q8097 (tel)-ప్రశాంతి-నీలం.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-నీలం.wav",
+    "File:LL-Q8097 (tel)-Kasyap-నీలం.wav",
+    "File:LL-Q8097 (tel)-Divya4232-నీలం.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "పసుపు",
+   "t": "pasupu",
+   "kind": "word",
+   "unit": "Colours",
+   "commons": [
+    "File:LL-Q8097 (tel)-ప్రశాంతి-పసుపు.wav",
+    "File:LL-Q8097 (tel)-Kasyap-పసుపు.wav",
+    "File:LL-Q8097 (tel)-Divya4232-పసుపు.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-పసుపు.wav"
+   ],
+   "corpus_hits": 3,
+   "sentence_exact": 0
+  },
+  {
+   "k": "తెలుపు",
+   "t": "telupu",
+   "kind": "word",
+   "unit": "Colours",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-తెలుపు.wav",
+    "File:LL-Q8097 (tel)-Kasyap-తెలుపు.wav",
+    "File:LL-Q8097 (tel)-ప్రశాంతి-తెలుపు.wav",
+    "File:LL-Q8097 (tel)-Divya4232-తెలుపు.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "నలుపు",
+   "t": "nalupu",
+   "kind": "word",
+   "unit": "Colours",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-నలుపు.wav",
+    "File:LL-Q8097 (tel)-Divya4232-నలుపు.wav",
+    "File:LL-Q8097 (tel)-Kasyap-నలుపు.wav",
+    "File:LL-Q8097 (tel)-ప్రశాంతి-నలుపు.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "నారింజ",
+   "t": "naarinja",
+   "kind": "word",
+   "unit": "Colours",
+   "commons": [
+    "File:LL-Q8097 (tel)-Divya4232-నారింజ.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-నారింజ.wav",
+    "File:LL-Q8097 (tel)-Kasyap-నారింజ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "రండి",
+   "t": "ranDi",
+   "kind": "word",
+   "unit": "Action words",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-రండి.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-రండి.wav",
+    "File:LL-Q8097 (tel)-Jaganeddala-రండి.wav",
+    "File:LL-Q8097 (tel)-Pavani916-రండి.wav"
+   ],
+   "corpus_hits": 4,
+   "sentence_exact": 0
+  },
+  {
+   "k": "వెళ్ళు",
+   "t": "veLLu",
+   "kind": "word",
+   "unit": "Action words",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-వెళ్ళు.wav"
+   ],
+   "corpus_hits": 6,
+   "sentence_exact": 0
+  },
+  {
+   "k": "తిను",
+   "t": "tinu",
+   "kind": "word",
+   "unit": "Action words",
+   "commons": [
+    "File:LL-Q8097 (tel)-Kasyap-తిను.wav",
+    "File:LL-Q8097 (tel)-Divya4232-తిను.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-తిను.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "తాగు",
+   "t": "taagu",
+   "kind": "word",
+   "unit": "Action words",
+   "commons": [
+    "File:LL-Q8097 (tel)-Kasyap-తాగు.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-తాగు.wav",
+    "File:LL-Q8097 (tel)-Divya4232-తాగు.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "చూడు",
+   "t": "chooDu",
+   "kind": "word",
+   "unit": "Action words",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-చూడు.wav",
+    "File:LL-Q8097 (tel)-Jaganeddala-చూడు.wav",
+    "File:LL-Q8097 (tel)-Pavani916-చూడు.wav",
+    "File:LL-Q8097 (tel)-Divya4232-చూడు.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-చూడు.wav"
+   ],
+   "corpus_hits": 1,
+   "sentence_exact": 0
+  },
+  {
+   "k": "చేయి",
+   "t": "chEyi",
+   "kind": "word",
+   "unit": "Action words",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-చేయి.wav",
+    "File:LL-Q8097 (tel)-Jaganeddala-చేయి.wav",
+    "File:LL-Q8097 (tel)-Pavani916-చేయి.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-చేయి.wav",
+    "File:LL-Q8097 (tel)-N Lakshmi devi-చేయి.wav"
+   ],
+   "corpus_hits": 1,
+   "sentence_exact": 0
+  },
+  {
+   "k": "కూర్చోండి",
+   "t": "koorchOnDi",
+   "kind": "word",
+   "unit": "Action words",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "కావాలి",
+   "t": "kaavaali",
+   "kind": "word",
+   "unit": "Action words",
+   "commons": [
+    "File:LL-Q8097 (tel)-Tmamatha-కావాలి.wav",
+    "File:LL-Q8097 (tel)-Pavani916-కావాలి.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-కావాలి.wav",
+    "File:LL-Q8097 (tel)-Jaganeddala-కావాలి.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "వద్దు",
+   "t": "vaddu",
+   "kind": "word",
+   "unit": "Action words",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-వద్దు.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "తెలుసు",
+   "t": "telusu",
+   "kind": "word",
+   "unit": "Action words",
+   "commons": [
+    "File:LL-Q8097 (tel)-N Lakshmi devi-తెలుసు.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-తెలుసు.wav",
+    "File:LL-Q8097 (tel)-Baswameenakshi-తెలుసు.wav",
+    "File:LL-Q8097 (tel)-Mounika Mudigonda-తెలుసు.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-తెలుసు.wav"
+   ],
+   "corpus_hits": 11,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఏమిటి",
+   "t": "Emiti",
+   "kind": "word",
+   "unit": "Questions and places",
+   "commons": [
+    "File:LL-Q8097 (tel)-Jishnu12684-ఏమిటి.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-ఏమిటి.wav",
+    "File:LL-Q8097 (tel)-Jithu EnrichIndegi-ఏమిటి.wav"
+   ],
+   "corpus_hits": 8,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఎవరు",
+   "t": "evaru",
+   "kind": "word",
+   "unit": "Questions and places",
+   "commons": [
+    "File:LL-Q8097 (tel)-N Lakshmi devi-ఎవరు.wav",
+    "File:LL-Q8097 (tel)-Jaganeddala-ఎవరు.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-ఎవరు.wav",
+    "File:LL-Q8097 (tel)-Pavani916-ఎవరు.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-ఎవరు.wav"
+   ],
+   "corpus_hits": 1,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఎక్కడ",
+   "t": "ekkaDa",
+   "kind": "word",
+   "unit": "Questions and places",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-ఎక్కడ.wav",
+    "File:LL-Q8097 (tel)-Jaganeddala-ఎక్కడ.wav",
+    "File:LL-Q8097 (tel)-Pavani916-ఎక్కడ.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-ఎక్కడ.wav"
+   ],
+   "corpus_hits": 6,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఎప్పుడు",
+   "t": "eppuDu",
+   "kind": "word",
+   "unit": "Questions and places",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-ఎప్పుడు.wav",
+    "File:LL-Q8097 (tel)-Jishnu12684-ఎప్పుడు.wav",
+    "File:LL-Q8097 (tel)-Jithu EnrichIndegi-ఎప్పుడు.wav",
+    "File:LL-Q8097 (tel)-Kasyap-ఎప్పుడు.wav",
+    "File:LL-Q8097 (tel)-Bhuvanaalla-ఎప్పుడు.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఎంత",
+   "t": "enta",
+   "kind": "word",
+   "unit": "Questions and places",
+   "commons": [
+    "File:LL-Q8097 (tel)-Jaganeddala-ఎంత.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-ఎంత.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-ఎంత.wav",
+    "File:LL-Q8097 (tel)-Pavani916-ఎంత.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఎందుకు",
+   "t": "enduku",
+   "kind": "word",
+   "unit": "Questions and places",
+   "commons": [
+    "File:LL-Q8097 (tel)-Tmamatha-ఎందుకు.wav",
+    "File:LL-Q8097 (tel)-Baswameenakshi-ఎందుకు.wav",
+    "File:LL-Q8097 (tel)-Pavani916-ఎందుకు.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-ఎందుకు.wav"
+   ],
+   "corpus_hits": 6,
+   "sentence_exact": 0
+  },
+  {
+   "k": "కుడివైపు",
+   "t": "kuDivaipu",
+   "kind": "word",
+   "unit": "Questions and places",
+   "commons": [],
+   "corpus_hits": 3,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఎడమవైపు",
+   "t": "eDamavaipu",
+   "kind": "word",
+   "unit": "Questions and places",
+   "commons": [],
+   "corpus_hits": 3,
+   "sentence_exact": 0
+  },
+  {
+   "k": "నేరుగా",
+   "t": "nErugaa",
+   "kind": "word",
+   "unit": "Questions and places",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-నేరుగా.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఇక్కడ",
+   "t": "ikkaDa",
+   "kind": "word",
+   "unit": "Questions and places",
+   "commons": [
+    "File:LL-Q8097 (tel)-Tmamatha-ఇక్కడ.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-ఇక్కడ.wav",
+    "File:LL-Q8097 (tel)-Pavani916-ఇక్కడ.wav",
+    "File:LL-Q8097 (tel)-Jaganeddala-ఇక్కడ.wav"
+   ],
+   "corpus_hits": 64,
+   "sentence_exact": 0
+  },
+  {
+   "k": "అక్కడ",
+   "t": "akkaDa",
+   "kind": "word",
+   "unit": "Questions and places",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-అక్కడ.wav",
+    "File:LL-Q8097 (tel)-Baswameenakshi-అక్కడ.wav",
+    "File:LL-Q8097 (tel)-Pavani916-అక్కడ.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-అక్కడ.wav",
+    "File:LL-Q8097 (tel)-Mounika Mudigonda-అక్కడ.wav"
+   ],
+   "corpus_hits": 10,
+   "sentence_exact": 0
+  },
+  {
+   "k": "దుకాణం",
+   "t": "dukaaNam",
+   "kind": "word",
+   "unit": "Questions and places",
+   "commons": [
+    "File:LL-Q8097 (tel)-Tmamatha-దుకాణం.wav",
+    "File:LL-Q8097 (tel)-Divya4232-దుకాణం.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "సోమవారం",
+   "t": "sOmavaaram",
+   "kind": "word",
+   "unit": "Days and time",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-సోమవారం.wav",
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-సోమవారం.wav"
+   ],
+   "corpus_hits": 4,
+   "sentence_exact": 0
+  },
+  {
+   "k": "మంగళవారం",
+   "t": "mangaLavaaram",
+   "kind": "word",
+   "unit": "Days and time",
+   "commons": [
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-మంగళవారం.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-మంగళవారం.wav",
+    "File:LL-Q8097 (tel)-Divya4232-మంగళవారం.wav",
+    "File:LL-Q8097 (tel)-Pravallika16-మంగళవారం.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "బుధవారం",
+   "t": "budhavaaram",
+   "kind": "word",
+   "unit": "Days and time",
+   "commons": [
+    "File:LL-Q8097 (tel)-Divya4232-బుధవారం.wav",
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-బుధవారం.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-బుధవారం.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "గురువారం",
+   "t": "guruvaaram",
+   "kind": "word",
+   "unit": "Days and time",
+   "commons": [
+    "File:LL-Q8097 (tel)-Divya4232-గురువారం.wav",
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-గురువారం.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-గురువారం.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "శుక్రవారం",
+   "t": "shukravaaram",
+   "kind": "word",
+   "unit": "Days and time",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-శుక్రవారం.wav",
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-శుక్రవారం.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "శనివారం",
+   "t": "shanivaaram",
+   "kind": "word",
+   "unit": "Days and time",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-శనివారం.wav",
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-శనివారం.wav",
+    "File:LL-Q8097 (tel)-Divya4232-శనివారం.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఆదివారం",
+   "t": "aadivaaram",
+   "kind": "word",
+   "unit": "Days and time",
+   "commons": [
+    "File:LL-Q8097 (tel)-Divya4232-ఆదివారం.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-ఆదివారం.wav",
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-ఆదివారం.wav"
+   ],
+   "corpus_hits": 5,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఈరోజు",
+   "t": "eerOju",
+   "kind": "word",
+   "unit": "Days and time",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-ఈరోజు.wav"
+   ],
+   "corpus_hits": 1,
+   "sentence_exact": 0
+  },
+  {
+   "k": "రేపు",
+   "t": "rEpu",
+   "kind": "word",
+   "unit": "Days and time",
+   "commons": [
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-రేపు.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-రేపు.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "నిన్న",
+   "t": "ninna",
+   "kind": "word",
+   "unit": "Days and time",
+   "commons": [
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-నిన్న.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-నిన్న.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఉదయం",
+   "t": "udayam",
+   "kind": "word",
+   "unit": "Days and time",
+   "commons": [
+    "File:LL-Q8097 (tel)-Jaganeddala-ఉదయం.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-ఉదయం.wav",
+    "File:LL-Q8097 (tel)-Pavani916-ఉదయం.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-ఉదయం.wav",
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-ఉదయం.wav",
+    "File:LL-Q8097 (tel)-Divya4232-ఉదయం.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "రాత్రి",
+   "t": "raatri",
+   "kind": "word",
+   "unit": "Days and time",
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-రాత్రి.wav",
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-రాత్రి.wav",
+    "File:LL-Q8097 (tel)-Jaganeddala-రాత్రి.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-రాత్రి.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "నాకు నీళ్ళు కావాలి",
+   "t": "naaku neeLLu kaavaali",
+   "kind": "sen",
+   "unit": "Real conversations",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ఇది ఎంత?",
+   "t": "idi enta?",
+   "kind": "sen",
+   "unit": "Real conversations",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "దుకాణం ఎక్కడ ఉంది?",
+   "t": "dukaaNam ekkaDa undi?",
+   "kind": "sen",
+   "unit": "Real conversations",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "భోజనం చేశారా?",
+   "t": "bhOjanam chEshaaraa?",
+   "kind": "sen",
+   "unit": "Real conversations",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "నాకు తెలుగు కొంచెం వచ్చు",
+   "t": "naaku telugu konchem vachchu",
+   "kind": "sen",
+   "unit": "Real conversations",
+   "commons": [],
+   "corpus_hits": 999,
+   "sentence_exact": 0
+  },
+  {
+   "k": "మీకు తెలుగు వచ్చా?",
+   "t": "meeku telugu vachchaa?",
+   "kind": "sen",
+   "unit": "Real conversations",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "కొంచెం నెమ్మదిగా మాట్లాడండి",
+   "t": "konchem nemmadigaa maaTlaaDanDi",
+   "kind": "sen",
+   "unit": "Real conversations",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "రండి, కూర్చోండి",
+   "t": "ranDi, koorchOnDi",
+   "kind": "sen",
+   "unit": "Real conversations",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  }
+ ]
+}
