@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bhasha Quest</title>
+<meta name="claude:search" content="A game-style language learning app for Kannada, taught from English or Hindi, in the spirit of Duolingo. Learners move along a winding level map from vowels and consonants to vowel signs, words and real sentences, with learn cards, quizzes, matching, word building, listening, unit tests, hearts, XP, streaks and a timed speed round. Bright yellow and red theme with chunky rounded buttons and a Kannada script chart.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Baloo+Tamma+2:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15111d);--ink:light-dark(#1d1726,#f3eefc);--mut:light-dark(#7a7289,#a59cb6);--card:light-dark(#f6f2fa,#211b2c);--line:light-dark(#e7e0ef,#342b43);--y:#ffc61a;--yd:#d9a400;--r:#d62839;--rd:#a81c2b;--ok:#0f9e8e;--okd:#0b7a6e;--okbg:light-dark(#dff6f2,#123a36);--badbg:light-dark(#fde3e6,#3d1820);--f:'Baloo 2','Baloo Tamma 2',system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.5 var(--f);overflow-x:clip;-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;cursor:pointer}
+.kn{font-family:'Baloo Tamma 2','Baloo 2',sans-serif}
+.btn{display:block;width:100%;border:0;border-radius:16px;padding:12px 18px;font-weight:800;font-size:17px;background:var(--ok);color:#fff;box-shadow:0 4px 0 var(--okd);min-height:50px}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--okd)}.btn:disabled{background:var(--line);color:var(--mut);box-shadow:0 4px 0 var(--line);cursor:default}
+.btn.alt{background:var(--card);color:var(--ink);box-shadow:0 4px 0 var(--line);border:2px solid var(--line)}
+.btn.red{background:var(--r);box-shadow:0 4px 0 var(--rd)}
+:focus-visible{outline:3px solid var(--r);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--y);color:#1d1726;box-shadow:0 3px 0 var(--yd)}
+.hd{max-width:760px;margin:auto;display:flex;align-items:center;gap:10px;padding:8px 16px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:20px;flex:1}
+.logo b{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--r);color:#fff;font-size:24px;box-shadow:0 3px 0 var(--rd);line-height:1}
+.stat{display:flex;align-items:center;gap:3px;font-weight:800;font-size:16px}
+.stat svg{width:22px;height:22px}
+</style>
+<header><div class="hd">
+  <div class="logo"><b class="kn">ಅ</b><span>Bhasha Quest</span></div>
+  <div class="stat" title="Day streak"><svg viewBox="0 0 24 24"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5 0 2 1 3 2 3-1-3 0-6 1-9.5z" fill="#e8590c"/><path d="M12 13c.6 1.6 2 2.3 2 4a2 2 0 0 1-4 0c0-1.2.8-2 2-4z" fill="#ffd43b"/></svg><span id="hStreak">0</span></div>
+  <div class="stat" title="XP"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z" fill="#d62839"/></svg><span id="hXp">0</span></div>
+</div></header>
+
+<style>
+main{max-width:760px;margin:auto;padding:16px 16px 110px}
+.hero{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:22px;padding:16px;margin-bottom:8px}
+.ring{width:86px;height:86px;position:relative}.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring span{position:absolute;inset:0;display:grid;place-items:center;font-weight:800;font-size:13px;text-align:center;line-height:1.1}
+.hero h2{margin:0;font-size:22px;line-height:1.15}.hero p{margin:2px 0 8px;color:var(--mut);font-size:14px}
+.bar{height:14px;border-radius:9px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;background:var(--y);border-radius:9px;transition:width .6s}
+.unit{margin:26px 0 8px;border-radius:20px;padding:14px 16px;color:#fff;display:flex;gap:12px;align-items:center;box-shadow:0 4px 0 rgba(0,0,0,.18)}
+.unit .n{font-size:13px;opacity:.9;font-weight:700}.unit h3{margin:0;font-size:20px;line-height:1.15}.unit .kn{font-size:26px;font-weight:700;margin-left:auto;opacity:.95}
+.unit.lock{filter:grayscale(1);opacity:.55}
+.path{display:flex;flex-direction:column;align-items:center;gap:14px;padding:12px 0}
+.node{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;background:none;border:0;padding:0}
+.node .c{width:74px;height:70px;border-radius:50%;display:grid;place-items:center;background:var(--uc);box-shadow:0 7px 0 rgba(0,0,0,.25);color:#fff;transition:transform .1s}
+.node:active .c{transform:translateY(4px)}
+.node .c svg{width:34px;height:34px}
+.node small{font-size:13px;color:var(--mut);font-weight:700;max-width:140px;text-align:center;line-height:1.2}
+.node.locked .c{background:var(--line);color:var(--mut);box-shadow:0 7px 0 light-dark(#cfc6da,#2a2236)}
+.node.done .c{background:var(--y);color:#1d1726;box-shadow:0 7px 0 var(--yd)}
+.node.cur .c{animation:pulse 1.6s infinite}
+.node.cur::before{content:attr(data-go);position:absolute;top:-34px;background:var(--bg);border:2px solid var(--line);color:var(--uc2);font-weight:800;padding:2px 12px;border-radius:10px;font-size:14px;white-space:nowrap}
+@keyframes pulse{50%{box-shadow:0 7px 0 rgba(0,0,0,.25),0 0 0 10px color-mix(in srgb,var(--uc) 25%,transparent)}}
+.node.test .c{border-radius:22px;width:84px}
+</style>
+<main id="view"><p>Loading…</p></main>
+
+<style>
+nav{position:fixed;bottom:0;left:0;right:0;z-index:6;background:var(--bg);border-top:2px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+nav div{max-width:760px;margin:auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+nav button{background:none;border:0;padding:8px 0 10px;display:flex;flex-direction:column;align-items:center;gap:1px;font-size:13px;font-weight:700;color:var(--mut);min-height:60px}
+nav button svg{width:26px;height:26px}
+nav button[aria-current]{color:var(--r)}
+</style>
+<nav><div id="tabs">
+  <button data-tab="learn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10 12 4l9 6v10H3z"/><path d="M9 20v-6h6v6"/></svg><span data-t="learn">Learn</span></button>
+  <button data-tab="letters"><svg viewBox="0 0 24 24"><text x="12" y="19" text-anchor="middle" font-size="19" font-weight="800" fill="currentColor" font-family="Baloo Tamma 2,sans-serif">ಕ</text></svg><span data-t="letters">Letters</span></button>
+  <button data-tab="practice"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h12l-2 7H8z"/><path d="M12 11v5M8 20h8"/></svg><span data-t="practice">Practice</span></button>
+  <button data-tab="me"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg><span data-t="me">Profile</span></button>
+</div></nav>
+
+<style>
+#play{position:fixed;inset:0;z-index:20;background:var(--bg);display:flex;flex-direction:column}
+#play[hidden]{display:none}
+.ptop{max-width:760px;width:100%;margin:auto;display:flex;align-items:center;gap:12px;padding:12px 16px;padding-top:max(12px,env(safe-area-inset-top))}
+.ptop>button{background:none;border:0;width:44px;height:44px;display:grid;place-items:center;color:var(--mut)}
+.ptop .bar{flex:1;height:16px}.ptop .bar i{background:var(--ok)}
+#phearts{display:flex;align-items:center;gap:3px;font-weight:800;color:var(--r)}#phearts svg{width:24px;height:24px}
+#pbody{flex:1;overflow-y:auto;max-width:760px;width:100%;margin:0 auto;padding:8px 16px 24px}
+#pfoot{border-top:2px solid var(--line);padding:14px 16px;padding-bottom:max(14px,env(safe-area-inset-bottom))}
+#pfoot>div{max-width:760px;margin:auto;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+#pfoot .btn{flex:1 1 200px}
+#pfoot.ok{background:var(--okbg);border-color:transparent}#pfoot.bad{background:var(--badbg);border-color:transparent}
+.fb{flex:1 1 100%;font-weight:800;font-size:20px;line-height:1.2}.fb small{display:block;font-weight:600;font-size:15px;margin-top:2px}
+#pfoot.ok .fb{color:var(--ok)}#pfoot.bad .fb{color:var(--r)}
+.q h2{font-size:22px;margin:6px 0 14px;line-height:1.2}
+.big{display:flex;align-items:center;justify-content:center;gap:14px;margin:8px 0 20px}
+.glyph{font-size:72px;line-height:1.1;font-weight:700;padding:10px 26px;border:2px solid var(--line);border-radius:22px;box-shadow:0 4px 0 var(--line);text-align:center}
+.glyph.sm{font-size:34px;padding:12px 20px}
+.spk{width:56px;height:56px;border-radius:16px;border:0;background:#2f7ff5;color:#fff;box-shadow:0 4px 0 #1b5fc4;display:grid;place-items:center;flex:none}
+.spk svg{width:28px;height:28px}.spk.huge{width:110px;height:110px;border-radius:28px}.spk.huge svg{width:56px;height:56px}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.opt{border:2px solid var(--line);background:var(--bg);border-radius:16px;padding:14px 10px;font-weight:700;font-size:18px;box-shadow:0 4px 0 var(--line);min-height:64px;line-height:1.2}
+.opt.kn{font-size:28px}
+.opt.sel{border-color:#2f7ff5;background:light-dark(#e6f0ff,#14264a);box-shadow:0 4px 0 #2f7ff5}
+.opt.right{border-color:var(--ok);background:var(--okbg);box-shadow:0 4px 0 var(--ok)}
+.opt.wrong{border-color:var(--r);background:var(--badbg);box-shadow:0 4px 0 var(--r)}
+.opt.gone{opacity:.25;pointer-events:none}
+.mcol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.mcol>div{display:grid;gap:12px}
+.ansline{min-height:70px;border-bottom:2px solid var(--line);display:flex;flex-wrap:wrap;gap:8px;padding:8px 0;margin-bottom:18px}
+.bank{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.tile{border:2px solid var(--line);background:var(--bg);border-radius:12px;padding:6px 14px;font-size:24px;font-weight:700;box-shadow:0 3px 0 var(--line);min-height:50px}
+.tile.used{visibility:hidden}
+.tile.w{font-size:20px}
+.card{text-align:center;padding:8px 0}
+.card .glyph{font-size:96px;display:inline-block;min-width:160px}
+.card .pr{font-size:26px;font-weight:800;margin:14px 0 0}
+.card .me{font-size:20px;font-weight:700;color:var(--mut)}
+.card .hint{background:var(--card);border-radius:14px;padding:10px 14px;margin:14px auto 0;max-width:420px;font-size:16px}
+.chips{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin-top:12px}
+.chips span{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:2px 10px;font-size:22px}
+.dots{display:flex;gap:6px;justify-content:center;margin:6px 0 14px}.dots i{width:9px;height:9px;border-radius:50%;background:var(--line)}.dots i.on{background:var(--ok)}
+.tag{display:inline-block;background:var(--y);color:#1d1726;font-weight:800;border-radius:9px;padding:2px 10px;font-size:13px}
+.end{text-align:center;padding-top:30px}.end h2{font-size:32px;margin:10px 0 4px;line-height:1.1}
+.tiles3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:22px 0}
+.tiles3 div{border:2px solid var(--line);border-radius:16px;padding:8px}.tiles3 b{display:block;font-size:24px}.tiles3 span{font-size:13px;color:var(--mut);font-weight:700}
+.timer{font-weight:800;font-size:18px;color:var(--r)}
+.conf{position:fixed;top:-20px;width:10px;height:16px;z-index:30;animation:fall 2.4s linear forwards;border-radius:2px}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+</style>
+<div id="play" hidden>
+  <div class="ptop"><button id="px" aria-label="Close"><svg viewBox="0 0 24 24" width="26" height="26" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button><div class="bar"><i id="pfill" style="width:0"></i></div><div id="phearts"></div></div>
+  <div id="pbody"></div>
+  <div id="pfoot"><div></div></div>
+</div>
+
+<style>
+.sec h2{font-size:24px;margin:8px 0 2px}.sec>p{color:var(--mut);margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(72px,1fr));gap:8px;margin-bottom:22px}
+.lt{border:2px solid var(--line);border-radius:14px;background:var(--bg);padding:6px 2px;text-align:center;box-shadow:0 3px 0 var(--line)}
+.lt b{display:block;font-size:30px;line-height:1.15}.lt span{font-size:13px;color:var(--mut);font-weight:700}
+.lt.s1{border-color:#ffd970}.lt.s2{background:light-dark(#fff6d6,#2f2712);border-color:var(--y)}.lt.s3{background:var(--y);border-color:var(--yd);color:#1d1726}.lt.s3 span{color:#5b4a00}
+.detail{display:flex;gap:14px;align-items:center;background:var(--card);border-radius:18px;padding:12px 14px;margin-bottom:16px;position:sticky;top:64px;z-index:2;border:2px solid var(--line)}
+.detail b{font-size:46px;line-height:1}
+.pcard{display:flex;gap:14px;align-items:center;border:2px solid var(--line);border-radius:20px;padding:16px;margin-bottom:14px;background:var(--bg);box-shadow:0 4px 0 var(--line);width:100%;text-align:left}
+.pcard .ic{width:60px;height:60px;border-radius:16px;display:grid;place-items:center;flex:none;color:#fff;font-size:28px;font-weight:800}
+.pcard h3{margin:0;font-size:19px;line-height:1.2}.pcard p{margin:2px 0 0;color:var(--mut);font-size:14px}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0 22px}
+.stats div{border:2px solid var(--line);border-radius:16px;padding:10px 14px}.stats b{display:block;font-size:26px;line-height:1.2}.stats span{color:var(--mut);font-size:14px;font-weight:700}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:2px solid var(--line)}
+.seg{display:flex;border:2px solid var(--line);border-radius:12px;overflow:hidden}.seg button{border:0;background:none;padding:8px 14px;font-weight:700;min-height:44px}.seg button[aria-pressed=true]{background:var(--y);color:#1d1726}
+.langs{display:grid;gap:8px;margin:10px 0}.langs div{display:flex;justify-content:space-between;align-items:center;border:2px solid var(--line);border-radius:14px;padding:8px 14px}
+.langs .on{border-color:var(--ok);background:var(--okbg)}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:12px;font-weight:700;z-index:40;max-width:90vw;text-align:center}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:50;display:grid;place-items:center;padding:16px}
+.modal>div{background:var(--bg);border-radius:20px;padding:20px;max-width:380px;width:100%;display:grid;gap:12px}
+.note{font-size:14px;color:var(--mut)}
+</style>
+
+<script>
+{
+/* ---------- course data: Kannada ---------- */
+const P=s=>s.trim().split('\n').map(r=>{const [k,t,d,e,h,sk,sd]=r.trim().split('|');return {k,t,d,e,h:h||(d+' जैसा'),sk,sd}});
+const UNITS=[
+{kind:'let',c:'#e8a317',kn:'ಸ್ವರಗಳು',en:'Vowels',hi:'स्वर',ls:[P(`
+ಅ|a|अ|a as in "about"|अ जैसा
+ಆ|aa|आ|aa as in "father"|आ जैसा
+ಇ|i|इ|i as in "sit"|इ जैसा
+ಈ|ii|ई|ee as in "see"|ई जैसा
+ಉ|u|उ|u as in "put"|उ जैसा
+ಊ|uu|ऊ|oo as in "moon"|ऊ जैसा`),P(`
+ಋ|ru|ऋ|ru as in "rook" (used in Sanskrit words)|ऋ जैसा
+ಎ|e|ऎ|short e as in "pet"|छोटा ए (ए को जल्दी बोलें)
+ಏ|ee|ए|long e as in "they"|लंबा ए, जैसे "पेट"
+ಐ|ai|ऐ|ai as in "aisle"|ऐ जैसा`),P(`
+ಒ|o|ऒ|short o (say "o" quickly)|छोटा ओ (ओ को जल्दी बोलें)
+ಓ|oo|ओ|long o as in "go"|लंबा ओ, जैसे "मोर"
+ಔ|au|औ|au as in "out"|औ जैसा
+ಅಂ|am|अं|a nasal "m" ending (anusvara)|अं जैसा (अनुस्वार)
+ಅಃ|ah|अः|a soft breathy "h" (visarga)|अः जैसा (विसर्ग)`)]},
+{kind:'let',c:'#d62839',kn:'ವ್ಯಂಜನ ೧',en:'Consonants 1',hi:'व्यंजन 1',ls:[P(`
+ಕ|ka|क|k as in "kite"
+ಖ|kha|ख|breathy k (k + h)
+ಗ|ga|ग|g as in "go"
+ಘ|gha|घ|breathy g (g + h)
+ಙ|nga|ङ|ng as in "sing"|ङ (जैसे "अंग")`),P(`
+ಚ|cha|च|ch as in "chair"
+ಛ|chha|छ|breathy ch
+ಜ|ja|ज|j as in "jam"
+ಝ|jha|झ|breathy j
+ಞ|nya|ञ|ny as in "canyon"`)]},
+{kind:'let',c:'#0f9e8e',kn:'ವ್ಯಂಜನ ೨',en:'Consonants 2',hi:'व्यंजन 2',ls:[P(`
+ಟ|Ta|ट|hard t, tongue curled back
+ಠ|Tha|ठ|breathy hard t
+ಡ|Da|ड|hard d, tongue curled back
+ಢ|Dha|ढ|breathy hard d
+ಣ|Na|ण|hard n, tongue curled back`),P(`
+ತ|ta|त|soft t, tongue on teeth
+ಥ|tha|थ|breathy soft t
+ದ|da|द|soft d as in "the"
+ಧ|dha|ध|breathy soft d
+ನ|na|न|n as in "nut"`),P(`
+ಪ|pa|प|p as in "pen"
+ಫ|pha|फ|breathy p (or f)
+ಬ|ba|ब|b as in "bat"
+ಭ|bha|भ|breathy b
+ಮ|ma|म|m as in "mat"`)]},
+{kind:'let',c:'#4c4cd6',kn:'ವ್ಯಂಜನ ೩',en:'Consonants 3',hi:'व्यंजन 3',ls:[P(`
+ಯ|ya|य|y as in "yes"
+ರ|ra|र|r as in "run" (light tap)
+ಲ|la|ल|l as in "love"
+ವ|va|व|v / w as in "van"`),P(`
+ಶ|sha|श|sh as in "shoe"
+ಷ|Sha|ष|sh with tongue curled back
+ಸ|sa|स|s as in "sun"
+ಹ|ha|ह|h as in "hat"
+ಳ|La|ळ|l with tongue curled back|ळ (मराठी वाला ळ)`)]},
+{kind:'let',c:'#f27a1a',kn:'ಗುಣಿತಾಕ್ಷರ',en:'Vowel signs',hi:'मात्राएँ',ls:[P(`
+ಕಾ|kaa|का|ka + aa sign ಾ|क + ा
+ಕಿ|ki|कि|ka + i sign ಿ|क + ि
+ಕೀ|kii|की|ka + ii sign ೀ|क + ी
+ಕು|ku|कु|ka + u sign ು|क + ु
+ಕೂ|kuu|कू|ka + uu sign ೂ|क + ू`),P(`
+ಕೃ|kru|कृ|ka + ru sign ೃ|क + ृ
+ಕೆ|ke|कॆ|ka + short e sign ೆ|क + छोटी ए की मात्रा
+ಕೇ|kee|के|ka + long ee sign ೇ|क + े
+ಕೈ|kai|कै|ka + ai sign ೈ|क + ै`),P(`
+ಕೊ|ko|कॊ|ka + short o sign ೊ|क + छोटी ओ की मात्रा
+ಕೋ|koo|को|ka + long oo sign ೋ|क + ो
+ಕೌ|kau|कौ|ka + au sign ೌ|क + ौ
+ಕಂ|kam|कं|ka + anusvara ಂ|क + ं
+ಕಃ|kah|कः|ka + visarga ಃ|क + ः`),P(`
+ಮಾ|maa|मा|ma + aa|म + ा
+ನೀ|nii|नी|na + ii|न + ी
+ರು|ru|रु|ra + u|र + ु
+ಬೆ|be|बॆ|ba + short e|ब + छोटा े
+ತೋ|too|तो|ta + long oo|त + ो
+ಹೂ|huu|हू|ha + uu|ह + ू`),P(`
+ಪೈ|pai|पै|pa + ai|प + ै
+ಗಿ|gi|गि|ga + i|ग + ि
+ದೊ|do|दॊ|da + short o|द + छोटा ो
+ಲೀ|lii|ली|la + ii|ल + ी
+ವೇ|vee|वे|va + long ee|व + े
+ಸೌ|sau|सौ|sa + au|स + ौ`)]},
+{kind:'let',c:'#d6338a',kn:'ಒತ್ತಕ್ಷರ',en:'Double letters',hi:'संयुक्त अक्षर',ls:[P(`
+ಕ್ಕ|kka|क्क|double k, as in ಅಕ್ಕ (akka)|क्क, जैसे ಅಕ್ಕ (अक्क)
+ತ್ತ|tta|त्त|double t, as in ಹತ್ತು (hattu)|त्त, जैसे ಹತ್ತು (हत्तु)
+ನ್ನ|nna|न्न|double n, as in ಅನ್ನ (anna)|न्न, जैसे ಅನ್ನ (अन्न)
+ಮ್ಮ|mma|म्म|double m, as in ಅಮ್ಮ (amma)|म्म, जैसे ಅಮ್ಮ (अम्म)
+ಪ್ಪ|ppa|प्प|double p, as in ಅಪ್ಪ (appa)|प्प, जैसे ಅಪ್ಪ (अप्प)
+ಲ್ಲ|lla|ल्ल|double l, as in ಇಲ್ಲ (illa)|ल्ल, जैसे ಇಲ್ಲ (इल्ल)`),P(`
+ಣ್ಣ|NNa|ण्ण|double hard n, as in ಹಣ್ಣು (haNNu)|ण्ण, जैसे ಹಣ್ಣು (हण्णु)
+ಸ್ವ|swa|स्व|s + v, as in ಸ್ವಲ್ಪ (swalpa)|स्व, जैसे ಸ್ವಲ್ಪ (स्वल्प)
+ನ್ಯ|nya|न्य|n + y, as in ಧನ್ಯವಾದ (dhanyavaada)|न्य, जैसे ಧನ್ಯವಾದ (धन्यवाद)
+ಸ್ಕ|ska|स्क|s + k, as in ನಮಸ್ಕಾರ (namaskaara)|स्क, जैसे ನಮಸ್ಕಾರ (नमस्कार)
+ಕ್ಷ|ksha|क्ष|k + sh, as in ಕ್ಷಮಿಸಿ (kshamisi)|क्ष, जैसे ಕ್ಷಮಿಸಿ (क्षमिसि)
+ಲ್ಕ|lka|ल्क|l + k, as in ನಾಲ್ಕು (naalku)|ल्क, जैसे ನಾಲ್ಕು (नाल्कु)`)]},
+{kind:'word',c:'#e8a317',kn:'ನಮಸ್ಕಾರ',en:'Greetings',hi:'अभिवादन',ls:[P(`
+ನಮಸ್ಕಾರ|namaskaara|नमस्कार|hello|नमस्ते
+ಹೌದು|houdu|हौदु|yes|हाँ
+ಇಲ್ಲ|illa|इल्ल|no / not there|नहीं
+ಸರಿ|sari|सरि|okay / right|ठीक है
+ಧನ್ಯವಾದಗಳು|dhanyavaadagaLu|धन्यवादगळु|thank you|धन्यवाद
+ಕ್ಷಮಿಸಿ|kshamisi|क्षमिसि|sorry / excuse me|माफ़ कीजिए`),P(`
+ಹೇಗಿದ್ದೀರಾ?|hEgiddeeraa?|हेगिद्दीरा?|how are you?|आप कैसे हैं?
+ನಾನು ಚೆನ್ನಾಗಿದ್ದೀನಿ|naanu chennaagiddeeni|नानु चॆन्नागिद्दीनि|I am fine|मैं ठीक हूँ
+ನಿಮ್ಮ ಹೆಸರು ಏನು?|nimma hesaru Enu?|निम्म हॆसरु एनु?|what is your name?|आपका नाम क्या है?
+ನನ್ನ ಹೆಸರು|nanna hesaru|नन्न हॆसरु|my name is…|मेरा नाम… है
+ಹೋಗಿ ಬನ್ನಿ|hOgi banni|होगि बन्नि|goodbye (go and come back)|फिर मिलेंगे
+ಗೊತ್ತಿಲ್ಲ|gottilla|गॊत्तिल्ल|I don't know|पता नहीं`)]},
+{kind:'let',c:'#d62839',kn:'ಅಂಕಿಗಳು',en:'Kannada digits',hi:'कन्नड़ अंक',ls:[P(`
+೦|0|0|zero: ಸೊನ್ನೆ (sonne)|शून्य: ಸೊನ್ನೆ (सॊन्ने)|ಸೊನ್ನೆ|सॊन्ने
+೧|1|1|one: ಒಂದು (ondu)|एक: ಒಂದು (ओंदु)|ಒಂದು|ओंदु
+೨|2|2|two: ಎರಡು (eraDu)|दो: ಎರಡು (एरडु)|ಎರಡು|एरडु
+೩|3|3|three: ಮೂರು (mooru)|तीन: ಮೂರು (मूरु)|ಮೂರು|मूरु
+೪|4|4|four: ನಾಲ್ಕು (naalku)|चार: ನಾಲ್ಕು (नाल्कु)|ನಾಲ್ಕು|नाल्कु`),P(`
+೫|5|5|five: ಐದು (aidu)|पाँच: ಐದು (ऐदु)|ಐದು|ऐदु
+೬|6|6|six: ಆರು (aaru)|छह: ಆರು (आरु)|ಆರು|आरु
+೭|7|7|seven: ಏಳು (eeLu)|सात: ಏಳು (एळु)|ಏಳು|एळु
+೮|8|8|eight: ಎಂಟು (enTu)|आठ: ಎಂಟು (एंटु)|ಎಂಟು|एंटु
+೯|9|9|nine: ಒಂಬತ್ತು (ombattu)|नौ: ಒಂಬತ್ತು (ओंबत्तु)|ಒಂಬತ್ತು|ओंबत्तु`)]},
+{kind:'word',c:'#0f9e8e',kn:'ಎಣಿಕೆ',en:'Counting 1–10',hi:'गिनती 1–10',ls:[P(`
+ಒಂದು|ondu|ओंदु|one|एक
+ಎರಡು|eraDu|एरडु|two|दो
+ಮೂರು|mooru|मूरु|three|तीन
+ನಾಲ್ಕು|naalku|नाल्कु|four|चार
+ಐದು|aidu|ऐदु|five|पाँच`),P(`
+ಆರು|aaru|आरु|six|छह
+ಏಳು|eeLu|एळु|seven|सात
+ಎಂಟು|enTu|एंटु|eight|आठ
+ಒಂಬತ್ತು|ombattu|ओंबत्तु|nine|नौ
+ಹತ್ತು|hattu|हत्तु|ten|दस`)]},
+{kind:'word',c:'#4c4cd6',kn:'ನಾನು ನೀನು',en:'Me and you',hi:'मैं और तुम',ls:[P(`
+ನಾನು|naanu|नानु|I|मैं
+ನೀನು|neenu|नीनु|you (casual)|तू / तुम
+ನೀವು|neevu|नीवु|you (respectful)|आप
+ನಾವು|naavu|नावु|we|हम`),P(`
+ಅವನು|avanu|अवनु|he|वह (लड़का)
+ಅವಳು|avaLu|अवळु|she|वह (लड़की)
+ಅವರು|avaru|अवरु|they / he or she (respectful)|वे / वो (आदर से)
+ಇದು|idu|इदु|this (thing)|यह (चीज़)
+ಅದು|adu|अदु|that (thing)|वह (चीज़)`)]},
+{kind:'word',c:'#f27a1a',kn:'ಕುಟುಂಬ',en:'Family',hi:'परिवार',ls:[P(`
+ಅಮ್ಮ|amma|अम्म|mother|माँ
+ಅಪ್ಪ|appa|अप्प|father|पिता / पापा
+ಅಣ್ಣ|aNNa|अण्ण|elder brother|बड़ा भाई
+ಅಕ್ಕ|akka|अक्क|elder sister|बड़ी बहन
+ತಮ್ಮ|tamma|तम्म|younger brother|छोटा भाई
+ತಂಗಿ|tangi|तंगि|younger sister|छोटी बहन`),P(`
+ಮಗ|maga|मग|son|बेटा
+ಮಗಳು|magaLu|मगळु|daughter|बेटी
+ಅಜ್ಜ|ajja|अज्ज|grandfather|दादा / नाना
+ಅಜ್ಜಿ|ajji|अज्जि|grandmother|दादी / नानी
+ಸ್ನೇಹಿತ|snEhita|स्नेहित|friend|दोस्त
+ಮನೆ|mane|मनॆ|house / home|घर`)]},
+{kind:'word',c:'#d6338a',kn:'ಊಟ',en:'Food and drink',hi:'खाना-पीना',ls:[P(`
+ನೀರು|neeru|नीरु|water|पानी
+ಹಾಲು|haalu|हालु|milk|दूध
+ಊಟ|ooTa|ऊट|meal|खाना (भोजन)
+ಅನ್ನ|anna|अन्न|cooked rice|भात (पका चावल)
+ಕಾಫಿ|kaaphi|काफ़ि|coffee|कॉफ़ी
+ಚಹಾ|chahaa|चहा|tea|चाय`),P(`
+ಹಣ್ಣು|haNNu|हण्णु|fruit|फल
+ಬಾಳೆಹಣ್ಣು|baaLehaNNu|बाळॆहण्णु|banana|केला
+ಉಪ್ಪು|uppu|उप्पु|salt|नमक
+ಸಕ್ಕರೆ|sakkare|सक्करॆ|sugar|चीनी
+ತರಕಾರಿ|tarakaari|तरकारि|vegetables|सब्ज़ी
+ರೊಟ್ಟಿ|roTTi|रॊट्टि|roti / flatbread|रोटी`)]},
+{kind:'word',c:'#e8a317',kn:'ಬಣ್ಣಗಳು',en:'Colours',hi:'रंग',ls:[P(`
+ಕೆಂಪು|kempu|कॆंपु|red|लाल
+ಹಸಿರು|hasiru|हसिरु|green|हरा
+ನೀಲಿ|neeli|नीलि|blue|नीला
+ಹಳದಿ|haLadi|हळदि|yellow|पीला`),P(`
+ಬಿಳಿ|biLi|बिळि|white|सफ़ेद
+ಕಪ್ಪು|kappu|कप्पु|black|काला
+ಕಿತ್ತಳೆ|kittaLe|कित्तळॆ|orange|नारंगी`)]},
+{kind:'word',c:'#d62839',kn:'ಕ್ರಿಯೆಗಳು',en:'Action words',hi:'क्रियाएँ',ls:[P(`
+ಬನ್ನಿ|banni|बन्नि|come (polite)|आइए
+ಹೋಗು|hOgu|होगु|go|जाओ
+ತಿನ್ನು|tinnu|तिन्नु|eat|खाओ
+ಕುಡಿ|kuDi|कुडि|drink|पियो
+ನೋಡು|nODu|नोडु|look / see|देखो`),P(`
+ಮಾಡು|maaDu|माडु|do / make|करो
+ಕುಳಿತುಕೊಳ್ಳಿ|kuLitukoLLi|कुळितुकॊळ्ळि|please sit|बैठिए
+ಬೇಕು|bEku|बेकु|want / need|चाहिए
+ಬೇಡ|bEDa|बेड|don't want|नहीं चाहिए
+ಗೊತ್ತು|gottu|गॊत्तु|(I) know|पता है`)]},
+{kind:'word',c:'#0f9e8e',kn:'ಪ್ರಶ್ನೆಗಳು',en:'Questions and places',hi:'सवाल और जगहें',ls:[P(`
+ಏನು|Enu|एनु|what|क्या
+ಯಾರು|yaaru|यारु|who|कौन
+ಎಲ್ಲಿ|elli|एल्लि|where|कहाँ
+ಯಾವಾಗ|yaavaaga|यावाग|when|कब
+ಎಷ್ಟು|eshTu|एष्टु|how much / how many|कितना
+ಯಾಕೆ|yaake|याकॆ|why|क्यों`),P(`
+ಬಲಕ್ಕೆ|balakke|बलक्कॆ|to the right|दाईं ओर
+ಎಡಕ್ಕೆ|eDakke|एडक्कॆ|to the left|बाईं ओर
+ನೇರವಾಗಿ|nEravaagi|नेरवागि|straight ahead|सीधे
+ಇಲ್ಲಿ|illi|इल्लि|here|यहाँ
+ಅಲ್ಲಿ|alli|अल्लि|there|वहाँ
+ಅಂಗಡಿ|angaDi|अंगडि|shop|दुकान`)]},
+{kind:'word',c:'#4c4cd6',kn:'ದಿನಗಳು',en:'Days and time',hi:'दिन और समय',ls:[P(`
+ಸೋಮವಾರ|sOmavaara|सोमवार|Monday|सोमवार
+ಮಂಗಳವಾರ|mangaLavaara|मंगळवार|Tuesday|मंगलवार
+ಬುಧವಾರ|budhavaara|बुधवार|Wednesday|बुधवार
+ಗುರುವಾರ|guruvaara|गुरुवार|Thursday|गुरुवार`),P(`
+ಶುಕ್ರವಾರ|shukravaara|शुक्रवार|Friday|शुक्रवार
+ಶನಿವಾರ|shanivaara|शनिवार|Saturday|शनिवार
+ಭಾನುವಾರ|bhaanuvaara|भानुवार|Sunday|रविवार`),P(`
+ಇವತ್ತು|ivattu|इवत्तु|today|आज
+ನಾಳೆ|naaLe|नाळॆ|tomorrow|आने वाला कल
+ನಿನ್ನೆ|ninne|निन्नॆ|yesterday|बीता हुआ कल
+ಬೆಳಿಗ್ಗೆ|beLigge|बॆळिग्गॆ|morning|सुबह
+ರಾತ್ರಿ|raatri|रात्रि|night|रात`)]},
+{kind:'sen',c:'#f27a1a',kn:'ಮಾತುಕತೆ',en:'Real conversations',hi:'असली बातचीत',ls:[P(`
+ನನಗೆ ನೀರು ಬೇಕು|nanage neeru bEku|ननगॆ नीरु बेकु|I want water.|मुझे पानी चाहिए।
+ಇದು ಎಷ್ಟು?|idu eshTu?|इदु एष्टु?|How much is this?|यह कितने का है?
+ಅಂಗಡಿ ಎಲ್ಲಿದೆ?|angaDi ellide?|अंगडि एल्लिदॆ?|Where is the shop?|दुकान कहाँ है?
+ಊಟ ಆಯ್ತಾ?|ooTa aaytaa?|ऊट आय्ता?|Have you eaten?|खाना हो गया?`),P(`
+ನನಗೆ ಕನ್ನಡ ಸ್ವಲ್ಪ ಬರುತ್ತೆ|nanage kannaDa swalpa barutte|ननगॆ कन्नड स्वल्प बरुत्तॆ|I know a little Kannada.|मुझे थोड़ी कन्नड़ आती है।
+ನಿಮಗೆ ಕನ್ನಡ ಬರುತ್ತಾ?|nimage kannaDa baruttaa?|निमगॆ कन्नड बरुत्ता?|Do you know Kannada?|क्या आपको कन्नड़ आती है?
+ಸ್ವಲ್ಪ ನಿಧಾನವಾಗಿ ಮಾತಾಡಿ|swalpa nidhaanavaagi maataaDi|स्वल्प निधानवागि माताडि|Please speak a little slowly.|थोड़ा धीरे बोलिए।
+ಬನ್ನಿ, ಕುಳಿತುಕೊಳ್ಳಿ|banni, kuLitukoLLi|बन्नि, कुळितुकॊळ्ळि|Come, please sit.|आइए, बैठिए।`)]}
+];
+const ALL=[];UNITS.forEach((u,ui)=>u.ls.forEach((l,li)=>l.forEach(it=>{it.u=ui;it.l=li;ALL.push(it)})));
+
+/* ---------- UI text ---------- */
+const T={en:{learn:'Learn',letters:'Letters',practice:'Practice',me:'Profile',unit:'Unit',lesson:'Lesson',test:'Unit test',start:'Start',check:'Check',cont:'Continue',next:'Next',back:'Back',startQuiz:'Start quiz',skip:'Skip to quiz',nice:['Nice!','Great job!','Correct!','Excellent!','Shabaash!'],wrongA:'Correct answer:',whatMeans:'What does this mean?',whatSound:'Which sound is this?',pickKn:'Pick the Kannada for',listen:'What do you hear?',match:'Match the pairs',build:'Build the word',sen:'Write this in Kannada',locked:'Finish the step before this first',known:'of Kannada learned',goal:'Daily goal',newLearn:'New in this lesson',tapHear:'Tap the speaker to hear it',lessonDone:'Lesson complete!',out:'Out of hearts',outP:'Mistakes happen. Try the lesson again.',retry:'Try again',xp:'XP',acc:'Accuracy',learnedN:'Learned',testPass:'Unit passed!',testFail:'Not quite yet',testP:'You need 80% to pass. Review and try again.',testIntro:'15 questions from the whole unit. Score 80% to unlock the next unit.',score:'Score',chartP:'Tap any letter to hear it. Colours show how well you know it.',review:'Smart review',reviewP:'Your weakest words and letters, brought back to strengthen them',speed:'Speed round',speedP:'60 seconds. Answer as many as you can.',listenD:'Listening drill',listenDP:'Hear Kannada and pick what you heard',best:'Best',nothing:'Finish a lesson first, then practice here.',time:'Time',base:'I learn from',course:'Courses',soon:'Coming soon',dgoal:'Daily goal',sound:'Sound effects',voice:'Voice',reset:'Reset progress',resetQ:'Delete all progress on this device?',cancel:'Cancel',yes:'Yes, reset',streak:'Day streak',lvl:'Level',lettersK:'Letters known',wordsK:'Words known',on:'On',off:'Off',rank:['Newcomer','Explorer','Reader','Speaker','Conversationalist','Kannada star'],go:'START',kannadaVoice:'Kannada voice',hindiVoice:'Hindi voice reading the Devanagari spelling',noVoice:'No speech voice found on this device',voiceTip:'For a native Kannada voice on Android, install Google Text-to-speech and add Kannada.',lessonOf:'Lesson',ofU:'Unit'},
+hi:{learn:'सीखें',letters:'अक्षर',practice:'अभ्यास',me:'प्रोफ़ाइल',unit:'यूनिट',lesson:'पाठ',test:'यूनिट टेस्ट',start:'शुरू',check:'जाँचें',cont:'आगे',next:'अगला',back:'पीछे',startQuiz:'क्विज़ शुरू करें',skip:'सीधे क्विज़',nice:['बढ़िया!','शाबाश!','सही!','बहुत ख़ूब!','कमाल!'],wrongA:'सही उत्तर:',whatMeans:'इसका मतलब क्या है?',whatSound:'यह कौन-सी ध्वनि है?',pickKn:'कन्नड़ में चुनें:',listen:'आपने क्या सुना?',match:'जोड़े मिलाएँ',build:'शब्द बनाएँ',sen:'इसे कन्नड़ में लिखें',locked:'पहले पिछला चरण पूरा करें',known:'कन्नड़ सीख ली',goal:'आज का लक्ष्य',newLearn:'इस पाठ में नया',tapHear:'सुनने के लिए स्पीकर दबाएँ',lessonDone:'पाठ पूरा!',out:'दिल ख़त्म',outP:'गलतियाँ होती हैं। पाठ दोबारा करें।',retry:'फिर से',xp:'XP',acc:'सटीकता',learnedN:'सीखे',testPass:'यूनिट पास!',testFail:'अभी नहीं',testP:'पास होने के लिए 80% चाहिए। दोहराकर फिर कोशिश करें।',testIntro:'पूरी यूनिट से 15 सवाल। अगली यूनिट खोलने के लिए 80% लाएँ।',score:'स्कोर',chartP:'किसी भी अक्षर को सुनने के लिए दबाएँ। रंग बताता है कि आप उसे कितना जानते हैं।',review:'स्मार्ट दोहराव',reviewP:'आपके सबसे कमज़ोर शब्द और अक्षर, मज़बूत करने के लिए',speed:'स्पीड राउंड',speedP:'60 सेकंड। जितने हो सकें, जवाब दें।',listenD:'सुनने का अभ्यास',listenDP:'कन्नड़ सुनें और सही चुनें',best:'सबसे अच्छा',nothing:'पहले एक पाठ पूरा करें, फिर यहाँ अभ्यास करें।',time:'समय',base:'मैं सीखता/सीखती हूँ',course:'कोर्स',soon:'जल्द आ रहा है',dgoal:'रोज़ का लक्ष्य',sound:'आवाज़ प्रभाव',voice:'आवाज़',reset:'प्रगति मिटाएँ',resetQ:'इस डिवाइस की सारी प्रगति मिटा दें?',cancel:'रद्द करें',yes:'हाँ, मिटाएँ',streak:'दिन लगातार',lvl:'लेवल',lettersK:'अक्षर आते हैं',wordsK:'शब्द आते हैं',on:'चालू',off:'बंद',rank:['नया शिष्य','खोजी','पाठक','वक्ता','बातूनी','कन्नड़ सितारा'],go:'शुरू',kannadaVoice:'कन्नड़ आवाज़',hindiVoice:'हिंदी आवाज़ देवनागरी उच्चारण पढ़ती है',noVoice:'इस डिवाइस पर कोई आवाज़ नहीं मिली',voiceTip:'Android पर असली कन्नड़ आवाज़ के लिए Google Text-to-speech में कन्नड़ जोड़ें।',lessonOf:'पाठ',ofU:'यूनिट'}};
+
+/* ---------- state ---------- */
+const KEY='bhashaquest.kn.v1';
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const fresh=()=>({base:'en',xp:0,streak:0,last:'',day:'',dxp:0,goal:30,done:{},tests:{},str:{},sound:true,bestSpeed:0});
+let st=fresh();
+try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s)st=Object.assign(fresh(),s)}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const t=k=>T[st.base][k];
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const kindOf=it=>UNITS[it.u].kind;
+const lab=it=>kindOf(it)==='let'?(st.base==='en'?it.t:it.d):(st.base==='en'?it.e:it.h);
+const pron=it=>st.base==='en'?it.t:it.d;
+const hint=it=>st.base==='en'?it.e:it.h;
+const sOf=it=>(st.str[it.k]||{s:0}).s;
+const unitName=u=>st.base==='en'?u.en:u.hi;
+
+function addXp(n){
+  if(!n)return;const d=today();
+  if(st.last!==d){const y=new Date();y.setDate(y.getDate()-1);const yd=y.getFullYear()+'-'+String(y.getMonth()+1).padStart(2,'0')+'-'+String(y.getDate()).padStart(2,'0');st.streak=st.last===yd?st.streak+1:1;st.last=d}
+  if(st.day!==d){st.day=d;st.dxp=0}
+  st.xp+=n;st.dxp+=n;save();hdr();
+}
+function bump(it,ok){const r=st.str[it.k]||{s:0,c:0,w:0};if(ok){r.s=Math.min(5,r.s+1);r.c++}else{r.s=Math.max(0,r.s-1);r.w++}r.t=Date.now();st.str[it.k]=r}
+const unitUnlocked=u=>u===0||!!st.tests[u-1];
+const lessonUnlocked=(u,l)=>unitUnlocked(u)&&(l===0||!!st.done[u+'-'+(l-1)]);
+const testUnlocked=u=>unitUnlocked(u)&&UNITS[u].ls.every((_,l)=>st.done[u+'-'+l]);
+const maxUnit=()=>{let m=0;UNITS.forEach((_,i)=>{if(unitUnlocked(i))m=i});return m};
+
+/* ---------- akshara splitter ---------- */
+const AK=/(?:[ಕ-ಹೞ](?:್[ಕ-ಹ])*(?:[ಾ-ೌೕೖೢೣ]|್)?|[ಅ-ಔೠೡ])[ಂಃ]?/gu;
+const seg=s=>s.match(AK)||[];
+const clean=s=>s.replace(/[?!.,।]/g,'').trim();
+
+/* ---------- sound ---------- */
+let ac;
+function fx(type){
+  if(!st.sound)return;
+  try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();const notes={ok:[660,880],bad:[220,180],win:[523,659,784,1047],tap:[520]}[type];
+  notes.forEach((f,i)=>{const o=ac.createOscillator(),g=ac.createGain();o.type=type==='bad'?'sawtooth':'triangle';o.frequency.value=f;g.gain.setValueAtTime(.0001,ac.currentTime+i*.09);g.gain.exponentialRampToValueAtTime(.18,ac.currentTime+i*.09+.02);g.gain.exponentialRampToValueAtTime(.0001,ac.currentTime+i*.09+.22);o.connect(g).connect(ac.destination);o.start(ac.currentTime+i*.09);o.stop(ac.currentTime+i*.09+.25)})}catch(e){}
+}
+const SS='speechSynthesis' in window;
+function voice(){if(!SS)return null;const v=speechSynthesis.getVoices();return v.find(x=>/^kn/i.test(x.lang))||v.find(x=>/^hi/i.test(x.lang))||v.find(x=>/^en-IN/i.test(x.lang))||null}
+function voiceKind(){const v=voice();if(!SS)return 'none';if(!v)return speechSynthesis.getVoices().length?'en':'none';return /^kn/i.test(v.lang)?'kn':/^hi/i.test(v.lang)?'hi':'en'}
+function speak(it,slow){
+  if(!SS)return;try{speechSynthesis.cancel();const v=voice(),u=new SpeechSynthesisUtterance();const k=v?v.lang.slice(0,2).toLowerCase():'';
+  if(k==='kn'){u.text=it.sk||it.k;u.lang=v.lang}else if(k==='hi'){u.text=it.sd||it.d;u.lang=v.lang}else{u.text=it.t;u.lang='en-IN'}
+  if(v)u.voice=v;u.rate=slow?.6:.85;speechSynthesis.speak(u)}catch(e){}
+}
+if(SS){try{speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>{}}catch(e){}}
+
+/* ---------- icons ---------- */
+const IC={
+ star:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17l-5.9 3.3 1.3-6.5L2.5 9.3l6.6-.8z"/></svg>',
+ check:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+ lock:'<svg viewBox="0 0 24 24" fill="currentColor"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="2.6"/></svg>',
+ trophy:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 3h10v5a5 5 0 0 1-10 0z"/><path d="M7 5H4v2a3 3 0 0 0 3 3M17 5h3v2a3 3 0 0 1-3 3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 13h4v4h3v3H7v-3h3z"/></svg>',
+ spk:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+ heart:'<svg viewBox="0 0 24 24" fill="#d62839"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/></svg>',
+ bolt:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>',
+ ear:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 9a5 5 0 0 1 10 0c0 3-3 4-3 7a3 3 0 0 1-5 2"/><path d="M10 10a2 2 0 0 1 4 0"/></svg>',
+ brain:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 4v16M8 5a3 3 0 0 0-3 3 3 3 0 0 0-1 5 3 3 0 0 0 3 5 3 3 0 0 0 5 1M16 5a3 3 0 0 1 3 3 3 3 0 0 1 1 5 3 3 0 0 1-3 5 3 3 0 0 1-5 1"/></svg>'
+};
+
+/* ---------- header & tabs ---------- */
+let tab='learn';
+function hdr(){$('#hStreak').textContent=st.streak;$('#hXp').textContent=st.xp;document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t(e.dataset.t));document.documentElement.lang=st.base}
+function render(){
+  hdr();document.querySelectorAll('#tabs button').forEach(b=>b.toggleAttribute('aria-current',b.dataset.tab===tab));
+  ({learn:rLearn,letters:rLetters,practice:rPractice,me:rMe})[tab]();
+}
+$('#tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tab=b.dataset.tab;fx('tap');render();scrollTo(0,0)});
+function toast(m){const d=document.createElement('div');d.className='toast';d.textContent=m;document.body.appendChild(d);setTimeout(()=>d.remove(),1800)}
+
+/* ---------- Learn tab ---------- */
+const pct=()=>Math.round(100*ALL.filter(i=>sOf(i)>=2).length/ALL.length);
+function rLearn(){
+  const p=pct(),dg=st.day===today()?st.dxp:0,g=Math.min(1,dg/st.goal),rank=t('rank')[Math.min(5,Math.floor(p/17))];
+  const C=2*Math.PI*38;
+  let h=`<div class="hero"><div class="ring"><svg viewBox="0 0 86 86"><circle cx="43" cy="43" r="38" fill="none" stroke="var(--line)" stroke-width="9"/><circle cx="43" cy="43" r="38" fill="none" stroke="var(--r)" stroke-width="9" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C*(1-g)}"/></svg><span>${dg}/${st.goal}<br>XP</span></div>
+  <div><h2><span class="kn">ಕನ್ನಡ</span> · ${p}% ${esc(t('known'))}</h2><p>${esc(rank)} · ${esc(t('lvl'))} ${1+Math.floor(st.xp/100)} · ${esc(t('goal'))}</p><div class="bar"><i style="width:${p}%"></i></div></div></div>`;
+  const off=[0,48,72,48,0,-48,-72,-48];let k=0,curSet=false;
+  UNITS.forEach((u,ui)=>{
+    const lockU=!unitUnlocked(ui),dn=u.ls.filter((_,l)=>st.done[ui+'-'+l]).length;
+    h+=`<div class="unit${lockU?' lock':''}" style="background:${u.c}"><div><div class="n">${esc(t('unit'))} ${ui+1} · ${dn}/${u.ls.length}${st.tests[ui]?' · ★':''}</div><h3>${esc(unitName(u))}</h3></div><div class="kn">${esc(u.kn)}</div></div><div class="path" style="--uc:${u.c};--uc2:${u.c}">`;
+    u.ls.forEach((l,li)=>{
+      const done=!!st.done[ui+'-'+li],open=lessonUnlocked(ui,li),cur=open&&!done&&!curSet;if(cur)curSet=true;
+      const prev=l.slice(0,3).map(i=>i.k).join(' ');
+      h+=`<button class="node${done?' done':''}${!open?' locked':''}${cur?' cur':''}" data-go="${esc(t('go'))}" data-a="lesson" data-u="${ui}" data-l="${li}" style="transform:translateX(${off[k++%8]}px)" aria-label="${esc(t('lesson'))} ${li+1}"><span class="c">${done?IC.check:open?IC.star:IC.lock}</span><small class="kn">${esc(prev)}</small></button>`;
+    });
+    const to=testUnlocked(ui),passed=!!st.tests[ui],cur=to&&!passed&&!curSet;if(cur)curSet=true;
+    h+=`<button class="node test${passed?' done':''}${!to?' locked':''}${cur?' cur':''}" data-go="${esc(t('go'))}" data-a="test" data-u="${ui}" style="transform:translateX(${off[k++%8]}px)"><span class="c">${to?IC.trophy:IC.lock}</span><small>${esc(t('test'))}</small></button></div>`;
+  });
+  $('#view').innerHTML=h;
+  const c=document.querySelector('.node.cur');if(c&&!rLearn.did){rLearn.did=1;setTimeout(()=>c.scrollIntoView({block:'center'}),50)}
+}
+$('#view').addEventListener('click',e=>{
+  const b=e.target.closest('[data-a]');if(!b)return;const a=b.dataset.a,u=+b.dataset.u,l=+b.dataset.l;
+  if(a==='lesson'){if(!lessonUnlocked(u,l))return toast(t('locked'));startLesson(u,l)}
+  else if(a==='test'){if(!testUnlocked(u))return toast(t('locked'));startTest(u)}
+  else if(a==='say'){const it=ALL[+b.dataset.i];speak(it);showDetail(it)}
+  else if(a==='review')startPractice('review');
+  else if(a==='listen')startPractice('listen');
+  else if(a==='speed')startSpeed();
+  else if(a==='base'){st.base=b.dataset.v;save();render()}
+  else if(a==='goal'){st.goal=+b.dataset.v;save();render()}
+  else if(a==='snd'){st.sound=!st.sound;save();render()}
+  else if(a==='test-voice')speak(ALL[0]);
+  else if(a==='reset')confirmReset();
+});
+
+/* ---------- Letters tab ---------- */
+function rLetters(){
+  let h=`<div class="sec"><h2 class="kn">ಕನ್ನಡ ವರ್ಣಮಾಲೆ</h2><p>${esc(t('chartP'))}</p><div class="detail" id="det"><b class="kn">ಅ</b><div><div style="font-weight:800;font-size:20px">${esc(lab(ALL[0]))}</div><div class="note">${esc(hint(ALL[0]))}</div></div></div>`;
+  UNITS.forEach((u,ui)=>{if(u.kind!=='let')return;
+    h+=`<h3 style="margin:6px 0 8px">${esc(unitName(u))} <span class="kn" style="color:var(--mut)">${esc(u.kn)}</span></h3><div class="grid">`;
+    u.ls.flat().forEach(it=>{const s=sOf(it),i=ALL.indexOf(it);h+=`<button class="lt s${s>=4?3:s>=2?2:s>=1?1:0}" data-a="say" data-i="${i}"><b class="kn">${esc(it.k)}</b><span>${esc(lab(it))}</span></button>`});
+    h+='</div>';
+  });
+  $('#view').innerHTML=h+'</div>';
+}
+function showDetail(it){const d=$('#det');if(d)d.innerHTML=`<b class="kn">${esc(it.k)}</b><div><div style="font-weight:800;font-size:20px">${esc(lab(it))}</div><div class="note">${esc(hint(it))}</div></div>`}
+
+/* ---------- Practice tab ---------- */
+function rPractice(){
+  const card=(a,col,ic,ti,p,extra='')=>`<button class="pcard" data-a="${a}"><span class="ic" style="background:${col}">${ic}</span><span><h3>${esc(ti)}</h3><p>${esc(p)}${extra}</p></span></button>`;
+  $('#view').innerHTML=`<div class="sec"><h2>${esc(t('practice'))}</h2><p>${esc(st.base==='en'?'Keep what you learned fresh.':'जो सीखा है, उसे ताज़ा रखें।')}</p>
+  ${card('review','#0f9e8e',IC.brain.replace('<svg','<svg width="32" height="32"'),t('review'),t('reviewP'))}
+  ${card('speed','#d62839',IC.bolt.replace('<svg','<svg width="32" height="32"'),t('speed'),t('speedP'),` · ${esc(t('best'))}: ${st.bestSpeed}`)}
+  ${SS?card('listen','#2f7ff5',IC.ear.replace('<svg','<svg width="32" height="32"'),t('listenD'),t('listenDP')):''}</div>`;
+}
+
+/* ---------- Profile tab ---------- */
+function rMe(){
+  const L=ALL.filter(i=>kindOf(i)==='let'),W=ALL.filter(i=>kindOf(i)!=='let');
+  const lk=L.filter(i=>sOf(i)>=2).length,wk=W.filter(i=>sOf(i)>=2).length,vk=voiceKind();
+  const seg2=(a,v,opts)=>`<div class="seg">${opts.map(([val,txt])=>`<button data-a="${a}" data-v="${val}" aria-pressed="${String(v)===String(val)}">${esc(txt)}</button>`).join('')}</div>`;
+  $('#view').innerHTML=`<div class="sec"><h2>${esc(t('me'))}</h2>
+  <div class="stats"><div><b>${st.streak}</b><span>${esc(t('streak'))}</span></div><div><b>${st.xp}</b><span>XP · ${esc(t('lvl'))} ${1+Math.floor(st.xp/100)}</span></div>
+  <div><b>${lk}/${L.length}</b><span>${esc(t('lettersK'))}</span></div><div><b>${wk}/${W.length}</b><span>${esc(t('wordsK'))}</span></div>
+  <div><b>${pct()}%</b><span class="kn">ಕನ್ನಡ</span></div><div><b>${st.bestSpeed}</b><span>${esc(t('speed'))}</span></div></div>
+  <div class="row"><b>${esc(t('base'))}</b>${seg2('base',st.base,[['en','English'],['hi','हिंदी']])}</div>
+  <div class="row"><b>${esc(t('dgoal'))}</b>${seg2('goal',st.goal,[[10,'10'],[30,'30'],[50,'50']])}</div>
+  <div class="row"><b>${esc(t('sound'))}</b>${seg2('snd',st.sound,[[true,t('on')]].concat([[false,t('off')]]))}</div>
+  <div class="row" style="flex-wrap:wrap"><div><b>${esc(t('voice'))}</b><div class="note">${esc(vk==='kn'?t('kannadaVoice'):vk==='hi'?t('hindiVoice'):vk==='en'?'English voice':t('noVoice'))}${vk!=='kn'?' · '+esc(t('voiceTip')):''}</div></div><button class="spk" data-a="test-voice" aria-label="Test voice">${IC.spk}</button></div>
+  <h3 style="margin:22px 0 4px">${esc(t('course'))}</h3><div class="langs"><div class="on"><b>Kannada <span class="kn">ಕನ್ನಡ</span></b><span>${pct()}%</span></div>
+  ${[['Tamil','தமிழ்'],['Telugu','తెలుగు'],['Malayalam','മലയാളം'],['Marathi','मराठी']].map(([a,b])=>`<div><span>${a} ${b}</span><span class="note">${esc(t('soon'))}</span></div>`).join('')}</div>
+  <button class="btn alt" style="margin-top:22px" data-a="reset">${esc(t('reset'))}</button></div>`;}
+function confirmReset(){
+  const m=document.createElement('div');m.className='modal';m.innerHTML=`<div><b style="font-size:19px">${esc(t('resetQ'))}</b><button class="btn red" id="ry">${esc(t('yes'))}</button><button class="btn alt" id="rn">${esc(t('cancel'))}</button></div>`;
+  document.body.appendChild(m);m.querySelector('#rn').onclick=()=>m.remove();m.querySelector('#ry').onclick=()=>{const b=st.base;st=fresh();st.base=b;save();m.remove();render()};
+}
+
+/* ---------- session engine ---------- */
+let S=null;
+const play=$('#play'),pb=$('#pbody'),pf=$('#pfoot');
+function openPlay(){play.hidden=false;document.body.style.overflow='hidden'}
+function closePlay(){play.hidden=true;document.body.style.overflow='';clearInterval(S&&S.tm);S=null;try{speechSynthesis.cancel()}catch(e){}render()}
+$('#px').onclick=closePlay;
+function hearts(){$('#phearts').innerHTML=S.mode==='speed'?`<span class="timer" id="tmr">${S.left}s</span>`:S.mode==='test'?`<span style="color:var(--mut)">${S.qi}/${S.total}</span>`:IC.heart+S.hearts}
+function prog(){$('#pfill').style.width=(100*(S.phase==='learn'?S.ci/(S.items.length+1):S.mode==='test'?(S.qi-1)/S.total:S.okN/S.goal))+'%'}
+function foot(html,cls=''){pf.className=cls;pf.firstElementChild.innerHTML=html}
+
+function pool(it){
+  const k=kindOf(it)==='let'?'let':'w',mu=Math.max(maxUnit(),it.u);
+  const same=shuf(ALL.filter(x=>x.u===it.u&&x!==it)),rest=shuf(ALL.filter(x=>x.u!==it.u&&x.u<=mu+1&&(kindOf(x)==='let'?'let':'w')===k&&(kindOf(x)==='sen')===(kindOf(it)==='sen')));
+  return same.concat(rest);
+}
+function opts(it){const out=[it],seen=new Set([lab(it)]),sk=new Set([it.k]);for(const x of pool(it)){if(out.length>=4)break;if(seen.has(lab(x))||sk.has(x.k))continue;seen.add(lab(x));sk.add(x.k);out.push(x)}return shuf(out)}
+
+function makeQs(items,n,{match=true,listen=SS,build=true}={}){
+  let qs=[];
+  items.forEach(it=>{
+    const kd=kindOf(it),multi=it.k.includes(' '),sg=seg(clean(it.k));
+    if(kd==='sen'||multi){qs.push({ty:'sen',it});qs.push({ty:'k2m',it})}
+    else{qs.push({ty:'k2m',it});qs.push({ty:listen&&Math.random()<.6?'listen':'m2k',it});if(kd==='word'&&build&&sg.length>=2&&sg.length<=7)qs.push({ty:'build',it});}
+  });
+  qs=shuf(qs).slice(0,n);
+  const m=items.filter(i=>!i.k.includes(' '));
+  if(match&&m.length>=4)qs.splice(Math.min(qs.length,4+(Math.random()*3|0)),0,{ty:'match',items:shuf(m).slice(0,Math.min(5,m.length))});
+  return qs;
+}
+function startLesson(u,l){
+  const items=UNITS[u].ls[l];
+  S={mode:'lesson',u,l,items,phase:'learn',ci:0,hearts:5,mist:0,okN:0,firstOk:0,again:!!st.done[u+'-'+l]};
+  openPlay();renderLearn();
+}
+function startTest(u){
+  const items=UNITS[u].ls.flat();let qs=makeQs(shuf(items),15,{match:false});
+  while(qs.length<15)qs=qs.concat(makeQs(shuf(items),15-qs.length,{match:false}));
+  S={mode:'test',u,items,phase:'intro',queue:qs.slice(0,15),total:15,qi:0,okN:0,goal:15,firstOk:0,mist:0};
+  openPlay();hearts();prog();
+  pb.innerHTML=`<div class="end"><div style="color:${UNITS[u].c}">${IC.trophy.replace('<svg','<svg width="90" height="90"')}</div><h2>${esc(t('test'))}: ${esc(unitName(UNITS[u]))}</h2><p>${esc(t('testIntro'))}</p></div>`;
+  foot(`<button class="btn" id="go">${esc(t('start'))}</button>`);$('#go').onclick=()=>{S.phase='quiz';nextQ()};
+}
+function startPractice(kind){
+  const learned=ALL.filter(i=>st.str[i.k]);
+  if(learned.length<4)return toast(t('nothing'));
+  let items;
+  if(kind==='review')items=learned.slice().sort((a,b)=>(sOf(a)-sOf(b))||((st.str[a.k].t||0)-(st.str[b.k].t||0))).slice(0,8);
+  else items=shuf(learned).slice(0,8);
+  let qs=kind==='listen'?shuf(items.filter(i=>!i.k.includes(' '))).slice(0,10).map(it=>({ty:'listen',it})):makeQs(items,12);
+  if(!qs.length)return toast(t('nothing'));
+  S={mode:'practice',items,phase:'quiz',queue:qs,goal:qs.length,okN:0,hearts:5,mist:0,firstOk:0,qi:0};
+  openPlay();nextQ();
+}
+
+/* learn cards (like studying an opening before the quiz) */
+function renderLearn(){
+  hearts();prog();const it=S.items[S.ci];
+  if(!it){S.phase='quiz';S.queue=makeQs(S.items,Math.min(12,S.items.length*2+2));S.goal=S.queue.length;S.qi=0;nextQ();return}
+  const kd=kindOf(it);
+  const sg=seg(clean(it.k));
+  pb.innerHTML=`<div class="card"><span class="tag">${esc(t('newLearn'))} · ${S.ci+1}/${S.items.length}</span>
+   <div class="dots">${S.items.map((_,i)=>`<i class="${i<=S.ci?'on':''}"></i>`).join('')}</div>
+   <div class="big"><div class="glyph kn${it.k.length>6?' sm':''}">${esc(it.k)}</div></div>
+   ${SS?`<button class="spk" id="say" style="margin:auto" aria-label="Play">${IC.spk}</button>`:''}
+   <p class="pr">${esc(pron(it))}</p>
+   ${kd!=='let'?`<p class="me">${esc(lab(it))}</p>`:''}
+   ${kd==='let'?`<div class="hint">${esc(hint(it))}</div>`:''}
+   ${kd!=='let'&&sg.length>1?`<div class="chips kn">${sg.map(x=>`<span>${esc(x)}</span>`).join('')}</div>`:''}
+  </div>`;
+  if(SS){$('#say').onclick=()=>speak(it);setTimeout(()=>speak(it),250)}
+  const last=S.ci===S.items.length-1;
+  foot(`${S.ci>0?`<button class="btn alt" id="bk" style="flex:0 1 120px">${esc(t('back'))}</button>`:''}${S.again&&!last?`<button class="btn alt" id="sk">${esc(t('skip'))}</button>`:''}<button class="btn" id="nx">${esc(last?t('startQuiz'):t('next'))}</button>`);
+  $('#nx').onclick=()=>{bump0(it);S.ci++;fx('tap');renderLearn()};
+  if($('#bk'))$('#bk').onclick=()=>{S.ci--;renderLearn()};
+  if($('#sk'))$('#sk').onclick=()=>{S.items.forEach(bump0);S.ci=S.items.length;renderLearn()};
+}
+function bump0(it){if(!st.str[it.k])st.str[it.k]={s:0,c:0,w:0,t:Date.now()}}
+
+/* questions */
+function nextQ(){
+  if(!S.queue.length)return finish();
+  S.q=S.queue.shift();S.q.tries=(S.q.tries||0);S.sel=null;S.qi++;hearts();prog();
+  const q=S.q,it=q.it;let h='';
+  if(q.ty==='k2m'){
+    q.opts=opts(it);h=`<div class="q"><h2>${esc(kindOf(it)==='let'?t('whatSound'):t('whatMeans'))}</h2><div class="big"><div class="glyph kn${it.k.length>6?' sm':''}">${esc(it.k)}</div>${SS?`<button class="spk" id="say" aria-label="Play">${IC.spk}</button>`:''}</div>
+    <div class="opts">${q.opts.map((o,i)=>`<button class="opt" data-i="${i}">${esc(lab(o))}</button>`).join('')}</div></div>`;
+  }else if(q.ty==='m2k'||q.ty==='listen'){
+    q.opts=opts(it);
+    h=`<div class="q"><h2>${esc(q.ty==='listen'?t('listen'):t('pickKn'))}</h2>${q.ty==='listen'?`<div class="big"><button class="spk huge" id="say" aria-label="Play">${IC.spk}</button></div>`:`<div class="big"><div class="glyph" style="font-size:30px">${esc(lab(it))}</div></div>`}
+    <div class="opts">${q.opts.map((o,i)=>`<button class="opt kn" data-i="${i}">${esc(o.k)}</button>`).join('')}</div></div>`;
+  }else if(q.ty==='build'||q.ty==='sen'){
+    const sen=q.ty==='sen',parts=sen?it.k.split(' '):seg(clean(it.k));
+    const extra=[];const others=shuf(ALL.filter(x=>x!==it&&kindOf(x)!=='let'));
+    for(const o of others){if(extra.length>=(sen?2:2))break;const ps=sen?o.k.split(' '):seg(clean(o.k));const p=ps[Math.random()*ps.length|0];if(p&&!parts.includes(p)&&!extra.includes(p))extra.push(p)}
+    q.tiles=shuf(parts.concat(extra));q.pick=[];q.target=sen?clean(it.k):clean(it.k);q.sen=sen;
+    h=`<div class="q"><h2>${esc(sen?t('sen'):t('build'))}</h2><div class="big" style="justify-content:flex-start"><div class="glyph" style="font-size:24px;padding:10px 16px;text-align:left">${esc(lab(it))}</div>${SS?`<button class="spk" id="say" aria-label="Play">${IC.spk}</button>`:''}</div>
+    <div class="ansline kn" id="ans"></div><div class="bank kn" id="bank">${q.tiles.map((x,i)=>`<button class="tile${sen?' w':''}" data-t="${i}">${esc(x)}</button>`).join('')}</div></div>`;
+  }else if(q.ty==='match'){
+    q.left=shuf(q.items);q.right=shuf(q.items);q.got=0;q.ls=null;q.rs=null;q.bad=false;
+    h=`<div class="q"><h2>${esc(t('match'))}</h2><div class="mcol"><div>${q.left.map((o,i)=>`<button class="opt kn" data-m="l" data-i="${i}">${esc(o.k)}</button>`).join('')}</div><div>${q.right.map((o,i)=>`<button class="opt" data-m="r" data-i="${i}">${esc(lab(o))}</button>`).join('')}</div></div></div>`;
+  }
+  pb.innerHTML=h;pb.scrollTop=0;
+  if($('#say')){$('#say').onclick=()=>speak(it,q.ty==='listen'&&q.slow);if(q.ty==='listen'){setTimeout(()=>speak(it),200);$('#say').addEventListener('click',()=>q.slow=!q.slow)}}
+  foot(q.ty==='match'?'':`<button class="btn" id="chk" disabled>${esc(t('check'))}</button>`);
+  if($('#chk'))$('#chk').onclick=check;
+}
+pb.addEventListener('click',e=>{
+  if(!S||S.phase!=='quiz'||S.locked)return;const q=S.q;
+  const o=e.target.closest('.opt');
+  if(q.ty==='match'&&o){
+    const side=o.dataset.m,i=+o.dataset.i;
+    pb.querySelectorAll(`[data-m=${side}]`).forEach(b=>b.classList.remove('sel'));o.classList.add('sel');
+    if(side==='l'){q.ls=i;speak(q.left[i])}else q.rs=i;
+    if(q.ls!=null&&q.rs!=null){
+      const L=pb.querySelector(`[data-m=l][data-i="${q.ls}"]`),R=pb.querySelector(`[data-m=r][data-i="${q.rs}"]`);
+      if(q.left[q.ls]===q.right[q.rs]){fx('ok');bump(q.left[q.ls],true);L.className='opt kn right';R.className='opt right';setTimeout(()=>{L.classList.add('gone');R.classList.add('gone')},300);q.got++;
+        if(q.got===q.items.length){S.okN++;if(!q.bad)S.firstOk++;prog();foot(`<div class="fb">${esc(rand(t('nice')))}</div><button class="btn" id="cn">${esc(t('cont'))}</button>`,'ok');$('#cn').onclick=nextQ}}
+      else{fx('bad');q.bad=true;bump(q.left[q.ls],false);L.classList.add('wrong');R.classList.add('wrong');loseHeart();setTimeout(()=>{L.classList.remove('wrong','sel');R.classList.remove('wrong','sel')},500)}
+      q.ls=q.rs=null;
+    }
+    return;
+  }
+  if(o&&q.opts){pb.querySelectorAll('.opt').forEach(b=>b.classList.remove('sel'));o.classList.add('sel');S.sel=+o.dataset.i;fx('tap');if(q.ty!=='k2m')speak(q.opts[S.sel]);$('#chk').disabled=false;return}
+  const tl=e.target.closest('.tile');
+  if(tl&&q.tiles){
+    if(tl.dataset.t!=null&&tl.parentElement.id==='bank'){const i=+tl.dataset.t;q.pick.push(i);tl.classList.add('used')}
+    else if(tl.dataset.p!=null){const i=+tl.dataset.p;q.pick.splice(q.pick.indexOf(i),1);pb.querySelector(`#bank [data-t="${i}"]`).classList.remove('used')}
+    fx('tap');$('#ans').innerHTML=q.pick.map(i=>`<button class="tile${q.sen?' w':''}" data-p="${i}">${esc(q.tiles[i])}</button>`).join('');
+    $('#chk').disabled=!q.pick.length;
+  }
+});
+const rand=a=>a[Math.random()*a.length|0];
+function loseHeart(){if(S.mode==='test')return;S.hearts--;S.mist++;hearts();if(S.hearts<=0){S.locked=true;setTimeout(()=>{S.locked=false;fail()},600)}}
+function check(){
+  const q=S.q,it=q.it;let ok;
+  if(q.opts)ok=q.opts[S.sel]===it;
+  else ok=clean(q.pick.map(i=>q.tiles[i]).join(q.sen?' ':''))===q.target;
+  pb.querySelectorAll('.opt').forEach(b=>{const o=q.opts&&q.opts[+b.dataset.i];if(o===it)b.classList.add('right');else if(+b.dataset.i===S.sel)b.classList.add('wrong');b.disabled=true});
+  bump(it,ok);
+  if(ok){fx('ok');S.okN++;if(!q.tries)S.firstOk++}
+  else{fx('bad');q.tries++;if(S.mode!=='test'){loseHeart();S.queue.push({ty:q.ty==='listen'?'k2m':q.ty,it})}else S.mist++}
+  if(S.mode==='test')prog2();else prog();
+  if(!ok&&S.hearts<=0)return;
+  const ans=`<span class="kn">${esc(it.k)}</span> · ${esc(pron(it))} · ${esc(lab(it))}`;
+  foot(`<div class="fb">${ok?esc(rand(t('nice'))):esc(t('wrongA'))}<small>${ans}</small></div><button class="btn${ok?'':' red'}" id="cn">${esc(t('cont'))}</button>`,ok?'ok':'bad');
+  $('#cn').onclick=nextQ;if(!ok||kindOf(it)!=='let')speak(it);
+}
+function prog2(){$('#pfill').style.width=(100*S.qi/S.total)+'%'}
+function fail(){
+  pb.innerHTML=`<div class="end"><div>${IC.heart.replace('<svg','<svg width="90" height="90"')}</div><h2>${esc(t('out'))}</h2><p>${esc(t('outP'))}</p></div>`;
+  foot(`<button class="btn alt" id="q1">${esc(t('cont'))}</button><button class="btn" id="q2">${esc(t('retry'))}</button>`,'bad');
+  $('#q1').onclick=closePlay;const m=S.mode,u=S.u,l=S.l;$('#q2').onclick=()=>{if(m==='lesson')startLesson(u,l);else closePlay()};
+}
+function confetti(){const cols=['#ffc61a','#d62839','#0f9e8e','#2f7ff5','#f27a1a'];for(let i=0;i<50;i++){const c=document.createElement('i');c.className='conf';c.style.left=Math.random()*100+'vw';c.style.background=cols[i%5];c.style.animationDelay=Math.random()*.6+'s';c.style.animationDuration=1.8+Math.random()*1.4+'s';document.body.appendChild(c);setTimeout(()=>c.remove(),3600)}}
+function finish(){
+  let title,sub='',xp=0,pass=true;
+  if(S.mode==='lesson'){st.done[S.u+'-'+S.l]=1;xp=10+(S.mist===0?5:0);title=t('lessonDone')}
+  else if(S.mode==='test'){const sc=Math.round(100*S.firstOk/S.total);pass=sc>=80;if(pass){st.tests[S.u]=Math.max(st.tests[S.u]||0,sc);xp=25}title=pass?t('testPass'):t('testFail');sub=pass?'':t('testP')}
+  else{xp=Math.min(15,S.firstOk);title=t('lessonDone')}
+  save();addXp(xp);
+  const acc=S.mode==='test'?Math.round(100*S.firstOk/S.total):Math.round(100*S.firstOk/Math.max(1,S.goal));
+  pb.innerHTML=`<div class="end"><div style="color:${pass?'var(--y)':'var(--r)'}">${(pass?IC.trophy:IC.lock).replace('<svg','<svg width="100" height="100"')}</div><h2>${esc(title)}</h2><p>${esc(sub)}</p>
+  <div class="tiles3"><div><b>+${xp}</b><span>${esc(t('xp'))}</span></div><div><b>${acc}%</b><span>${esc(S.mode==='test'?t('score'):t('acc'))}</span></div><div><b>${pct()}%</b><span class="kn">ಕನ್ನಡ</span></div></div>
+  ${S.mode==='lesson'?`<div class="chips kn">${S.items.map(i=>`<span>${esc(i.k)}</span>`).join('')}</div>`:''}</div>`;
+  foot(`<button class="btn" id="cn">${esc(t('cont'))}</button>`,pass?'ok':'bad');$('#cn').onclick=closePlay;
+  $('#pfill').style.width='100%';if(pass){fx('win');confetti()}else fx('bad');
+}
+
+/* speed round */
+function startSpeed(){
+  const learned=ALL.filter(i=>st.str[i.k]&&!i.k.includes(' '));
+  const items=learned.length>=4?learned:UNITS[0].ls.flat();
+  S={mode:'speed',items,phase:'speed',left:60,score:0,hearts:0};openPlay();hearts();
+  S.tm=setInterval(()=>{S.left--;const e=$('#tmr');if(e)e.textContent=S.left+'s';$('#pfill').style.width=(100*(60-S.left)/60)+'%';if(S.left<=0){clearInterval(S.tm);endSpeed()}},1000);
+  speedQ();
+}
+function speedQ(){
+  const it=rand(S.items),rev=Math.random()<.5,os=opts(it);S.sq={it,os};
+  pb.innerHTML=`<div class="q"><h2>${esc(rev?t('pickKn'):(kindOf(it)==='let'?t('whatSound'):t('whatMeans')))} <span class="tag">${S.score}</span></h2><div class="big"><div class="glyph ${rev?'':'kn'}" style="${rev?'font-size:30px':''}">${esc(rev?lab(it):it.k)}</div></div>
+  <div class="opts">${os.map((o,i)=>`<button class="opt${rev?' kn':''}" data-s="${i}">${esc(rev?o.k:lab(o))}</button>`).join('')}</div></div>`;
+  foot('');
+  pb.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{if(S.left<=0)return;const ok=os[+b.dataset.s]===it;b.classList.add(ok?'right':'wrong');bump(it,ok);if(ok){S.score++;fx('ok')}else{fx('bad');pb.querySelectorAll('[data-s]').forEach(x=>{if(os[+x.dataset.s]===it)x.classList.add('right')})}setTimeout(()=>S&&S.left>0&&speedQ(),ok?250:700)});
+}
+function endSpeed(){
+  const best=S.score>st.bestSpeed;if(best)st.bestSpeed=S.score;save();addXp(Math.min(20,S.score));
+  pb.innerHTML=`<div class="end"><div style="color:var(--r)">${IC.bolt.replace('<svg','<svg width="100" height="100"')}</div><h2>${S.score} ${esc(st.base==='en'?'correct':'सही')}</h2><p>${esc(t('best'))}: ${st.bestSpeed}</p></div>`;
+  foot(`<button class="btn" id="cn">${esc(t('cont'))}</button>`,'ok');$('#cn').onclick=closePlay;if(best){fx('win');confetti()}
+}
+
+render();
+}
+</script>
+</body>
+</html>
