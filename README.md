@@ -1,6 +1,6 @@
 # Bhasha Quest
 
-A Duolingo-style game for learning Kannada (ಕನ್ನಡ) from English or Hindi. It's a single `index.html` with no build step and no server.
+A Duolingo-style game for learning **Kannada (ಕನ್ನಡ)** and **Telugu (తెలుగు)** from English or Hindi. Switch courses from the chip in the header. Each course keeps its own progress, tests and daily quiz. It's a single `index.html` with no build step and no server.
 
 ## What's inside
 - **17 units, 37 lessons, 15 unit tests, about 200 items**: vowels → consonants → vowel signs (ಗುಣಿತಾಕ್ಷರ) → double letters (ಒತ್ತಕ್ಷರ) → greetings, digits, counting, pronouns, family, food, colours, verbs, questions and directions, days → real sentences
@@ -22,4 +22,4 @@ The app uses your device's text-to-speech. If a Kannada voice is installed it us
 Open `index.html` in a browser, or enable GitHub Pages (Settings → Pages → Deploy from branch → `main` / root).
 
 ## Adding a language
-Course data lives in the `UNITS` array at the top of the script. Each line is `native|latin|devanagari|english|hindi`. A new course is another array in the same format.
+Course data lives in the `KN` and `TE` arrays, which are registered in `COURSES` along with the script's letter-splitting regex. Each line is `native|latin|devanagari|english|hindi`. A new course is another array in the same format.

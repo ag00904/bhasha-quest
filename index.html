@@ -4,17 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Bhasha Quest</title>
-<meta name="claude:search" content="A game-style language learning app for Kannada, taught from English or Hindi, in the spirit of Duolingo. Learners move along a winding level map from vowels and consonants to vowel signs, words and real sentences, with learn cards, quizzes, matching, word building, listening, unit tests, hearts, XP, streaks and a timed speed round. Bright yellow and red theme with chunky rounded buttons and a Kannada script chart.">
+<meta name="claude:search" content="A game-style language learning app for Kannada and Telugu, taught from English or Hindi, in the spirit of Duolingo. Learners move along a winding level map from vowels and consonants to vowel signs, words and real sentences, with learn cards, quizzes, matching, word building, listening, unit tests, hearts, XP, streaks and a timed speed round. Bright yellow and red theme with chunky rounded buttons and a Kannada script chart.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Baloo+Tamma+2:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Baloo+Tamma+2:wght@500;600;700;800&family=Baloo+Tammudu+2:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#15111d);--ink:light-dark(#1d1726,#f3eefc);--mut:light-dark(#7a7289,#a59cb6);--card:light-dark(#f6f2fa,#211b2c);--line:light-dark(#e7e0ef,#342b43);--y:#ffc61a;--yd:#d9a400;--r:#d62839;--rd:#a81c2b;--ok:#0f9e8e;--okd:#0b7a6e;--okbg:light-dark(#dff6f2,#123a36);--badbg:light-dark(#fde3e6,#3d1820);--f:'Baloo 2','Baloo Tamma 2',system-ui,sans-serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.5 var(--f);overflow-x:clip;-webkit-tap-highlight-color:transparent}
 button{font:inherit;color:inherit;cursor:pointer}
-.kn{font-family:'Baloo Tamma 2','Baloo 2',sans-serif}
+.kn{font-family:'Baloo Tamma 2','Baloo Tammudu 2','Baloo 2',sans-serif}
+@media(max-width:420px){.logo span{display:none}}
+.chip{border:0;background:#1d1726;color:var(--y);font-weight:800;font-size:16px;border-radius:12px;padding:4px 12px;min-height:40px;box-shadow:0 3px 0 rgba(0,0,0,.35)}
 .btn{display:block;width:100%;border:0;border-radius:16px;padding:12px 18px;font-weight:800;font-size:17px;background:var(--ok);color:#fff;box-shadow:0 4px 0 var(--okd);min-height:50px}
 .btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--okd)}.btn:disabled{background:var(--line);color:var(--mut);box-shadow:0 4px 0 var(--line);cursor:default}
 .btn.alt{background:var(--card);color:var(--ink);box-shadow:0 4px 0 var(--line);border:2px solid var(--line)}
@@ -34,7 +36,8 @@ header{position:sticky;top:0;z-index:5;background:var(--y);color:#1d1726;box-sha
 .stat svg{width:22px;height:22px}
 </style>
 <header><div class="hd">
-  <div class="logo"><b class="kn">ಅ</b><span>Bhasha Quest</span></div>
+  <div class="logo"><b class="kn" id="hLogo">ಅ</b><span>Bhasha Quest</span></div>
+  <button class="chip kn" id="hCourse" aria-label="Switch course">ಕನ್ನಡ ▾</button>
   <div class="stat" title="Day streak"><svg viewBox="0 0 24 24"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5 0 2 1 3 2 3-1-3 0-6 1-9.5z" fill="#e8590c"/><path d="M12 13c.6 1.6 2 2.3 2 4a2 2 0 0 1-4 0c0-1.2.8-2 2-4z" fill="#ffd43b"/></svg><span id="hStreak">0</span></div>
   <div class="stat" title="XP"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z" fill="#d62839"/></svg><span id="hXp">0</span></div>
 </div></header>
@@ -73,7 +76,7 @@ nav button[aria-current]{color:var(--r)}
 </style>
 <nav><div id="tabs">
   <button data-tab="learn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10 12 4l9 6v10H3z"/><path d="M9 20v-6h6v6"/></svg><span data-t="learn">Learn</span></button>
-  <button data-tab="letters"><svg viewBox="0 0 24 24"><text x="12" y="19" text-anchor="middle" font-size="19" font-weight="800" fill="currentColor" font-family="Baloo Tamma 2,sans-serif">ಕ</text></svg><span data-t="letters">Letters</span></button>
+  <button data-tab="letters"><svg viewBox="0 0 24 24"><text x="12" y="19" text-anchor="middle" font-size="19" font-weight="800" fill="currentColor" font-family="Baloo Tamma 2,Baloo Tammudu 2,sans-serif" id="navL">ಕ</text></svg><span data-t="letters">Letters</span></button>
   <button data-tab="practice"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h12l-2 7H8z"/><path d="M12 11v5M8 20h8"/></svg><span data-t="practice">Practice</span></button>
   <button data-tab="me"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg><span data-t="me">Profile</span></button>
 </div></nav>
@@ -165,9 +168,9 @@ nav button[aria-current]{color:var(--r)}
 
 <script>
 {
-/* ---------- course data: Kannada ---------- */
+/* ---------- course data ---------- */
 const P=s=>s.trim().split('\n').map(r=>{const [k,t,d,e,h,sk,sd]=r.trim().split('|');return {k,t,d,e,h:h||(d+' जैसा'),sk,sd}});
-const UNITS=[
+const KN=[
 {kind:'let',c:'#e8a317',kn:'ಸ್ವರಗಳು',en:'Vowels',hi:'स्वर',ls:[P(`
 ಅ|a|अ|a as in "about"|अ जैसा
 ಆ|aa|आ|aa as in "father"|आ जैसा
@@ -387,20 +390,249 @@ const UNITS=[
 ಸ್ವಲ್ಪ ನಿಧಾನವಾಗಿ ಮಾತಾಡಿ|swalpa nidhaanavaagi maataaDi|स्वल्प निधानवागि माताडि|Please speak a little slowly.|थोड़ा धीरे बोलिए।
 ಬನ್ನಿ, ಕುಳಿತುಕೊಳ್ಳಿ|banni, kuLitukoLLi|बन्नि, कुळितुकॊळ्ळि|Come, please sit.|आइए, बैठिए।`)]}
 ];
-const ALL=[];UNITS.forEach((u,ui)=>u.ls.forEach((l,li)=>l.forEach(it=>{it.u=ui;it.l=li;ALL.push(it)})));
+const TE=[
+{kind:'let',c:'#e8a317',kn:'అచ్చులు',en:'Vowels',hi:'स्वर',ls:[P(`
+అ|a|अ|a as in "about"|अ जैसा
+ఆ|aa|आ|aa as in "father"|आ जैसा
+ఇ|i|इ|i as in "sit"|इ जैसा
+ఈ|ii|ई|ee as in "see"|ई जैसा
+ఉ|u|उ|u as in "put"|उ जैसा
+ఊ|uu|ऊ|oo as in "moon"|ऊ जैसा`),P(`
+ఋ|ru|ऋ|ru as in "rook" (used in Sanskrit words)|ऋ जैसा
+ఎ|e|ऎ|short e as in "pet"|छोटा ए (ए को जल्दी बोलें)
+ఏ|ee|ए|long e as in "they"|लंबा ए, जैसे "पेट"
+ఐ|ai|ऐ|ai as in "aisle"|ऐ जैसा`),P(`
+ఒ|o|ऒ|short o (say "o" quickly)|छोटा ओ (ओ को जल्दी बोलें)
+ఓ|oo|ओ|long o as in "go"|लंबा ओ, जैसे "मोर"
+ఔ|au|औ|au as in "out"|औ जैसा
+అం|am|अं|a nasal "m" ending (anusvara)|अं जैसा (अनुस्वार)
+అః|ah|अः|a soft breathy "h" (visarga)|अः जैसा (विसर्ग)`)]},
+{kind:'let',c:'#d62839',kn:'హల్లులు ౧',en:'Consonants 1',hi:'व्यंजन 1',ls:[P(`
+క|ka|क|k as in "kite"
+ఖ|kha|ख|breathy k (k + h)
+గ|ga|ग|g as in "go"
+ఘ|gha|घ|breathy g (g + h)
+ఙ|nga|ङ|ng as in "sing"|ङ (जैसे "अंग")`),P(`
+చ|cha|च|ch as in "chair"
+ఛ|chha|छ|breathy ch
+జ|ja|ज|j as in "jam"
+ఝ|jha|झ|breathy j
+ఞ|nya|ञ|ny as in "canyon"`)]},
+{kind:'let',c:'#0f9e8e',kn:'హల్లులు ౨',en:'Consonants 2',hi:'व्यंजन 2',ls:[P(`
+ట|Ta|ट|hard t, tongue curled back
+ఠ|Tha|ठ|breathy hard t
+డ|Da|ड|hard d, tongue curled back
+ఢ|Dha|ढ|breathy hard d
+ణ|Na|ण|hard n, tongue curled back`),P(`
+త|ta|त|soft t, tongue on teeth
+థ|tha|थ|breathy soft t
+ద|da|द|soft d as in "the"
+ధ|dha|ध|breathy soft d
+న|na|न|n as in "nut"`),P(`
+ప|pa|प|p as in "pen"
+ఫ|pha|फ|breathy p (or f)
+బ|ba|ब|b as in "bat"
+భ|bha|भ|breathy b
+మ|ma|म|m as in "mat"`)]},
+{kind:'let',c:'#4c4cd6',kn:'హల్లులు ౩',en:'Consonants 3',hi:'व्यंजन 3',ls:[P(`
+య|ya|य|y as in "yes"
+ర|ra|र|r as in "run" (light tap)
+ల|la|ल|l as in "love"
+వ|va|व|v / w as in "van"`),P(`
+శ|sha|श|sh as in "shoe"
+ష|Sha|ष|sh with tongue curled back
+స|sa|स|s as in "sun"
+హ|ha|ह|h as in "hat"
+ళ|La|ळ|l with tongue curled back|ळ (मराठी वाला ळ)`)]},
+{kind:'let',c:'#f27a1a',kn:'గుణింతాలు',en:'Vowel signs',hi:'मात्राएँ',ls:[P(`
+కా|kaa|का|ka + aa sign ా|क + ा
+కి|ki|कि|ka + i sign ి|क + ि
+కీ|kii|की|ka + ii sign ీ|क + ी
+కు|ku|कु|ka + u sign ు|क + ु
+కూ|kuu|कू|ka + uu sign ూ|क + ू`),P(`
+కృ|kru|कृ|ka + ru sign ృ|क + ृ
+కె|ke|कॆ|ka + short e sign ె|क + छोटी ए की मात्रा
+కే|kee|के|ka + long ee sign ే|क + े
+కై|kai|कै|ka + ai sign ై|क + ै`),P(`
+కొ|ko|कॊ|ka + short o sign ొ|क + छोटी ओ की मात्रा
+కో|koo|को|ka + long oo sign ో|क + ो
+కౌ|kau|कौ|ka + au sign ౌ|क + ौ
+కం|kam|कं|ka + anusvara ం|क + ं
+కః|kah|कः|ka + visarga ః|क + ः`),P(`
+మా|maa|मा|ma + aa|म + ा
+నీ|nii|नी|na + ii|न + ी
+రు|ru|रु|ra + u|र + ु
+బె|be|बॆ|ba + short e|ब + छोटा े
+తో|too|तो|ta + long oo|त + ो
+హూ|huu|हू|ha + uu|ह + ू`),P(`
+పై|pai|पै|pa + ai|प + ै
+గి|gi|गि|ga + i|ग + ि
+దొ|do|दॊ|da + short o|द + छोटा ो
+లీ|lii|ली|la + ii|ल + ी
+వే|vee|वे|va + long ee|व + े
+సౌ|sau|सौ|sa + au|स + ौ`)]},
+{kind:'let',c:'#d6338a',kn:'ఒత్తులు',en:'Double letters',hi:'संयुक्त अक्षर',ls:[P(`
+క్క|kka|क्क|double k, as in అక్క (akka)|क्क, जैसे అక్క (अक्क)
+త్త|tta|त्त|double t, as in అత్త (atta)|त्त, जैसे అత్త (अत्त)
+న్న|nna|न्न|double n, as in అన్న (anna)|न्न, जैसे అన్న (अन्न)
+మ్మ|mma|म्म|double m, as in అమ్మ (amma)|म्म, जैसे అమ్మ (अम्म)
+ప్ప|ppa|प्प|double p, as in ఎప్పుడు (eppuDu)|प्प, जैसे ఎప్పుడు (एप्पुडु)
+ల్ల|lla|ल्ल|double l, as in ఇల్లు (illu)|ल्ल, जैसे ఇల్లు (इल्लु)`),P(`
+ట్ట|TTa|ट्ट|double hard t, as in రొట్టె (roTTe)|ट्ट, जैसे రొట్టె (रॊट्टॆ)
+ద్ద|dda|द्द|double d, as in పెద్ద (pedda)|द्द, जैसे పెద్ద (पॆद्द)
+ళ్ళ|LLa|ळ्ळ|double hard l, as in నీళ్ళు (neeLLu)|ळ्ळ, जैसे నీళ్ళు (नीळ्ळु)
+న్య|nya|न्य|n + y, as in ధన్యవాదాలు (dhanyavaadaalu)|न्य, जैसे ధన్యవాదాలు (धन्यवादालु)
+స్క|ska|स्क|s + k, as in నమస్కారం (namaskaaram)|स्क, जैसे నమస్కారం (नमस्कारं)
+క్ష|ksha|क्ष|k + sh, as in క్షమించండి (kshaminchanDi)|क्ष, जैसे క్షమించండి (क्षमिंचंडि)`)]},
+{kind:'word',c:'#e8a317',kn:'నమస్కారం',en:'Greetings',hi:'अभिवादन',ls:[P(`
+నమస్కారం|namaskaaram|नमस्कारं|hello|नमस्ते
+అవును|avunu|अवुनु|yes|हाँ
+కాదు|kaadu|कादु|no (it is not)|नहीं (ऐसा नहीं है)
+సరే|sare|सरे|okay|ठीक है
+ధన్యవాదాలు|dhanyavaadaalu|धन्यवादालु|thank you|धन्यवाद
+క్షమించండి|kshaminchanDi|क्षमिंचंडि|sorry / excuse me|माफ़ कीजिए`),P(`
+ఎలా ఉన్నారు?|elaa unnaaru?|ऎला उन्नारु?|how are you?|आप कैसे हैं?
+నేను బాగున్నాను|nEnu baagunnaanu|नेनु बागुन्नानु|I am fine|मैं ठीक हूँ
+మీ పేరు ఏమిటి?|mee pEru Emiti?|मी पेरु एमिटि?|what is your name?|आपका नाम क्या है?
+నా పేరు|naa pEru|ना पेरु|my name is…|मेरा नाम… है
+వెళ్ళొస్తాను|veLLostaanu|वॆळ्ळॊस्तानु|goodbye (I'll go and come back)|फिर मिलेंगे
+తెలియదు|teliyadu|तॆलियदु|I don't know|पता नहीं`)]},
+{kind:'let',c:'#d62839',kn:'అంకెలు',en:'Telugu digits',hi:'तेलुगु अंक',ls:[P(`
+౦|0|0|zero: సున్నా (sunnaa)|शून्य: సున్నా (सुन्ना)|సున్నా|सुन्ना
+౧|1|1|one: ఒకటి (okaTi)|एक: ఒకటి (ऒकटि)|ఒకటి|ऒकटि
+౨|2|2|two: రెండు (renDu)|दो: రెండు (रॆंडु)|రెండు|रॆंडु
+౩|3|3|three: మూడు (mooDu)|तीन: మూడు (मूडु)|మూడు|मूडु
+౪|4|4|four: నాలుగు (naalugu)|चार: నాలుగు (नालुगु)|నాలుగు|नालुगु`),P(`
+౫|5|5|five: ఐదు (aidu)|पाँच: ఐదు (ऐदु)|ఐదు|ऐदु
+౬|6|6|six: ఆరు (aaru)|छह: ఆరు (आरु)|ఆరు|आरु
+౭|7|7|seven: ఏడు (EDu)|सात: ఏడు (एडु)|ఏడు|एडु
+౮|8|8|eight: ఎనిమిది (enimidi)|आठ: ఎనిమిది (ऎनिमिदि)|ఎనిమిది|ऎनिमिदि
+౯|9|9|nine: తొమ్మిది (tommidi)|नौ: తొమ్మిది (तॊम्मिदि)|తొమ్మిది|तॊम्मिदि`)]},
+{kind:'word',c:'#0f9e8e',kn:'సంఖ్యలు',en:'Counting 1–10',hi:'गिनती 1–10',ls:[P(`
+ఒకటి|okaTi|ऒकटि|one|एक
+రెండు|renDu|रॆंडु|two|दो
+మూడు|mooDu|मूडु|three|तीन
+నాలుగు|naalugu|नालुगु|four|चार
+ఐదు|aidu|ऐदु|five|पाँच`),P(`
+ఆరు|aaru|आरु|six|छह
+ఏడు|EDu|एडु|seven|सात
+ఎనిమిది|enimidi|ऎनिमिदि|eight|आठ
+తొమ్మిది|tommidi|तॊम्मिदि|nine|नौ
+పది|padi|पदि|ten|दस`)]},
+{kind:'word',c:'#4c4cd6',kn:'నేను నువ్వు',en:'Me and you',hi:'मैं और तुम',ls:[P(`
+నేను|nEnu|नेनु|I|मैं
+నువ్వు|nuvvu|नुव्वु|you (casual)|तू / तुम
+మీరు|meeru|मीरु|you (respectful)|आप
+మేము|mEmu|मेमु|we|हम`),P(`
+అతను|atanu|अतनु|he|वह (लड़का)
+ఆమె|aame|आमॆ|she|वह (लड़की)
+వాళ్ళు|vaaLLu|वाळ्ळु|they|वे
+ఇది|idi|इदि|this (thing)|यह (चीज़)
+అది|adi|अदि|that (thing)|वह (चीज़)`)]},
+{kind:'word',c:'#f27a1a',kn:'కుటుంబం',en:'Family',hi:'परिवार',ls:[P(`
+అమ్మ|amma|अम्म|mother|माँ
+నాన్న|naanna|नान्न|father|पिता / पापा
+అన్న|anna|अन्न|elder brother|बड़ा भाई
+అక్క|akka|अक्क|elder sister|बड़ी बहन
+తమ్ముడు|tammuDu|तम्मुडु|younger brother|छोटा भाई
+చెల్లి|chelli|चॆल्लि|younger sister|छोटी बहन`),P(`
+కొడుకు|koDuku|कॊडुकु|son|बेटा
+కూతురు|kooturu|कूतुरु|daughter|बेटी
+తాత|taata|तात|grandfather|दादा / नाना
+అమ్మమ్మ|ammamma|अम्मम्म|grandmother (mother's mother)|नानी
+స్నేహితుడు|snEhituDu|स्नेहितुडु|friend (male)|दोस्त
+ఇల్లు|illu|इल्लु|house / home|घर`)]},
+{kind:'word',c:'#d6338a',kn:'భోజనం',en:'Food and drink',hi:'खाना-पीना',ls:[P(`
+నీళ్ళు|neeLLu|नीळ्ळु|water|पानी
+పాలు|paalu|पालु|milk|दूध
+భోజనం|bhOjanam|भोजनं|meal|खाना (भोजन)
+అన్నం|annam|अन्नं|cooked rice|भात (पका चावल)
+కాఫీ|kaafee|काफ़ी|coffee|कॉफ़ी
+టీ|Tee|टी|tea|चाय`),P(`
+పండు|panDu|पंडु|fruit|फल
+అరటిపండు|araTipanDu|अरटिपंडु|banana|केला
+ఉప్పు|uppu|उप्पु|salt|नमक
+చక్కెర|chakkera|चक्कॆर|sugar|चीनी
+కూరగాయలు|kooragaayalu|कूरगायलु|vegetables|सब्ज़ी
+రొట్టె|roTTe|रॊट्टॆ|bread / roti|रोटी`)]},
+{kind:'word',c:'#e8a317',kn:'రంగులు',en:'Colours',hi:'रंग',ls:[P(`
+ఎరుపు|erupu|ऎरुपु|red|लाल
+ఆకుపచ్చ|aakupachcha|आकुपच्च|green|हरा
+నీలం|neelam|नीलं|blue|नीला
+పసుపు|pasupu|पसुपु|yellow|पीला`),P(`
+తెలుపు|telupu|तॆलुपु|white|सफ़ेद
+నలుపు|nalupu|नलुपु|black|काला
+నారింజ|naarinja|नारिंज|orange|नारंगी`)]},
+{kind:'word',c:'#d62839',kn:'క్రియలు',en:'Action words',hi:'क्रियाएँ',ls:[P(`
+రండి|ranDi|रंडि|come (polite)|आइए
+వెళ్ళు|veLLu|वॆळ्ळु|go|जाओ
+తిను|tinu|तिनु|eat|खाओ
+తాగు|taagu|तागु|drink|पियो
+చూడు|chooDu|चूडु|look / see|देखो`),P(`
+చేయి|chEyi|चेयि|do / make|करो
+కూర్చోండి|koorchOnDi|कूर्चोंडि|please sit|बैठिए
+కావాలి|kaavaali|कावालि|want / need|चाहिए
+వద్దు|vaddu|वद्दु|don't want|नहीं चाहिए
+తెలుసు|telusu|तॆलुसु|(I) know|पता है`)]},
+{kind:'word',c:'#0f9e8e',kn:'ప్రశ్నలు',en:'Questions and places',hi:'सवाल और जगहें',ls:[P(`
+ఏమిటి|Emiti|एमिटि|what|क्या
+ఎవరు|evaru|ऎवरु|who|कौन
+ఎక్కడ|ekkaDa|ऎक्कड|where|कहाँ
+ఎప్పుడు|eppuDu|ऎप्पुडु|when|कब
+ఎంత|enta|ऎंत|how much|कितना
+ఎందుకు|enduku|ऎंदुकु|why|क्यों`),P(`
+కుడివైపు|kuDivaipu|कुडिवैपु|to the right|दाईं ओर
+ఎడమవైపు|eDamavaipu|ऎडमवैपु|to the left|बाईं ओर
+నేరుగా|nErugaa|नेरुगा|straight ahead|सीधे
+ఇక్కడ|ikkaDa|इक्कड|here|यहाँ
+అక్కడ|akkaDa|अक्कड|there|वहाँ
+దుకాణం|dukaaNam|दुकाणं|shop|दुकान`)]},
+{kind:'word',c:'#4c4cd6',kn:'రోజులు',en:'Days and time',hi:'दिन और समय',ls:[P(`
+సోమవారం|sOmavaaram|सोमवारं|Monday|सोमवार
+మంగళవారం|mangaLavaaram|मंगळवारं|Tuesday|मंगलवार
+బుధవారం|budhavaaram|बुधवारं|Wednesday|बुधवार
+గురువారం|guruvaaram|गुरुवारं|Thursday|गुरुवार`),P(`
+శుక్రవారం|shukravaaram|शुक्रवारं|Friday|शुक्रवार
+శనివారం|shanivaaram|शनिवारं|Saturday|शनिवार
+ఆదివారం|aadivaaram|आदिवारं|Sunday|रविवार`),P(`
+ఈరోజు|eerOju|ईरोजु|today|आज
+రేపు|rEpu|रेपु|tomorrow|आने वाला कल
+నిన్న|ninna|निन्न|yesterday|बीता हुआ कल
+ఉదయం|udayam|उदयं|morning|सुबह
+రాత్రి|raatri|रात्रि|night|रात`)]},
+{kind:'sen',c:'#f27a1a',kn:'సంభాషణ',en:'Real conversations',hi:'असली बातचीत',ls:[P(`
+నాకు నీళ్ళు కావాలి|naaku neeLLu kaavaali|नाकु नीळ्ळु कावालि|I want water.|मुझे पानी चाहिए।
+ఇది ఎంత?|idi enta?|इदि ऎंत?|How much is this?|यह कितने का है?
+దుకాణం ఎక్కడ ఉంది?|dukaaNam ekkaDa undi?|दुकाणं ऎक्कड उंदि?|Where is the shop?|दुकान कहाँ है?
+భోజనం చేశారా?|bhOjanam chEshaaraa?|भोजनं चेशारा?|Have you eaten?|खाना खाया?`),P(`
+నాకు తెలుగు కొంచెం వచ్చు|naaku telugu konchem vachchu|नाकु तॆलुगु कॊंचॆं वच्चु|I know a little Telugu.|मुझे थोड़ी तेलुगु आती है।
+మీకు తెలుగు వచ్చా?|meeku telugu vachchaa?|मीकु तॆलुगु वच्चा?|Do you know Telugu?|क्या आपको तेलुगु आती है?
+కొంచెం నెమ్మదిగా మాట్లాడండి|konchem nemmadigaa maaTlaaDanDi|कॊंचॆं नॆम्मदिगा माट्लाडंडि|Please speak a little slowly.|थोड़ा धीरे बोलिए।
+రండి, కూర్చోండి|ranDi, koorchOnDi|रंडि, कूर्चोंडि|Come, please sit.|आइए, बैठिए।`)]}
+];
+const COURSES={
+ kn:{code:'kn',name:'Kannada',hname:'कन्नड़',native:'ಕನ್ನಡ',alpha:'ಕನ್ನಡ ವರ್ಣಮಾಲೆ',logo:'ಅ',units:KN,ak:/(?:[ಕ-ಹೞ](?:್[ಕ-ಹ])*(?:[ಾ-ೌೕೖೢೣ]|್)?|[ಅ-ಔೠೡ])[ಂಃ]?/gu},
+ te:{code:'te',name:'Telugu',hname:'तेलुगु',native:'తెలుగు',alpha:'తెలుగు వర్ణమాల',logo:'అ',units:TE,ak:/(?:[క-హౘ-ౚ](?:్[క-హ])*(?:[ా-ౌౕౖౢౣ]|్)?|[అ-ఔౠౡ])[ఁ-ః]?/gu}};
+let C,UNITS,ALL,BYK,AK;
+function loadCourse(code){C=COURSES[code]||COURSES.kn;UNITS=C.units;AK=C.ak;ALL=[];UNITS.forEach((u,ui)=>u.ls.forEach((l,li)=>l.forEach(it=>{it.u=ui;it.l=li;ALL.push(it)})));BYK=new Map(ALL.map(i=>[i.k,i]))}
 
 /* ---------- UI text ---------- */
-const T={en:{learn:'Learn',letters:'Letters',practice:'Practice',me:'Profile',unit:'Unit',lesson:'Lesson',test:'Unit test',start:'Start',check:'Check',cont:'Continue',next:'Next',back:'Back',startQuiz:'Start quiz',skip:'Skip to quiz',nice:['Nice!','Great job!','Correct!','Excellent!','Shabaash!'],wrongA:'Correct answer:',whatMeans:'What does this mean?',whatSound:'Which sound is this?',pickKn:'Pick the Kannada for',listen:'What do you hear?',match:'Match the pairs',build:'Build the word',sen:'Write this in Kannada',locked:'Finish the step before this first',known:'of Kannada learned',goal:'Daily goal',newLearn:'New in this lesson',tapHear:'Tap the speaker to hear it',lessonDone:'Lesson complete!',out:'Out of hearts',outP:'Mistakes happen. Try the lesson again.',retry:'Try again',xp:'XP',acc:'Accuracy',learnedN:'Learned',testPass:'Unit passed!',testFail:'Not quite yet',testP:'You need 80% to pass. Review and try again.',testIntro:'15 questions from the whole unit. Score 80% to unlock the next unit.',score:'Score',chartP:'Tap any letter to hear it. Colours show how well you know it.',review:'Smart review',reviewP:'Your weakest words and letters, brought back to strengthen them',speed:'Speed round',speedP:'60 seconds. Answer as many as you can.',listenD:'Listening drill',listenDP:'Hear Kannada and pick what you heard',best:'Best',nothing:'Finish a lesson first, then practice here.',time:'Time',base:'I learn from',course:'Courses',soon:'Coming soon',dgoal:'Daily goal',sound:'Sound effects',voice:'Voice',reset:'Reset progress',resetQ:'Delete all progress on this device?',cancel:'Cancel',yes:'Yes, reset',streak:'Day streak',lvl:'Level',lettersK:'Letters known',wordsK:'Words known',on:'On',off:'Off',rank:['Newcomer','Explorer','Reader','Speaker','Conversationalist','Kannada star'],go:'START',kannadaVoice:'Kannada voice',hindiVoice:'Hindi voice reading the Devanagari spelling',noVoice:'No speech voice found on this device',voiceTip:'For a native Kannada voice on Android, install Google Text-to-speech and add Kannada.',lessonOf:'Lesson',ofU:'Unit',dReady:"Today's quiz has arrived",dDoneT:"Today's quiz is done",dailyDone:'Daily quiz done!',dailyNext:'A new quiz arrives tomorrow, built from how you did today.',dLock:'Finish your first lesson. After that, a quiz made for you will arrive every day.',qs:'questions',focus:'Focus',easy:'Gentle',mid:'Balanced',hard:'Challenge',dstreak:'day quiz streak',later:'Later',arrived:'Your daily quiz is here!',arrivedP:'Picked from everything you have learned, with extra focus on what you find hard.',weakT:'Practise these next',week:'Last 7 days'},
-hi:{learn:'सीखें',letters:'अक्षर',practice:'अभ्यास',me:'प्रोफ़ाइल',unit:'यूनिट',lesson:'पाठ',test:'यूनिट टेस्ट',start:'शुरू',check:'जाँचें',cont:'आगे',next:'अगला',back:'पीछे',startQuiz:'क्विज़ शुरू करें',skip:'सीधे क्विज़',nice:['बढ़िया!','शाबाश!','सही!','बहुत ख़ूब!','कमाल!'],wrongA:'सही उत्तर:',whatMeans:'इसका मतलब क्या है?',whatSound:'यह कौन-सी ध्वनि है?',pickKn:'कन्नड़ में चुनें:',listen:'आपने क्या सुना?',match:'जोड़े मिलाएँ',build:'शब्द बनाएँ',sen:'इसे कन्नड़ में लिखें',locked:'पहले पिछला चरण पूरा करें',known:'कन्नड़ सीख ली',goal:'आज का लक्ष्य',newLearn:'इस पाठ में नया',tapHear:'सुनने के लिए स्पीकर दबाएँ',lessonDone:'पाठ पूरा!',out:'दिल ख़त्म',outP:'गलतियाँ होती हैं। पाठ दोबारा करें।',retry:'फिर से',xp:'XP',acc:'सटीकता',learnedN:'सीखे',testPass:'यूनिट पास!',testFail:'अभी नहीं',testP:'पास होने के लिए 80% चाहिए। दोहराकर फिर कोशिश करें।',testIntro:'पूरी यूनिट से 15 सवाल। अगली यूनिट खोलने के लिए 80% लाएँ।',score:'स्कोर',chartP:'किसी भी अक्षर को सुनने के लिए दबाएँ। रंग बताता है कि आप उसे कितना जानते हैं।',review:'स्मार्ट दोहराव',reviewP:'आपके सबसे कमज़ोर शब्द और अक्षर, मज़बूत करने के लिए',speed:'स्पीड राउंड',speedP:'60 सेकंड। जितने हो सकें, जवाब दें।',listenD:'सुनने का अभ्यास',listenDP:'कन्नड़ सुनें और सही चुनें',best:'सबसे अच्छा',nothing:'पहले एक पाठ पूरा करें, फिर यहाँ अभ्यास करें।',time:'समय',base:'मैं सीखता/सीखती हूँ',course:'कोर्स',soon:'जल्द आ रहा है',dgoal:'रोज़ का लक्ष्य',sound:'आवाज़ प्रभाव',voice:'आवाज़',reset:'प्रगति मिटाएँ',resetQ:'इस डिवाइस की सारी प्रगति मिटा दें?',cancel:'रद्द करें',yes:'हाँ, मिटाएँ',streak:'दिन लगातार',lvl:'लेवल',lettersK:'अक्षर आते हैं',wordsK:'शब्द आते हैं',on:'चालू',off:'बंद',rank:['नया शिष्य','खोजी','पाठक','वक्ता','बातूनी','कन्नड़ सितारा'],go:'शुरू',kannadaVoice:'कन्नड़ आवाज़',hindiVoice:'हिंदी आवाज़ देवनागरी उच्चारण पढ़ती है',noVoice:'इस डिवाइस पर कोई आवाज़ नहीं मिली',voiceTip:'Android पर असली कन्नड़ आवाज़ के लिए Google Text-to-speech में कन्नड़ जोड़ें।',lessonOf:'पाठ',ofU:'यूनिट',dReady:'आज का क्विज़ आ गया',dDoneT:'आज का क्विज़ हो गया',dailyDone:'आज का क्विज़ पूरा!',dailyNext:'कल नया क्विज़ आएगा, आज के प्रदर्शन के हिसाब से।',dLock:'पहला पाठ पूरा करें। उसके बाद हर दिन आपके लिए एक क्विज़ आएगा।',qs:'सवाल',focus:'ध्यान',easy:'आसान',mid:'संतुलित',hard:'चुनौती',dstreak:'दिन क्विज़ लगातार',later:'बाद में',arrived:'आपका आज का क्विज़ आ गया!',arrivedP:'आपने जो सीखा है उसमें से चुना गया, जो कठिन लगता है उस पर ज़्यादा ध्यान।',weakT:'आगे इनका अभ्यास करें',week:'पिछले 7 दिन'}};
+const T={en:{learn:'Learn',letters:'Letters',practice:'Practice',me:'Profile',unit:'Unit',lesson:'Lesson',test:'Unit test',start:'Start',check:'Check',cont:'Continue',next:'Next',back:'Back',startQuiz:'Start quiz',skip:'Skip to quiz',nice:['Nice!','Great job!','Correct!','Excellent!','Shabaash!'],wrongA:'Correct answer:',whatMeans:'What does this mean?',whatSound:'Which sound is this?',pickKn:'Pick the {L} for',listen:'What do you hear?',match:'Match the pairs',build:'Build the word',sen:'Write this in {L}',locked:'Finish the step before this first',known:'of {L} learned',goal:'Daily goal',newLearn:'New in this lesson',tapHear:'Tap the speaker to hear it',lessonDone:'Lesson complete!',out:'Out of hearts',outP:'Mistakes happen. Try the lesson again.',retry:'Try again',xp:'XP',acc:'Accuracy',learnedN:'Learned',testPass:'Unit passed!',testFail:'Not quite yet',testP:'You need 80% to pass. Review and try again.',testIntro:'15 questions from the whole unit. Score 80% to unlock the next unit.',score:'Score',chartP:'Tap any letter to hear it. Colours show how well you know it.',review:'Smart review',reviewP:'Your weakest words and letters, brought back to strengthen them',speed:'Speed round',speedP:'60 seconds. Answer as many as you can.',listenD:'Listening drill',listenDP:'Hear {L} and pick what you heard',best:'Best',nothing:'Finish a lesson first, then practice here.',time:'Time',base:'I learn from',course:'Courses',soon:'Coming soon',dgoal:'Daily goal',sound:'Sound effects',voice:'Voice',reset:'Reset {L} progress',resetQ:'Delete all {L} progress on this device?',cancel:'Cancel',yes:'Yes, reset',streak:'Day streak',lvl:'Level',lettersK:'Letters known',wordsK:'Words known',on:'On',off:'Off',rank:['Newcomer','Explorer','Reader','Speaker','Conversationalist','{L} star'],go:'START',kannadaVoice:'{L} voice',hindiVoice:'Hindi voice reading the Devanagari spelling',noVoice:'No speech voice found on this device',voiceTip:'For a native {L} voice on Android, install Google Text-to-speech and add {L}.',lessonOf:'Lesson',ofU:'Unit',dReady:"Today's quiz has arrived",dDoneT:"Today's quiz is done",dailyDone:'Daily quiz done!',dailyNext:'A new quiz arrives tomorrow, built from how you did today.',dLock:'Finish your first lesson. After that, a quiz made for you will arrive every day.',qs:'questions',focus:'Focus',easy:'Gentle',mid:'Balanced',hard:'Challenge',dstreak:'day quiz streak',later:'Later',arrived:'Your daily quiz is here!',arrivedP:'Picked from everything you have learned, with extra focus on what you find hard.',weakT:'Practise these next',week:'Last 7 days'},
+hi:{learn:'सीखें',letters:'अक्षर',practice:'अभ्यास',me:'प्रोफ़ाइल',unit:'यूनिट',lesson:'पाठ',test:'यूनिट टेस्ट',start:'शुरू',check:'जाँचें',cont:'आगे',next:'अगला',back:'पीछे',startQuiz:'क्विज़ शुरू करें',skip:'सीधे क्विज़',nice:['बढ़िया!','शाबाश!','सही!','बहुत ख़ूब!','कमाल!'],wrongA:'सही उत्तर:',whatMeans:'इसका मतलब क्या है?',whatSound:'यह कौन-सी ध्वनि है?',pickKn:'{L} में चुनें:',listen:'आपने क्या सुना?',match:'जोड़े मिलाएँ',build:'शब्द बनाएँ',sen:'इसे {L} में लिखें',locked:'पहले पिछला चरण पूरा करें',known:'{L} सीख ली',goal:'आज का लक्ष्य',newLearn:'इस पाठ में नया',tapHear:'सुनने के लिए स्पीकर दबाएँ',lessonDone:'पाठ पूरा!',out:'दिल ख़त्म',outP:'गलतियाँ होती हैं। पाठ दोबारा करें।',retry:'फिर से',xp:'XP',acc:'सटीकता',learnedN:'सीखे',testPass:'यूनिट पास!',testFail:'अभी नहीं',testP:'पास होने के लिए 80% चाहिए। दोहराकर फिर कोशिश करें।',testIntro:'पूरी यूनिट से 15 सवाल। अगली यूनिट खोलने के लिए 80% लाएँ।',score:'स्कोर',chartP:'किसी भी अक्षर को सुनने के लिए दबाएँ। रंग बताता है कि आप उसे कितना जानते हैं।',review:'स्मार्ट दोहराव',reviewP:'आपके सबसे कमज़ोर शब्द और अक्षर, मज़बूत करने के लिए',speed:'स्पीड राउंड',speedP:'60 सेकंड। जितने हो सकें, जवाब दें।',listenD:'सुनने का अभ्यास',listenDP:'{L} सुनें और सही चुनें',best:'सबसे अच्छा',nothing:'पहले एक पाठ पूरा करें, फिर यहाँ अभ्यास करें।',time:'समय',base:'मैं सीखता/सीखती हूँ',course:'कोर्स',soon:'जल्द आ रहा है',dgoal:'रोज़ का लक्ष्य',sound:'आवाज़ प्रभाव',voice:'आवाज़',reset:'{L} की प्रगति मिटाएँ',resetQ:'इस डिवाइस से {L} की सारी प्रगति मिटा दें?',cancel:'रद्द करें',yes:'हाँ, मिटाएँ',streak:'दिन लगातार',lvl:'लेवल',lettersK:'अक्षर आते हैं',wordsK:'शब्द आते हैं',on:'चालू',off:'बंद',rank:['नया शिष्य','खोजी','पाठक','वक्ता','बातूनी','{L} सितारा'],go:'शुरू',kannadaVoice:'{L} आवाज़',hindiVoice:'हिंदी आवाज़ देवनागरी उच्चारण पढ़ती है',noVoice:'इस डिवाइस पर कोई आवाज़ नहीं मिली',voiceTip:'Android पर असली {L} आवाज़ के लिए Google Text-to-speech में {L} जोड़ें।',lessonOf:'पाठ',ofU:'यूनिट',dReady:'आज का क्विज़ आ गया',dDoneT:'आज का क्विज़ हो गया',dailyDone:'आज का क्विज़ पूरा!',dailyNext:'कल नया क्विज़ आएगा, आज के प्रदर्शन के हिसाब से।',dLock:'पहला पाठ पूरा करें। उसके बाद हर दिन आपके लिए एक क्विज़ आएगा।',qs:'सवाल',focus:'ध्यान',easy:'आसान',mid:'संतुलित',hard:'चुनौती',dstreak:'दिन क्विज़ लगातार',later:'बाद में',arrived:'आपका आज का क्विज़ आ गया!',arrivedP:'आपने जो सीखा है उसमें से चुना गया, जो कठिन लगता है उस पर ज़्यादा ध्यान।',weakT:'आगे इनका अभ्यास करें',week:'पिछले 7 दिन'}};
 
 /* ---------- state ---------- */
 const KEY='bhashaquest.kn.v1';
 const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
-const fresh=()=>({base:'en',xp:0,streak:0,last:'',day:'',dxp:0,goal:30,done:{},tests:{},str:{},sound:true,bestSpeed:0,daily:null,dstreak:0,dlast:'',dhist:{}});
+const fresh=()=>({base:'en',xp:0,streak:0,last:'',day:'',dxp:0,goal:30,done:{},tests:{},str:{},sound:true,bestSpeed:0,daily:null,dstreak:0,dlast:'',dhist:{},course:'kn',cs:{}});
+const CK=['done','tests','str','bestSpeed','daily','dstreak','dlast','dhist'];
+const freshC=()=>({done:{},tests:{},str:{},bestSpeed:0,daily:null,dstreak:0,dlast:'',dhist:{}});
+const pickC=()=>{const o={};CK.forEach(k=>o[k]=st[k]);return o};
 let st=fresh();
 try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s)st=Object.assign(fresh(),s)}catch(e){}
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
-const t=k=>T[st.base][k];
+if(!st.cs||!Object.keys(st.cs).length)st.cs={kn:pickC()};
+Object.assign(st,freshC(),st.cs[st.course]||{});loadCourse(st.course);
+const save=()=>{st.cs[st.course]=pickC();try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const t=k=>{const v=T[st.base][k],L=st.base==='en'?C.name:C.hname,f=x=>typeof x==='string'?x.replace(/\{L\}/g,L):x;return Array.isArray(v)?v.map(f):f(v)};
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -424,7 +656,6 @@ const testUnlocked=u=>unitUnlocked(u)&&UNITS[u].ls.every((_,l)=>st.done[u+'-'+l]
 const maxUnit=()=>{let m=0;UNITS.forEach((_,i)=>{if(unitUnlocked(i))m=i});return m};
 
 /* ---------- akshara splitter ---------- */
-const AK=/(?:[ಕ-ಹೞ](?:್[ಕ-ಹ])*(?:[ಾ-ೌೕೖೢೣ]|್)?|[ಅ-ಔೠೡ])[ಂಃ]?/gu;
 const seg=s=>s.match(AK)||[];
 const clean=s=>s.replace(/[?!.,।]/g,'').trim();
 
@@ -436,11 +667,11 @@ function fx(type){
   notes.forEach((f,i)=>{const o=ac.createOscillator(),g=ac.createGain();o.type=type==='bad'?'sawtooth':'triangle';o.frequency.value=f;g.gain.setValueAtTime(.0001,ac.currentTime+i*.09);g.gain.exponentialRampToValueAtTime(.18,ac.currentTime+i*.09+.02);g.gain.exponentialRampToValueAtTime(.0001,ac.currentTime+i*.09+.22);o.connect(g).connect(ac.destination);o.start(ac.currentTime+i*.09);o.stop(ac.currentTime+i*.09+.25)})}catch(e){}
 }
 const SS='speechSynthesis' in window;
-function voice(){if(!SS)return null;const v=speechSynthesis.getVoices();return v.find(x=>/^kn/i.test(x.lang))||v.find(x=>/^hi/i.test(x.lang))||v.find(x=>/^en-IN/i.test(x.lang))||null}
-function voiceKind(){const v=voice();if(!SS)return 'none';if(!v)return speechSynthesis.getVoices().length?'en':'none';return /^kn/i.test(v.lang)?'kn':/^hi/i.test(v.lang)?'hi':'en'}
+function voice(){if(!SS)return null;const v=speechSynthesis.getVoices();return v.find(x=>x.lang.toLowerCase().startsWith(C.code))||v.find(x=>/^hi/i.test(x.lang))||v.find(x=>/^en-IN/i.test(x.lang))||null}
+function voiceKind(){const v=voice();if(!SS)return 'none';if(!v)return speechSynthesis.getVoices().length?'en':'none';return v.lang.toLowerCase().startsWith(C.code)?'kn':/^hi/i.test(v.lang)?'hi':'en'}
 function speak(it,slow){
   if(!SS)return;try{speechSynthesis.cancel();const v=voice(),u=new SpeechSynthesisUtterance();const k=v?v.lang.slice(0,2).toLowerCase():'';
-  if(k==='kn'){u.text=it.sk||it.k;u.lang=v.lang}else if(k==='hi'){u.text=it.sd||it.d;u.lang=v.lang}else{u.text=it.t;u.lang='en-IN'}
+  if(k===C.code){u.text=it.sk||it.k;u.lang=v.lang}else if(k==='hi'){u.text=it.sd||it.d;u.lang=v.lang}else{u.text=it.t;u.lang='en-IN'}
   if(v)u.voice=v;u.rate=slow?.6:.85;speechSynthesis.speak(u)}catch(e){}
 }
 if(SS){try{speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>{}}catch(e){}}
@@ -460,7 +691,7 @@ const IC={
 
 /* ---------- header & tabs ---------- */
 let tab='learn';
-function hdr(){$('#hStreak').textContent=st.streak;$('#hXp').textContent=st.xp;document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t(e.dataset.t));document.documentElement.lang=st.base}
+function hdr(){$('#hLogo').textContent=C.logo;$('#hCourse').textContent=C.native+' ▾';$('#navL').textContent=UNITS[1].ls[0][0].k;$('#hStreak').textContent=st.streak;$('#hXp').textContent=st.xp;document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t(e.dataset.t));document.documentElement.lang=st.base}
 function render(){
   hdr();document.querySelectorAll('#tabs button').forEach(b=>b.toggleAttribute('aria-current',b.dataset.tab===tab));
   ({learn:rLearn,letters:rLetters,practice:rPractice,me:rMe})[tab]();
@@ -472,9 +703,9 @@ function toast(m){const d=document.createElement('div');d.className='toast';d.te
 const pct=()=>Math.round(100*ALL.filter(i=>sOf(i)>=2).length/ALL.length);
 function rLearn(){
   const p=pct(),dg=st.day===today()?st.dxp:0,g=Math.min(1,dg/st.goal),rank=t('rank')[Math.min(5,Math.floor(p/17))];
-  const C=2*Math.PI*38;
-  let h=dailyCard()+`<div class="hero"><div class="ring"><svg viewBox="0 0 86 86"><circle cx="43" cy="43" r="38" fill="none" stroke="var(--line)" stroke-width="9"/><circle cx="43" cy="43" r="38" fill="none" stroke="var(--r)" stroke-width="9" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C*(1-g)}"/></svg><span>${dg}/${st.goal}<br>XP</span></div>
-  <div><h2><span class="kn">ಕನ್ನಡ</span> · ${p}% ${esc(t('known'))}</h2><p>${esc(rank)} · ${esc(t('lvl'))} ${1+Math.floor(st.xp/100)} · ${esc(t('goal'))}</p><div class="bar"><i style="width:${p}%"></i></div></div></div>`;
+  const CR=2*Math.PI*38;
+  let h=dailyCard()+`<div class="hero"><div class="ring"><svg viewBox="0 0 86 86"><circle cx="43" cy="43" r="38" fill="none" stroke="var(--line)" stroke-width="9"/><circle cx="43" cy="43" r="38" fill="none" stroke="var(--r)" stroke-width="9" stroke-linecap="round" stroke-dasharray="${CR}" stroke-dashoffset="${CR*(1-g)}"/></svg><span>${dg}/${st.goal}<br>XP</span></div>
+  <div><h2><span class="kn">${esc(C.native)}</span> · ${p}% ${esc(t('known'))}</h2><p>${esc(rank)} · ${esc(t('lvl'))} ${1+Math.floor(st.xp/100)} · ${esc(t('goal'))}</p><div class="bar"><i style="width:${p}%"></i></div></div></div>`;
   const off=[0,48,72,48,0,-48,-72,-48];let k=0,curSet=false;
   UNITS.forEach((u,ui)=>{
     const lockU=!unitUnlocked(ui),dn=u.ls.filter((_,l)=>st.done[ui+'-'+l]).length;
@@ -499,6 +730,7 @@ $('#view').addEventListener('click',e=>{
   else if(a==='listen')startPractice('listen');
   else if(a==='speed')startSpeed();
   else if(a==='daily')startDaily();
+  else if(a==='course')switchCourse(b.dataset.v);
   else if(a==='base'){st.base=b.dataset.v;save();render()}
   else if(a==='goal'){st.goal=+b.dataset.v;save();render()}
   else if(a==='snd'){st.sound=!st.sound;save();render()}
@@ -508,7 +740,7 @@ $('#view').addEventListener('click',e=>{
 
 /* ---------- Letters tab ---------- */
 function rLetters(){
-  let h=`<div class="sec"><h2 class="kn">ಕನ್ನಡ ವರ್ಣಮಾಲೆ</h2><p>${esc(t('chartP'))}</p><div class="detail" id="det"><b class="kn">ಅ</b><div><div style="font-weight:800;font-size:20px">${esc(lab(ALL[0]))}</div><div class="note">${esc(hint(ALL[0]))}</div></div></div>`;
+  let h=`<div class="sec"><h2 class="kn">${esc(C.alpha)}</h2><p>${esc(t('chartP'))}</p><div class="detail" id="det"><b class="kn">${esc(ALL[0].k)}</b><div><div style="font-weight:800;font-size:20px">${esc(lab(ALL[0]))}</div><div class="note">${esc(hint(ALL[0]))}</div></div></div>`;
   UNITS.forEach((u,ui)=>{if(u.kind!=='let')return;
     h+=`<h3 style="margin:6px 0 8px">${esc(unitName(u))} <span class="kn" style="color:var(--mut)">${esc(u.kn)}</span></h3><div class="grid">`;
     u.ls.flat().forEach(it=>{const s=sOf(it),i=ALL.indexOf(it);h+=`<button class="lt s${s>=4?3:s>=2?2:s>=1?1:0}" data-a="say" data-i="${i}"><b class="kn">${esc(it.k)}</b><span>${esc(lab(it))}</span></button>`});
@@ -536,17 +768,17 @@ function rMe(){
   $('#view').innerHTML=`<div class="sec"><h2>${esc(t('me'))}</h2>
   <div class="stats"><div><b>${st.streak}</b><span>${esc(t('streak'))}</span></div><div><b>${st.xp}</b><span>XP · ${esc(t('lvl'))} ${1+Math.floor(st.xp/100)}</span></div>
   <div><b>${lk}/${L.length}</b><span>${esc(t('lettersK'))}</span></div><div><b>${wk}/${W.length}</b><span>${esc(t('wordsK'))}</span></div>
-  <div><b>${pct()}%</b><span class="kn">ಕನ್ನಡ</span></div><div><b>${st.bestSpeed}</b><span>${esc(t('speed'))}</span></div></div>
+  <div><b>${pct()}%</b><span class="kn">${esc(C.native)}</span></div><div><b>${st.bestSpeed}</b><span>${esc(t('speed'))}</span></div></div>
   <div class="row"><b>${esc(t('base'))}</b>${seg2('base',st.base,[['en','English'],['hi','हिंदी']])}</div>
   <div class="row"><b>${esc(t('dgoal'))}</b>${seg2('goal',st.goal,[[10,'10'],[30,'30'],[50,'50']])}</div>
   <div class="row"><b>${esc(t('sound'))}</b>${seg2('snd',st.sound,[[true,t('on')]].concat([[false,t('off')]]))}</div>
   <div class="row" style="flex-wrap:wrap"><div><b>${esc(t('voice'))}</b><div class="note">${esc(vk==='kn'?t('kannadaVoice'):vk==='hi'?t('hindiVoice'):vk==='en'?'English voice':t('noVoice'))}${vk!=='kn'?' · '+esc(t('voiceTip')):''}</div></div><button class="spk" data-a="test-voice" aria-label="Test voice">${IC.spk}</button></div>
-  <h3 style="margin:22px 0 4px">${esc(t('course'))}</h3><div class="langs"><div class="on"><b>Kannada <span class="kn">ಕನ್ನಡ</span></b><span>${pct()}%</span></div>
-  ${[['Tamil','தமிழ்'],['Telugu','తెలుగు'],['Malayalam','മലയാളം'],['Marathi','मराठी']].map(([a,b])=>`<div><span>${a} ${b}</span><span class="note">${esc(t('soon'))}</span></div>`).join('')}</div>
+  <h3 style="margin:22px 0 4px">${esc(t('course'))}</h3><div class="langs">${Object.values(COURSES).map(c=>`<button data-a="course" data-v="${c.code}" style="display:flex;justify-content:space-between;align-items:center;border:2px solid ${c.code===st.course?'var(--ok)':'var(--line)'};border-radius:14px;padding:8px 14px;background:${c.code===st.course?'var(--okbg)':'var(--bg)'};min-height:48px"><b>${c.name} <span class="kn">${esc(c.native)}</span></b><span>${coursePct(c.code)}%</span></button>`).join('')}
+  ${[['Tamil','தமிழ்'],['Malayalam','മലയാളം'],['Marathi','मराठी']].map(([a,b])=>`<div><span>${a} ${b}</span><span class="note">${esc(t('soon'))}</span></div>`).join('')}</div>
   <button class="btn alt" style="margin-top:22px" data-a="reset">${esc(t('reset'))}</button></div>`;}
 function confirmReset(){
   const m=document.createElement('div');m.className='modal';m.innerHTML=`<div><b style="font-size:19px">${esc(t('resetQ'))}</b><button class="btn red" id="ry">${esc(t('yes'))}</button><button class="btn alt" id="rn">${esc(t('cancel'))}</button></div>`;
-  document.body.appendChild(m);m.querySelector('#rn').onclick=()=>m.remove();m.querySelector('#ry').onclick=()=>{const b=st.base;st=fresh();st.base=b;save();m.remove();render()};
+  document.body.appendChild(m);m.querySelector('#rn').onclick=()=>m.remove();m.querySelector('#ry').onclick=()=>{Object.assign(st,freshC());save();m.remove();render()};
 }
 
 /* ---------- session engine ---------- */
@@ -714,7 +946,7 @@ function finish(){
   save();addXp(xp);
   const acc=NH()?Math.round(100*S.firstOk/S.total):Math.round(100*S.firstOk/Math.max(1,S.goal));
   pb.innerHTML=`<div class="end"><div style="color:${pass?'var(--y)':'var(--r)'}">${(pass?IC.trophy:IC.lock).replace('<svg','<svg width="100" height="100"')}</div><h2>${esc(title)}</h2><p>${esc(sub)}</p>
-  <div class="tiles3"><div><b>+${xp}</b><span>${esc(t('xp'))}</span></div><div><b>${acc}%</b><span>${esc(NH()?t('score'):t('acc'))}</span></div><div><b>${pct()}%</b><span class="kn">ಕನ್ನಡ</span></div></div>
+  <div class="tiles3"><div><b>+${xp}</b><span>${esc(t('xp'))}</span></div><div><b>${acc}%</b><span>${esc(NH()?t('score'):t('acc'))}</span></div><div><b>${pct()}%</b><span class="kn">${esc(C.native)}</span></div></div>
   ${S.mode==='lesson'?`<div class="chips kn">${S.items.map(i=>`<span>${esc(i.k)}</span>`).join('')}</div>`:''}${S.mode==='daily'&&S.wr.length?`<p style="margin:18px 0 0;font-weight:800">${esc(t('weakT'))}</p><div class="chips kn">${[...new Set(S.wr)].map(i=>`<span title="${esc(lab(i))}">${esc(i.k)}</span>`).join('')}</div>`:''}</div>`;
   foot(`<button class="btn" id="cn">${esc(t('cont'))}</button>`,pass?'ok':'bad');$('#cn').onclick=closePlay;
   $('#pfill').style.width='100%';if(pass){fx('win');confetti()}else fx('bad');
@@ -742,7 +974,6 @@ function endSpeed(){
 }
 
 /* ---------- daily quiz: built from what you know + how you perform ---------- */
-const BYK=new Map(ALL.map(i=>[i.k,i]));
 const dstr=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 IC.cal='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="M9 15l2 2 4-4"/></svg>';
 function perf(){let c=0,w=0;for(const k in st.str){c+=st.str[k].c||0;w+=st.str[k].w||0}return {c,w,acc:c+w?c/(c+w):1}}
@@ -791,6 +1022,18 @@ function arrived(){
   m.innerHTML=`<div style="text-align:center"><div style="color:var(--r)">${IC.cal.replace('<svg','<svg width="72" height="72"')}</div><b style="font-size:22px;line-height:1.2">${esc(t('arrived'))}</b><p class="note" style="margin:0">${esc(t('arrivedP'))}</p><p style="margin:0;font-weight:700">${d.keys.length+(d.match?1:0)} ${esc(t('qs'))} · ${esc(t(d.lvl))}</p><button class="btn" id="dy">${esc(t('start'))}</button><button class="btn alt" id="dn">${esc(t('later'))}</button></div>`;
   document.body.appendChild(m);m.querySelector('#dn').onclick=()=>m.remove();m.querySelector('#dy').onclick=()=>{m.remove();startDaily()};
 }
+
+function coursePct(code){const c=COURSES[code],str=code===st.course?st.str:((st.cs[code]||{}).str||{});let n=0,k=0;c.units.forEach(u=>u.ls.forEach(l=>l.forEach(it=>{n++;if(str[it.k]&&str[it.k].s>=2)k++})));return Math.round(100*k/n)}
+function switchCourse(code){
+  if(!COURSES[code]||code===st.course){render();return}
+  save();st.course=code;Object.assign(st,freshC(),st.cs[code]||{});loadCourse(code);save();
+  arrivedShown=false;rLearn.did=0;tab='learn';fx('win');render();scrollTo(0,0);setTimeout(arrived,400);
+}
+$('#hCourse').onclick=()=>{
+  const m=document.createElement('div');m.className='modal';
+  m.innerHTML=`<div><b style="font-size:20px">${esc(t('course'))}</b>${Object.values(COURSES).map(c=>`<button class="btn ${c.code===st.course?'':'alt'}" data-c="${c.code}"><span class="kn">${esc(c.native)}</span> · ${c.name} · ${coursePct(c.code)}%</button>`).join('')}<p class="note" style="margin:0">Tamil, Malayalam, Marathi · ${esc(t('soon'))}</p><button class="btn alt" data-c="">${esc(t('cancel'))}</button></div>`;
+  document.body.appendChild(m);m.onclick=e=>{const b=e.target.closest('[data-c]');if(b){m.remove();if(b.dataset.c)switchCourse(b.dataset.c)}else if(e.target===m)m.remove()};
+};
 
 render();
 setTimeout(arrived,500);
