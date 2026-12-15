@@ -687,7 +687,7 @@ function voice(){if(!SS)return null;const v=speechSynthesis.getVoices();return v
 function voiceKind(){const v=voice();if(!SS)return 'none';if(!v)return speechSynthesis.getVoices().length?'en':'none';return v.lang.toLowerCase().startsWith(C.code)?'kn':/^hi/i.test(v.lang)?'hi':'en'}
 function speak(it,slow){
   if(!SS)return;try{speechSynthesis.cancel();const v=voice(),u=new SpeechSynthesisUtterance();const k=v?v.lang.slice(0,2).toLowerCase():'';
-  if(k===C.code){u.text=it.sk||it.k;u.lang=v.lang}else if(k==='hi'){u.text=it.sd||it.d;u.lang=v.lang}else{u.text=it.t;u.lang='en-IN'}
+  if(k===C.code){u.text=it.sk||it.k;u.lang=v.lang}else if(k==='hi'){u.text=(it.sd||it.d).replace(/ऎ/g,'ए').replace(/ऒ/g,'ओ').replace(/ॆ/g,'े').replace(/ॊ/g,'ो').replace(/ळ/g,'ल').replace(/ऱ/g,'र');u.lang=v.lang}else{u.text=it.t;u.lang='en-IN'}
   if(v)u.voice=v;u.rate=slow?.6:.85;speechSynthesis.speak(u)}catch(e){}
 }
 if(SS){try{speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>{}}catch(e){}}
