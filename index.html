@@ -33,16 +33,16 @@ button{font:inherit;color:inherit;cursor:pointer}
 <style>
 header{position:sticky;top:0;z-index:5;background:var(--y);color:#1d1726;box-shadow:0 3px 0 var(--yd)}
 .hd{max-width:760px;margin:auto;display:flex;align-items:center;gap:10px;padding:8px 16px}
-.logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:20px;flex:1}
+.logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:20px;flex:1;background:none;border:0;padding:0;text-align:left;color:inherit;min-height:44px}
 .logo b{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--r);color:#fff;font-size:24px;box-shadow:0 3px 0 var(--rd);line-height:1}
-.stat{display:flex;align-items:center;gap:3px;font-weight:800;font-size:16px}
+.stat{display:flex;align-items:center;gap:3px;font-weight:800;font-size:16px;background:none;border:0;color:inherit;padding:4px 6px;border-radius:12px;min-height:44px}.stat:active,.logo:active{background:rgba(0,0,0,.08)}
 .stat svg{width:22px;height:22px}
 </style>
 <header><div class="hd">
-  <div class="logo"><b class="kn" id="hLogo">ಅ</b><span>Bhasha Quest</span></div>
+  <button class="logo" id="bLogo" aria-label="Go to your next lesson"><b class="kn" id="hLogo">ಅ</b><span>Bhasha Quest</span></button>
   <button class="chip kn" id="hCourse" aria-label="Switch course">ಕನ್ನಡ ▾</button>
-  <div class="stat" title="Day streak"><svg viewBox="0 0 24 24"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5 0 2 1 3 2 3-1-3 0-6 1-9.5z" fill="#e8590c"/><path d="M12 13c.6 1.6 2 2.3 2 4a2 2 0 0 1-4 0c0-1.2.8-2 2-4z" fill="#ffd43b"/></svg><span id="hStreak">0</span></div>
-  <div class="stat" title="XP"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z" fill="#d62839"/></svg><span id="hXp">0</span></div>
+  <button class="stat" id="bStreak" aria-label="Day streak details"><svg viewBox="0 0 24 24"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5 0 2 1 3 2 3-1-3 0-6 1-9.5z" fill="#e8590c"/><path d="M12 13c.6 1.6 2 2.3 2 4a2 2 0 0 1-4 0c0-1.2.8-2 2-4z" fill="#ffd43b"/></svg><span id="hStreak">0</span></button>
+  <button class="stat" id="bXp" aria-label="XP and level details"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z" fill="#d62839"/></svg><span id="hXp">0</span></button>
 </div></header>
 
 <style>
@@ -158,7 +158,18 @@ nav button[aria-current]{color:var(--r)}
 .pcard .ic{width:60px;height:60px;border-radius:16px;display:grid;place-items:center;flex:none;color:#fff;font-size:28px;font-weight:800}
 .pcard h3{margin:0;font-size:19px;line-height:1.2}.pcard p{margin:2px 0 0;color:var(--mut);font-size:14px}
 .stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0 22px}
-.stats div{border:2px solid var(--line);border-radius:16px;padding:10px 14px}.stats b{display:block;font-size:26px;line-height:1.2}.stats span{color:var(--mut);font-size:14px;font-weight:700}
+.stats button{border:2px solid var(--line);border-radius:16px;padding:10px 14px;background:var(--bg);text-align:left;box-shadow:0 3px 0 var(--line)}
+.hero,.unit{cursor:pointer}.hero:active,.unit:active{transform:translateY(2px)}.ring{border:0;background:none;padding:0;cursor:pointer}
+.sheetwrap{place-items:end center;padding:0}.sheet{background:var(--bg);width:100%;max-width:760px;max-height:86vh;overflow-y:auto;border-radius:24px 24px 0 0;padding:18px 18px calc(22px + env(safe-area-inset-bottom));display:grid;gap:12px;animation:up .22s ease-out}
+@keyframes up{from{transform:translateY(40%);opacity:.4}}
+.sh-h{display:flex;align-items:center;justify-content:space-between;gap:10px}.sh-h b{font-size:22px;line-height:1.2}.sh-x{border:0;background:var(--card);border-radius:12px;width:44px;height:44px;font-size:24px;flex:none}
+.bigstat{display:flex;align-items:center;gap:14px}.bigstat b{font-size:48px;line-height:1}.bigstat svg{width:52px;height:52px}
+.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;text-align:center;font-size:12px;font-weight:700;color:var(--mut)}.days i{display:block;height:var(--h,6px);min-height:6px;border-radius:6px;background:var(--line);margin:0 auto 4px;width:70%}.days .on i{background:var(--r)}.days .col{display:flex;flex-direction:column;justify-content:flex-end;height:84px}
+.lst{display:grid;gap:8px}.lst button,.lst div.it{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;text-align:left;border:2px solid var(--line);border-radius:14px;padding:8px 12px;background:var(--bg);min-height:52px}
+.lst .kn{font-size:24px;font-weight:700}.lst small{display:block;color:var(--mut);font-size:13px}
+.mini{height:8px;border-radius:5px;background:var(--line);overflow:hidden;margin-top:4px}.mini i{display:block;height:100%;background:var(--y)}
+.earn{display:grid;gap:6px}.earn div{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:6px 0}.earn b{color:var(--r)}
+.glyph.tap{cursor:pointer}.stats b{display:block;font-size:26px;line-height:1.2}.stats span{color:var(--mut);font-size:14px;font-weight:700}
 .row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:2px solid var(--line)}
 .seg{display:flex;border:2px solid var(--line);border-radius:12px;overflow:hidden}.seg button{border:0;background:none;padding:8px 14px;font-weight:700;min-height:44px}.seg button[aria-pressed=true]{background:var(--y);color:#1d1726}
 .langs{display:grid;gap:8px;margin:10px 0}.langs div{display:flex;justify-content:space-between;align-items:center;border:2px solid var(--line);border-radius:14px;padding:8px 14px}
@@ -626,7 +637,7 @@ hi:{learn:'सीखें',letters:'अक्षर',practice:'अभ्या�
 /* ---------- state ---------- */
 const KEY='bhashaquest.kn.v1';
 const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
-const fresh=()=>({base:'en',xp:0,streak:0,last:'',day:'',dxp:0,goal:30,done:{},tests:{},str:{},sound:true,bestSpeed:0,daily:null,dstreak:0,dlast:'',dhist:{},course:'kn',cs:{}});
+const fresh=()=>({base:'en',xp:0,streak:0,last:'',day:'',dxp:0,goal:30,done:{},tests:{},str:{},sound:true,bestSpeed:0,daily:null,dstreak:0,dlast:'',dhist:{},course:'kn',cs:{},xhist:{}});
 const CK=['done','tests','str','bestSpeed','daily','dstreak','dlast','dhist'];
 const freshC=()=>({done:{},tests:{},str:{},bestSpeed:0,daily:null,dstreak:0,dlast:'',dhist:{}});
 const pickC=()=>{const o={};CK.forEach(k=>o[k]=st[k]);return o};
@@ -651,7 +662,7 @@ function addXp(n){
   if(!n)return;const d=today();
   if(st.last!==d){const y=new Date();y.setDate(y.getDate()-1);const yd=y.getFullYear()+'-'+String(y.getMonth()+1).padStart(2,'0')+'-'+String(y.getDate()).padStart(2,'0');st.streak=st.last===yd?st.streak+1:1;st.last=d}
   if(st.day!==d){st.day=d;st.dxp=0}
-  st.xp+=n;st.dxp+=n;save();hdr();
+  st.xp+=n;st.dxp+=n;st.xhist=st.xhist||{};st.xhist[d]=(st.xhist[d]||0)+n;const ks=Object.keys(st.xhist).sort();while(ks.length>60)delete st.xhist[ks.shift()];save();hdr();
 }
 function bump(it,ok){const r=st.str[it.k]||{s:0,c:0,w:0};if(ok){r.s=Math.min(5,r.s+1);r.c++}else{r.s=Math.max(0,r.s-1);r.w++}r.t=Date.now();st.str[it.k]=r}
 const unitUnlocked=u=>u===0||!!st.tests[u-1];
@@ -708,12 +719,12 @@ const pct=()=>Math.round(100*ALL.filter(i=>sOf(i)>=2).length/ALL.length);
 function rLearn(){
   const p=pct(),dg=st.day===today()?st.dxp:0,g=Math.min(1,dg/st.goal),rank=t('rank')[Math.min(5,Math.floor(p/17))];
   const CR=2*Math.PI*38;
-  let h=dailyCard()+`<div class="hero"><div class="ring"><svg viewBox="0 0 86 86"><circle cx="43" cy="43" r="38" fill="none" stroke="var(--line)" stroke-width="9"/><circle cx="43" cy="43" r="38" fill="none" stroke="var(--r)" stroke-width="9" stroke-linecap="round" stroke-dasharray="${CR}" stroke-dashoffset="${CR*(1-g)}"/></svg><span>${dg}/${st.goal}<br>XP</span></div>
+  let h=dailyCard()+`<div class="hero" data-a="progress" role="button" tabindex="0" aria-label="Course progress details"><button class="ring" data-a="xpsheet" aria-label="Daily goal and XP"><svg viewBox="0 0 86 86"><circle cx="43" cy="43" r="38" fill="none" stroke="var(--line)" stroke-width="9"/><circle cx="43" cy="43" r="38" fill="none" stroke="var(--r)" stroke-width="9" stroke-linecap="round" stroke-dasharray="${CR}" stroke-dashoffset="${CR*(1-g)}"/></svg><span>${dg}/${st.goal}<br>XP</span></button>
   <div><h2><span class="kn">${esc(C.native)}</span> · ${p}% ${esc(t('known'))}</h2><p>${esc(rank)} · ${esc(t('lvl'))} ${1+Math.floor(st.xp/100)} · ${esc(t('goal'))}</p><div class="bar"><i style="width:${p}%"></i></div></div></div>`;
   const off=[0,48,72,48,0,-48,-72,-48];let k=0,curSet=false;
   UNITS.forEach((u,ui)=>{
     const lockU=!unitUnlocked(ui),dn=u.ls.filter((_,l)=>st.done[ui+'-'+l]).length;
-    h+=`<div class="unit${lockU?' lock':''}" style="background:${u.c}"><div><div class="n">${esc(t('unit'))} ${ui+1} · ${dn}/${u.ls.length}${st.tests[ui]?' · ★':''}</div><h3>${esc(unitName(u))}</h3></div><div class="kn">${esc(u.kn)}</div></div><div class="path" style="--uc:${u.c};--uc2:${u.c}">`;
+    h+=`<div class="unit${lockU?' lock':''}" style="background:${u.c}" data-a="unit" data-u="${ui}" role="button" tabindex="0"><div><div class="n">${esc(t('unit'))} ${ui+1} · ${dn}/${u.ls.length}${st.tests[ui]?' · ★':''}</div><h3>${esc(unitName(u))}</h3></div><div class="kn">${esc(u.kn)}</div></div><div class="path" style="--uc:${u.c};--uc2:${u.c}">`;
     u.ls.forEach((l,li)=>{
       const done=!!st.done[ui+'-'+li],open=lessonUnlocked(ui,li),cur=open&&!done&&!curSet;if(cur)curSet=true;
       const prev=l.slice(0,3).map(i=>i.k).join(' ');
@@ -735,6 +746,11 @@ $('#view').addEventListener('click',e=>{
   else if(a==='speed')startSpeed();
   else if(a==='daily')startDaily();
   else if(a==='course')switchCourse(b.dataset.v);
+  else if(a==='progress')progressSheet();
+  else if(a==='xpsheet')xpSheet();
+  else if(a==='streaksheet')streakSheet();
+  else if(a==='unit')unitSheet(u);
+  else if(a==='gotab'){tab=b.dataset.v;render();scrollTo(0,0)}
   else if(a==='signin')signIn();
   else if(a==='signout')signOut();
   else if(a==='delacct')confirmDelete();
@@ -747,7 +763,7 @@ $('#view').addEventListener('click',e=>{
 
 /* ---------- Letters tab ---------- */
 function rLetters(){
-  let h=`<div class="sec"><h2 class="kn">${esc(C.alpha)}</h2><p>${esc(t('chartP'))}</p><div class="detail" id="det"><b class="kn">${esc(ALL[0].k)}</b><div><div style="font-weight:800;font-size:20px">${esc(lab(ALL[0]))}</div><div class="note">${esc(hint(ALL[0]))}</div></div></div>`;
+  let h=`<div class="sec"><h2 class="kn">${esc(C.alpha)}</h2><p>${esc(t('chartP'))}</p><div class="detail" id="det" data-a="say" data-i="0" role="button" tabindex="0"><button class="spk" style="width:46px;height:46px" aria-label="Play">${IC.spk}</button><b class="kn">${esc(ALL[0].k)}</b><div><div style="font-weight:800;font-size:20px">${esc(lab(ALL[0]))}</div><div class="note">${esc(hint(ALL[0]))}</div></div></div>`;
   UNITS.forEach((u,ui)=>{if(u.kind!=='let')return;
     h+=`<h3 style="margin:6px 0 8px">${esc(unitName(u))} <span class="kn" style="color:var(--mut)">${esc(u.kn)}</span></h3><div class="grid">`;
     u.ls.flat().forEach(it=>{const s=sOf(it),i=ALL.indexOf(it);h+=`<button class="lt s${s>=4?3:s>=2?2:s>=1?1:0}" data-a="say" data-i="${i}"><b class="kn">${esc(it.k)}</b><span>${esc(lab(it))}</span></button>`});
@@ -755,7 +771,7 @@ function rLetters(){
   });
   $('#view').innerHTML=h+'</div>';
 }
-function showDetail(it){const d=$('#det');if(d)d.innerHTML=`<b class="kn">${esc(it.k)}</b><div><div style="font-weight:800;font-size:20px">${esc(lab(it))}</div><div class="note">${esc(hint(it))}</div></div>`}
+function showDetail(it){const d=$('#det');if(d){d.dataset.i=ALL.indexOf(it);d.innerHTML=`<button class="spk" style="width:46px;height:46px" aria-label="Play">${IC.spk}</button><b class="kn">${esc(it.k)}</b><div><div style="font-weight:800;font-size:20px">${esc(lab(it))}</div><div class="note">${esc(hint(it))}</div></div>`}}
 
 /* ---------- Practice tab ---------- */
 function rPractice(){
@@ -773,9 +789,9 @@ function rMe(){
   const lk=L.filter(i=>sOf(i)>=2).length,wk=W.filter(i=>sOf(i)>=2).length,vk=voiceKind();
   const seg2=(a,v,opts)=>`<div class="seg">${opts.map(([val,txt])=>`<button data-a="${a}" data-v="${val}" aria-pressed="${String(v)===String(val)}">${esc(txt)}</button>`).join('')}</div>`;
   $('#view').innerHTML=`<div class="sec"><h2>${esc(t('me'))}</h2>
-  <div class="stats"><div><b>${st.streak}</b><span>${esc(t('streak'))}</span></div><div><b>${st.xp}</b><span>XP · ${esc(t('lvl'))} ${1+Math.floor(st.xp/100)}</span></div>
-  <div><b>${lk}/${L.length}</b><span>${esc(t('lettersK'))}</span></div><div><b>${wk}/${W.length}</b><span>${esc(t('wordsK'))}</span></div>
-  <div><b>${pct()}%</b><span class="kn">${esc(C.native)}</span></div><div><b>${st.bestSpeed}</b><span>${esc(t('speed'))}</span></div></div>
+  <div class="stats"><button data-a="streaksheet"><b>${st.streak}</b><span>${esc(t('streak'))}</span></button><button data-a="xpsheet"><b>${st.xp}</b><span>XP · ${esc(t('lvl'))} ${1+Math.floor(st.xp/100)}</span></button>
+  <button data-a="gotab" data-v="letters"><b>${lk}/${L.length}</b><span>${esc(t('lettersK'))}</span></button><button data-a="progress"><b>${wk}/${W.length}</b><span>${esc(t('wordsK'))}</span></button>
+  <button data-a="progress"><b>${pct()}%</b><span class="kn">${esc(C.native)}</span></button><button data-a="speed"><b>${st.bestSpeed}</b><span>${esc(t('speed'))}</span></button></div>
   <div class="row"><b>${esc(t('base'))}</b>${seg2('base',st.base,[['en','English'],['hi','हिंदी']])}</div>
   <div class="row"><b>${esc(t('dgoal'))}</b>${seg2('goal',st.goal,[[10,'10'],[30,'30'],[50,'50']])}</div>
   <div class="row"><b>${esc(t('sound'))}</b>${seg2('snd',st.sound,[[true,t('on')]].concat([[false,t('off')]]))}</div>
@@ -794,7 +810,7 @@ const play=$('#play'),pb=$('#pbody'),pf=$('#pfoot');
 function openPlay(){play.hidden=false;document.body.style.overflow='hidden'}
 function closePlay(){play.hidden=true;document.body.style.overflow='';clearInterval(S&&S.tm);S=null;try{speechSynthesis.cancel()}catch(e){}render()}
 $('#px').onclick=closePlay;
-function hearts(){$('#phearts').innerHTML=S.mode==='speed'?`<span class="timer" id="tmr">${S.left}s</span>`:NH()?`<span style="color:var(--mut)">${S.qi}/${S.total}</span>`:IC.heart+S.hearts}
+function hearts(){$('#phearts').innerHTML=S.mode==='speed'?`<span class="timer" id="tmr">${S.left}s</span>`:NH()?`<span style="color:var(--mut)">${S.qi}/${S.total}</span>`:`<button style="background:none;border:0;display:flex;align-items:center;gap:3px;font-weight:800;color:var(--r);min-height:44px" id="hInfo">${IC.heart}${S.hearts}</button>`;const hi=$('#hInfo');if(hi)hi.onclick=()=>toast(st.base==='en'?'You lose a heart for each mistake. Lose all 5 and the lesson restarts.':'हर गलती पर एक दिल जाता है। पाँचों गए तो पाठ फिर से शुरू होगा।')}
 function prog(){$('#pfill').style.width=(100*(S.phase==='learn'?S.ci/(S.items.length+1):NH()?(S.qi-1)/S.total:S.okN/S.goal))+'%'}
 function foot(html,cls=''){pf.className=cls;pf.firstElementChild.innerHTML=html}
 
@@ -850,7 +866,7 @@ function renderLearn(){
   const sg=seg(clean(it.k));
   pb.innerHTML=`<div class="card"><span class="tag">${esc(t('newLearn'))} · ${S.ci+1}/${S.items.length}</span>
    <div class="dots">${S.items.map((_,i)=>`<i class="${i<=S.ci?'on':''}"></i>`).join('')}</div>
-   <div class="big"><div class="glyph kn${it.k.length>6?' sm':''}">${esc(it.k)}</div></div>
+   <div class="big"><div class="glyph kn tap${it.k.length>6?' sm':''}" title="Tap to hear">${esc(it.k)}</div></div>
    ${SS?`<button class="spk" id="say" style="margin:auto" aria-label="Play">${IC.spk}</button>`:''}
    <p class="pr">${esc(pron(it))}</p>
    ${kd!=='let'?`<p class="me">${esc(lab(it))}</p>`:''}
@@ -873,7 +889,7 @@ function nextQ(){
   if(S.q.it){if(S.q.ty==='listen'&&!SS)S.q.ty='m2k';if(S.q.ty==='build'&&(kindOf(S.q.it)==='let'||S.q.it.k.includes(' ')||seg(clean(S.q.it.k)).length<2))S.q.ty='m2k';if(S.q.ty==='sen'&&!S.q.it.k.includes(' '))S.q.ty='k2m'}S.sel=null;S.qi++;hearts();prog();
   const q=S.q,it=q.it;let h='';
   if(q.ty==='k2m'){
-    q.opts=opts(it);h=`<div class="q"><h2>${esc(kindOf(it)==='let'?t('whatSound'):t('whatMeans'))}</h2><div class="big"><div class="glyph kn${it.k.length>6?' sm':''}">${esc(it.k)}</div>${SS?`<button class="spk" id="say" aria-label="Play">${IC.spk}</button>`:''}</div>
+    q.opts=opts(it);h=`<div class="q"><h2>${esc(kindOf(it)==='let'?t('whatSound'):t('whatMeans'))}</h2><div class="big"><div class="glyph kn tap${it.k.length>6?' sm':''}" title="Tap to hear">${esc(it.k)}</div>${SS?`<button class="spk" id="say" aria-label="Play">${IC.spk}</button>`:''}</div>
     <div class="opts">${q.opts.map((o,i)=>`<button class="opt" data-i="${i}">${esc(lab(o))}</button>`).join('')}</div></div>`;
   }else if(q.ty==='m2k'||q.ty==='listen'){
     q.opts=opts(it);
@@ -896,6 +912,7 @@ function nextQ(){
   if($('#chk'))$('#chk').onclick=check;
 }
 pb.addEventListener('click',e=>{
+  const g=e.target.closest('.glyph.kn');if(g&&S){const it=S.phase==='learn'?S.items[S.ci]:S.q&&S.q.it;if(it&&S.q?.ty!=='listen')speak(it);return}
   if(!S||S.phase!=='quiz'||S.locked)return;const q=S.q;
   const o=e.target.closest('.opt');
   if(q.ty==='match'&&o){
@@ -1010,8 +1027,8 @@ function getDaily(){if(!st.daily||st.daily.date!==today()){st.daily=buildDaily()
 function weekDots(){let h='';for(let i=6;i>=0;i--){const d=new Date();d.setDate(d.getDate()-i);const sc=st.dhist[dstr(d)];h+=`<i style="${sc!=null?`background:${sc>=80?'var(--ok)':sc>=50?'var(--y)':'var(--r)'};color:#fff`:''}">${'SMTWTFS'[d.getDay()]}</i>`}return `<div class="wk" title="${esc(t('week'))}">${h}</div>`}
 function dailyCard(){
   const d=getDaily();
-  if(!d)return `<div class="daily lk"><span class="ic">${IC.cal}</span><div><h3>${esc(st.base==='en'?'Daily quiz':'रोज़ का क्विज़')}</h3><p>${esc(t('dLock'))}</p></div></div>`;
-  if(d.done)return `<div class="daily dn"><span class="ic">${IC.cal}</span><div><h3>${esc(t('dDoneT'))} · ${d.score}%</h3><p>${esc(t('dailyNext'))} · ${st.dstreak} ${esc(t('dstreak'))}</p>${weekDots()}</div></div>`;
+  if(!d)return `<button class="daily lk" data-a="lesson" data-u="0" data-l="0"><span class="ic">${IC.cal}</span><div><h3>${esc(st.base==='en'?'Daily quiz':'रोज़ का क्विज़')}</h3><p>${esc(t('dLock'))}</p></div></button>`;
+  if(d.done)return `<button class="daily dn" data-a="streaksheet"><span class="ic">${IC.cal}</span><div><h3>${esc(t('dDoneT'))} · ${d.score}%</h3><p>${esc(t('dailyNext'))} · ${st.dstreak} ${esc(t('dstreak'))}</p>${weekDots()}</div></button>`;
   const focus=[...new Set(d.keys)].slice(0,4).join('  ');
   return `<button class="daily" data-a="daily"><span class="ic">${IC.cal}</span><div><h3>${esc(t('dReady'))}</h3><p>${d.keys.length+(d.match?1:0)} ${esc(t('qs'))} · ${esc(t(d.lvl))} · ${esc(t('focus'))}: <span class="kn">${esc(focus)}</span></p><span class="go">${esc(t('start'))}</span></div></button>`;
 }
@@ -1086,7 +1103,7 @@ async function signIn(){
 }
 async function signOut(){if(!cloud.ready)return;clearTimeout(cloud.tm);await pushNow();await cloud.auth.signOut(cloud.A);toast(st.base==='en'?'Signed out. Progress stays on this device.':'साइन आउट। प्रगति इस डिवाइस पर रहेगी।')}
 const userDoc=()=>cloud.fs.doc(cloud.db,'users',cloud.user.uid);
-function exportState(){save0();const o={};['base','xp','streak','last','day','dxp','goal','sound','course'].forEach(k=>o[k]=st[k]);o.cs=st.cs;return o}
+function exportState(){save0();const o={};['base','xp','streak','last','day','dxp','goal','sound','course','xhist'].forEach(k=>o[k]=st[k]);o.cs=st.cs;return o}
 function save0(){st.cs[st.course]=pickC();try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
 function schedulePush(){if(!cloud.user)return;clearTimeout(cloud.tm);cloud.tm=setTimeout(pushNow,1500)}
 async function pushNow(){
@@ -1131,7 +1148,7 @@ async function pullMerge(){
       let r={};try{r=obj(JSON.parse(snap.data().progress))}catch(e){}cloud.last=snap.data().progress;
       save0();
       for(const code in COURSES){const local=cleanCourse(code,st.cs[code]),remote=cleanCourse(code,obj(r.cs)[code]);st.cs[code]=mergeCourse(local,remote)}
-      st.xp=Math.max(st.xp,num(r.xp));const rl=str(r.last);if(rl>st.last){st.streak=num(r.streak);st.last=rl}
+      st.xp=Math.max(st.xp,num(r.xp));st.xhist=st.xhist||{};for(const k in obj(r.xhist))if(/^\d{4}-\d{2}-\d{2}$/.test(k))st.xhist[k]=Math.max(st.xhist[k]||0,num(r.xhist[k]));const rl=str(r.last);if(rl>st.last){st.streak=num(r.streak);st.last=rl}
       const rd=str(r.day);if(rd>st.day){st.day=rd;st.dxp=num(r.dxp)}else if(rd===st.day)st.dxp=Math.max(st.dxp,num(r.dxp));
       Object.assign(st,freshC(),st.cs[st.course]);
     }
@@ -1160,6 +1177,64 @@ function confirmDelete(){
     try{await auth.deleteUser(u)}catch(e){if(e.code==='auth/requires-recent-login'){try{await auth.reauthenticateWithPopup(u,new auth.GoogleAuthProvider());await fs.deleteDoc(userDoc()).catch(()=>{});await auth.deleteUser(u)}catch(x){return toast(en?'Please sign in again to finish deleting.':'मिटाने के लिए फिर से साइन इन करें।')}}else return toast(en?'Could not delete the account.':'खाता नहीं मिटा।')}
     cloud.user=null;toast(en?'Your cloud data and account are deleted.':'क्लाउड डेटा और खाता मिट गया।');render()};
 }
+/* ---------- detail sheets: every header/summary element opens one ---------- */
+const en=()=>st.base==='en';
+function sheet(title,body,onAct){
+  const m=document.createElement('div');m.className='modal sheetwrap';
+  m.innerHTML=`<div class="sheet" role="dialog" aria-label="${esc(title)}"><div class="sh-h"><b>${esc(title)}</b><button class="sh-x" aria-label="Close">×</button></div>${body}</div>`;
+  document.body.appendChild(m);
+  m.onclick=e=>{if(e.target===m||e.target.closest('.sh-x'))return m.remove();const a=e.target.closest('[data-sa]');if(!a)return;
+    const v=a.dataset.sa;if(v==='say'){speak(ALL[+a.dataset.i]);return}
+    if(v==='goal'){st.goal=+a.dataset.v;save();m.remove();render();xpSheet();return}
+    m.remove();if(onAct)onAct(v,a.dataset)};
+  document.addEventListener('keydown',function k(e){if(e.key==='Escape'){m.remove();document.removeEventListener('keydown',k)}});
+  return m;
+}
+function nextStep(){for(let u=0;u<UNITS.length;u++){if(!unitUnlocked(u))break;for(let l=0;l<UNITS[u].ls.length;l++)if(!st.done[u+'-'+l])return {u,l};if(!st.tests[u])return {u,test:true}}return null}
+function goNext(){const n=nextStep();if(!n)return toast(en()?'Everything is complete!':'सब पूरा हो गया!');n.test?startTest(n.u):startLesson(n.u,n.l)}
+function lastDays(n){const out=[];for(let i=n-1;i>=0;i--){const d=new Date();d.setDate(d.getDate()-i);out.push(d)}return out}
+function act(v){if(v==='next')goNext();else if(v==='daily')startDaily();else if(v==='review')startPractice('review');else if(v==='speed')startSpeed();else if(v.startsWith('unit:'))unitSheet(+v.slice(5))}
+function streakSheet(){
+  const td=today(),doneToday=st.last===td,days=lastDays(7),xh=st.xhist||{},d=getDaily();
+  const row=days.map(x=>{const k=dstr(x),v=xh[k]||0;return `<div class="col ${v?'on':''}"><i style="--h:${v?Math.min(64,12+v):6}px"></i>${'SMTWTFS'[x.getDay()]}</div>`}).join('');
+  sheet(t('streak'),`<div class="bigstat">${document.querySelector('#bStreak svg').outerHTML}<div><b>${st.streak}</b><div class="note">${doneToday?(en()?'Done for today. Come back tomorrow to keep it going.':'आज का हो गया। कल फिर आएँ।'):(en()?'Earn any XP today to keep your streak.':'स्ट्रीक बनाए रखने के लिए आज कुछ XP कमाएँ।')}</div></div></div>
+   <div><b>${en()?'XP earned, last 7 days':'पिछले 7 दिनों के XP'}</b><div class="days" style="margin-top:8px">${row}</div></div>
+   <div><b>${esc(st.base==='en'?'Daily quiz':'रोज़ का क्विज़')} · ${st.dstreak} ${esc(t('dstreak'))}</b>${weekDots()}</div>
+   ${d&&!d.done?`<button class="btn" data-sa="daily">${esc(t('dReady'))}</button>`:`<button class="btn" data-sa="next">${doneToday?(en()?'Keep learning':'और सीखें'):(en()?'Do a lesson now':'अभी एक पाठ करें')}</button>`}`,act);
+}
+function xpSheet(){
+  const lv=1+Math.floor(st.xp/100),into=st.xp%100,dg=st.day===today()?st.dxp:0,xh=st.xhist||{},days=lastDays(7);
+  const mx=Math.max(st.goal,...days.map(x=>xh[dstr(x)]||0));
+  const bars=days.map(x=>{const v=xh[dstr(x)]||0;return `<div class="col ${v?'on':''}"><span style="color:var(--ink)">${v||''}</span><i style="--h:${Math.round(6+58*v/mx)}px"></i>${'SMTWTFS'[x.getDay()]}</div>`}).join('');
+  const E=[[en()?'Finish a lesson':'पाठ पूरा करें','+10'],[en()?'No mistakes in a lesson':'बिना गलती का पाठ','+5'],[en()?'Daily quiz':'रोज़ का क्विज़','+15'],[en()?'Perfect daily quiz':'पूरे अंक वाला क्विज़','+5'],[en()?'Pass a unit test':'यूनिट टेस्ट पास','+25'],[en()?'Practice session':'अभ्यास सत्र','≤ +15'],[en()?'Speed round':'स्पीड राउंड','≤ +20']];
+  sheet('XP',`<div class="bigstat">${document.querySelector('#bXp svg').outerHTML}<div><b>${st.xp}</b><div class="note">${esc(t('lvl'))} ${lv} · ${100-into} XP ${en()?'to level':'लेवल'} ${lv+1}</div></div></div>
+   <div class="bar"><i style="width:${into}%"></i></div>
+   <div><b>${esc(t('dgoal'))}: ${dg}/${st.goal} XP</b><div class="seg" style="margin-top:8px;width:max-content">${[10,30,50].map(g=>`<button data-sa="goal" data-v="${g}" aria-pressed="${st.goal===g}">${g}</button>`).join('')}</div></div>
+   <div><b>${en()?'Last 7 days':'पिछले 7 दिन'}</b><div class="days" style="margin-top:8px">${bars}</div></div>
+   <div><b>${en()?'How to earn XP':'XP कैसे कमाएँ'}</b><div class="earn" style="margin-top:6px">${E.map(([a,b])=>`<div><span>${esc(a)}</span><b>${b}</b></div>`).join('')}</div></div>
+   <button class="btn" data-sa="next">${en()?'Earn XP now':'अभी XP कमाएँ'}</button>`,act);
+}
+function unitPct(u){const its=UNITS[u].ls.flat();return Math.round(100*its.filter(i=>sOf(i)>=2).length/its.length)}
+function progressSheet(){
+  const L=ALL.filter(i=>kindOf(i)==='let'),W=ALL.filter(i=>kindOf(i)!=='let');
+  const rows=UNITS.map((u,i)=>{const lock=!unitUnlocked(i),p=unitPct(i);return `<button data-sa="unit:${i}"><span class="kn" style="color:${u.c}">${esc(u.kn.split(' ')[0])}</span><span><b>${i+1}. ${esc(unitName(u))}</b><div class="mini"><i style="width:${p}%"></i></div></span><small>${lock?IC.lock.replace('<svg','<svg width="18" height="18"'):st.tests[i]?'★ '+p+'%':p+'%'}</small></button>`}).join('');
+  sheet(`${C.name} · ${pct()}%`,`<p class="note" style="margin:0">${en()?'An item counts as learned once you have answered it right at least twice. Tap a unit to see everything in it.':'कोई अक्षर या शब्द दो बार सही जवाब देने पर सीखा हुआ माना जाता है। यूनिट देखने के लिए टैप करें।'}</p>
+   <div class="stats" style="margin:0"><button data-sa="next"><b>${L.filter(i=>sOf(i)>=2).length}/${L.length}</b><span>${esc(t('lettersK'))}</span></button><button data-sa="next"><b>${W.filter(i=>sOf(i)>=2).length}/${W.length}</b><span>${esc(t('wordsK'))}</span></button></div>
+   <div class="lst">${rows}</div>`,act);
+}
+function unitSheet(u){
+  const U=UNITS[u],lock=!unitUnlocked(u),n=nextStep();
+  const its=U.ls.map((l,li)=>`<div style="font-weight:800;margin-top:6px">${esc(t('lesson'))} ${li+1} ${st.done[u+'-'+li]?'✓':''}</div>`+l.map(it=>{const s2=sOf(it);return `<button data-sa="say" data-i="${ALL.indexOf(it)}"><span class="kn">${esc(it.k)}</span><span><b>${esc(pron(it))}</b><small>${esc(kindOf(it)==='let'?hint(it):lab(it))}</small></span><small style="color:${s2>=2?'var(--ok)':'var(--mut)'}">${s2>=2?'✓':IC.spk.replace('<svg','<svg width="20" height="20"')}</small></button>`}).join('')).join('');
+  let cta='';
+  if(lock)cta=`<p class="note" style="margin:0">${esc(t('locked'))}</p>`;
+  else if(n&&n.u===u)cta=`<button class="btn" data-sa="next">${n.test?esc(t('test')):esc(t('start'))+' · '+esc(t('lesson'))+' '+(n.l+1)}</button>`;
+  else cta=`<button class="btn alt" data-sa="review">${esc(t('review'))}</button>`;
+  sheet(`${t('unit')} ${u+1} · ${unitName(U)}`,`<p class="note" style="margin:0">${en()?'Tap any row to hear it.':'सुनने के लिए किसी भी पंक्ति पर टैप करें।'} ${unitPct(u)}% ${en()?'learned':'सीखा'}${st.tests[u]?' · ★ '+(en()?'test passed':'टेस्ट पास'):''}</p>${cta}<div class="lst">${its}</div>`,act);
+}
+$('#bStreak').onclick=streakSheet;$('#bXp').onclick=xpSheet;
+$('#bLogo').onclick=()=>{tab='learn';render();const c=document.querySelector('.node.cur');if(c)c.scrollIntoView({block:'center',behavior:'smooth'});else scrollTo(0,0)};
+$('#view').addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('[role=button][data-a]')){e.preventDefault();e.target.click()}});
+
 initCloud();
 document.addEventListener('visibilitychange',()=>{if(cloud.user){if(document.hidden){clearTimeout(cloud.tm);pushNow()}else if(!S)pullMerge()}});
 setTimeout(arrived,500);
