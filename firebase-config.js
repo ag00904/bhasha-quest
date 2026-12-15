@@ -3,6 +3,13 @@
 // These values are NOT secrets (Firebase web keys are public by design). User data is protected by
 // firestore.rules (each user can only touch their own record), the Authorized domains list, and App Check.
 // Leave as null to run the app with browser-only (localStorage) progress.
-window.BQ_FIREBASE = null;
+window.BQ_FIREBASE = {
+  apiKey: "AIzaSyB-7fbxGepK_bfZGkkhr7CssPPDWPLggUs",
+  authDomain: "bhasha-quest-b0de6.firebaseapp.com",
+  projectId: "bhasha-quest-b0de6",
+  storageBucket: "bhasha-quest-b0de6.firebasestorage.app",
+  messagingSenderId: "500411154126",
+  appId: "1:500411154126:web:f4be0c6261f8d11a865a9f"
+};
 // Optional but recommended: reCAPTCHA v3 site key for Firebase App Check (blocks scripted abuse of your database).
 window.BQ_APPCHECK_SITE_KEY = '';

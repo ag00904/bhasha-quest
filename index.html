@@ -1047,7 +1047,7 @@ render();
    Security model: each user's progress lives in users/{uid}; Firestore rules
    (firestore.rules) allow only that signed-in user to read/write/delete it.
    No email or name is written to the database. Cloud data is validated before use. */
-const FBV='10.12.2',FBB='https://www.gstatic.com/firebasejs/'+FBV+'/';
+const FBV='13.5.1',FBB='https://www.gstatic.com/firebasejs/'+FBV+'/';
 async function initCloud(){
   if(!cloud.cfg)return;
   try{
