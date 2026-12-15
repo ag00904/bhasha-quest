@@ -39,8 +39,8 @@ header{position:sticky;top:0;z-index:5;background:var(--y);color:#1d1726;box-sha
 .stat svg{width:22px;height:22px}
 </style>
 <header><div class="hd">
-  <button class="logo" id="bLogo" aria-label="Go to your next lesson"><b class="kn" id="hLogo">ಅ</b><span>Bhasha Quest</span></button>
-  <button class="chip kn" id="hCourse" aria-label="Switch course">ಕನ್ನಡ ▾</button>
+  <button class="logo" id="bLogo" aria-label="Go to your next lesson"><b id="hLogo">B</b><span>Bhasha Quest</span></button>
+  <button class="chip" id="hCourse" aria-label="Switch course">Kannada ▾</button>
   <button class="stat" id="bStreak" aria-label="Day streak details"><svg viewBox="0 0 24 24"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5 0 2 1 3 2 3-1-3 0-6 1-9.5z" fill="#e8590c"/><path d="M12 13c.6 1.6 2 2.3 2 4a2 2 0 0 1-4 0c0-1.2.8-2 2-4z" fill="#ffd43b"/></svg><span id="hStreak">0</span></button>
   <button class="stat" id="bXp" aria-label="XP and level details"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z" fill="#d62839"/></svg><span id="hXp">0</span></button>
 </div></header>
@@ -79,7 +79,7 @@ nav button[aria-current]{color:var(--r)}
 </style>
 <nav><div id="tabs">
   <button data-tab="learn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10 12 4l9 6v10H3z"/><path d="M9 20v-6h6v6"/></svg><span data-t="learn">Learn</span></button>
-  <button data-tab="letters"><svg viewBox="0 0 24 24"><text x="12" y="19" text-anchor="middle" font-size="19" font-weight="800" fill="currentColor" font-family="Baloo Tamma 2,Baloo Tammudu 2,sans-serif" id="navL">ಕ</text></svg><span data-t="letters">Letters</span></button>
+  <button data-tab="letters"><svg viewBox="0 0 24 24"><text x="12" y="18" text-anchor="middle" font-size="15" font-weight="800" fill="currentColor" font-family="Baloo 2,sans-serif">Aa</text></svg><span data-t="letters">Letters</span></button>
   <button data-tab="practice"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h12l-2 7H8z"/><path d="M12 11v5M8 20h8"/></svg><span data-t="practice">Practice</span></button>
   <button data-tab="me"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg><span data-t="me">Profile</span></button>
 </div></nav>
@@ -631,10 +631,11 @@ let C,UNITS,ALL,BYK,AK;
 function loadCourse(code){C=COURSES[code]||COURSES.kn;UNITS=C.units;AK=C.ak;ALL=[];UNITS.forEach((u,ui)=>u.ls.forEach((l,li)=>l.forEach(it=>{it.u=ui;it.l=li;ALL.push(it)})));BYK=new Map(ALL.map(i=>[i.k,i]))}
 
 /* ---------- UI text ---------- */
-const T={en:{learn:'Learn',letters:'Letters',practice:'Practice',me:'Profile',unit:'Unit',lesson:'Lesson',test:'Unit test',start:'Start',check:'Check',cont:'Continue',next:'Next',back:'Back',startQuiz:'Start quiz',skip:'Skip to quiz',nice:['Nice!','Great job!','Correct!','Excellent!','Shabaash!'],wrongA:'Correct answer:',whatMeans:'What does this mean?',whatSound:'Which sound is this?',pickKn:'Pick the {L} for',listen:'What do you hear?',match:'Match the pairs',build:'Build the word',sen:'Write this in {L}',locked:'Finish the step before this first',known:'of {L} learned',goal:'Daily goal',newLearn:'New in this lesson',tapHear:'Tap the speaker to hear it',lessonDone:'Lesson complete!',out:'Out of hearts',outP:'Mistakes happen. Try the lesson again.',retry:'Try again',xp:'XP',acc:'Accuracy',learnedN:'Learned',testPass:'Unit passed!',testFail:'Not quite yet',testP:'You need 80% to pass. Review and try again.',testIntro:'15 questions from the whole unit. Score 80% to unlock the next unit.',score:'Score',chartP:'Tap any letter to hear it. Colours show how well you know it.',review:'Smart review',reviewP:'Your weakest words and letters, brought back to strengthen them',speed:'Speed round',speedP:'60 seconds. Answer as many as you can.',listenD:'Listening drill',listenDP:'Hear {L} and pick what you heard',best:'Best',nothing:'Finish a lesson first, then practice here.',time:'Time',base:'I learn from',course:'Courses',soon:'Coming soon',dgoal:'Daily goal',sound:'Sound effects',voice:'Voice',reset:'Reset {L} progress',resetQ:'Delete all {L} progress on this device?',cancel:'Cancel',yes:'Yes, reset',streak:'Day streak',lvl:'Level',lettersK:'Letters known',wordsK:'Words known',on:'On',off:'Off',rank:['Newcomer','Explorer','Reader','Speaker','Conversationalist','{L} star'],go:'START',kannadaVoice:'{L} voice',hindiVoice:'Hindi voice reading the Devanagari spelling',noVoice:'No speech voice found on this device',voiceTip:'For a native {L} voice on Android, install Google Text-to-speech and add {L}.',lessonOf:'Lesson',ofU:'Unit',dReady:"Today's quiz has arrived",dDoneT:"Today's quiz is done",dailyDone:'Daily quiz done!',dailyNext:'A new quiz arrives tomorrow, built from how you did today.',dLock:'Finish your first lesson. After that, a quiz made for you will arrive every day.',qs:'questions',focus:'Focus',easy:'Gentle',mid:'Balanced',hard:'Challenge',dstreak:'day quiz streak',later:'Later',arrived:'Your daily quiz is here!',arrivedP:'Picked from everything you have learned, with extra focus on what you find hard.',weakT:'Practise these next',week:'Last 7 days'},
+const T={en:{learn:'Learn',letters:'Letters',practice:'Practice',me:'Profile',unit:'Unit',lesson:'Lesson',test:'Unit test',start:'Start',check:'Check',cont:'Continue',next:'Next',back:'Back',startQuiz:'Start quiz',skip:'Skip to quiz',nice:['Nice!','Great job!','Correct!','Excellent!','Shabaash!'],wrongA:'Correct answer:',whatMeans:'What does this mean?',whatSound:'Which sound is this?',pickKn:'Pick the {L} for',listen:'What do you hear?',match:'Match the pairs',build:'Build the word',sen:'Write this in {L}',locked:'Finish the step before this first',known:'of {L} learned',goal:'Daily goal',newLearn:'New in this lesson',tapHear:'Tap the speaker to hear it',lessonDone:'Lesson complete!',out:'Out of hearts',outP:'Mistakes happen. Try the lesson again.',retry:'Try again',xp:'XP',acc:'Accuracy',learnedN:'Learned',testPass:'Unit passed!',testFail:'Not quite yet',testP:'You need 80% to pass. Review and try again.',testIntro:'15 questions from the whole unit. Score 80% to unlock the next unit.',score:'Score',chartP:'Tap any letter to hear it. Colours show how well you know it.',review:'Smart review',reviewP:'Your weakest words and letters, brought back to strengthen them',speed:'Speed round',speedP:'60 seconds. Answer as many as you can.',listenD:'Listening drill',listenDP:'Hear {L} and pick what you heard',best:'Best',nothing:'Finish a lesson first, then practice here.',time:'Time',base:'Meanings shown in',course:'Courses',soon:'Coming soon',dgoal:'Daily goal',sound:'Sound effects',voice:'Voice',reset:'Reset {L} progress',resetQ:'Delete all {L} progress on this device?',cancel:'Cancel',yes:'Yes, reset',streak:'Day streak',lvl:'Level',lettersK:'Letters known',wordsK:'Words known',on:'On',off:'Off',rank:['Newcomer','Explorer','Reader','Speaker','Conversationalist','{L} star'],go:'START',kannadaVoice:'{L} voice',hindiVoice:'Hindi voice reading the Devanagari spelling',noVoice:'No speech voice found on this device',voiceTip:'For a native {L} voice on Android, install Google Text-to-speech and add {L}.',lessonOf:'Lesson',ofU:'Unit',dReady:"Today's quiz has arrived",dDoneT:"Today's quiz is done",dailyDone:'Daily quiz done!',dailyNext:'A new quiz arrives tomorrow, built from how you did today.',dLock:'Finish your first lesson. After that, a quiz made for you will arrive every day.',qs:'questions',focus:'Focus',easy:'Gentle',mid:'Balanced',hard:'Challenge',dstreak:'day quiz streak',later:'Later',arrived:'Your daily quiz is here!',arrivedP:'Picked from everything you have learned, with extra focus on what you find hard.',weakT:'Practise these next',week:'Last 7 days'},
 hi:{learn:'सीखें',letters:'अक्षर',practice:'अभ्यास',me:'प्रोफ़ाइल',unit:'यूनिट',lesson:'पाठ',test:'यूनिट टेस्ट',start:'शुरू',check:'जाँचें',cont:'आगे',next:'अगला',back:'पीछे',startQuiz:'क्विज़ शुरू करें',skip:'सीधे क्विज़',nice:['बढ़िया!','शाबाश!','सही!','बहुत ख़ूब!','कमाल!'],wrongA:'सही उत्तर:',whatMeans:'इसका मतलब क्या है?',whatSound:'यह कौन-सी ध्वनि है?',pickKn:'{L} में चुनें:',listen:'आपने क्या सुना?',match:'जोड़े मिलाएँ',build:'शब्द बनाएँ',sen:'इसे {L} में लिखें',locked:'पहले पिछला चरण पूरा करें',known:'{L} सीख ली',goal:'आज का लक्ष्य',newLearn:'इस पाठ में नया',tapHear:'सुनने के लिए स्पीकर दबाएँ',lessonDone:'पाठ पूरा!',out:'दिल ख़त्म',outP:'गलतियाँ होती हैं। पाठ दोबारा करें।',retry:'फिर से',xp:'XP',acc:'सटीकता',learnedN:'सीखे',testPass:'यूनिट पास!',testFail:'अभी नहीं',testP:'पास होने के लिए 80% चाहिए। दोहराकर फिर कोशिश करें।',testIntro:'पूरी यूनिट से 15 सवाल। अगली यूनिट खोलने के लिए 80% लाएँ।',score:'स्कोर',chartP:'किसी भी अक्षर को सुनने के लिए दबाएँ। रंग बताता है कि आप उसे कितना जानते हैं।',review:'स्मार्ट दोहराव',reviewP:'आपके सबसे कमज़ोर शब्द और अक्षर, मज़बूत करने के लिए',speed:'स्पीड राउंड',speedP:'60 सेकंड। जितने हो सकें, जवाब दें।',listenD:'सुनने का अभ्यास',listenDP:'{L} सुनें और सही चुनें',best:'सबसे अच्छा',nothing:'पहले एक पाठ पूरा करें, फिर यहाँ अभ्यास करें।',time:'समय',base:'मैं सीखता/सीखती हूँ',course:'कोर्स',soon:'जल्द आ रहा है',dgoal:'रोज़ का लक्ष्य',sound:'आवाज़ प्रभाव',voice:'आवाज़',reset:'{L} की प्रगति मिटाएँ',resetQ:'इस डिवाइस से {L} की सारी प्रगति मिटा दें?',cancel:'रद्द करें',yes:'हाँ, मिटाएँ',streak:'दिन लगातार',lvl:'लेवल',lettersK:'अक्षर आते हैं',wordsK:'शब्द आते हैं',on:'चालू',off:'बंद',rank:['नया शिष्य','खोजी','पाठक','वक्ता','बातूनी','{L} सितारा'],go:'शुरू',kannadaVoice:'{L} आवाज़',hindiVoice:'हिंदी आवाज़ देवनागरी उच्चारण पढ़ती है',noVoice:'इस डिवाइस पर कोई आवाज़ नहीं मिली',voiceTip:'Android पर असली {L} आवाज़ के लिए Google Text-to-speech में {L} जोड़ें।',lessonOf:'पाठ',ofU:'यूनिट',dReady:'आज का क्विज़ आ गया',dDoneT:'आज का क्विज़ हो गया',dailyDone:'आज का क्विज़ पूरा!',dailyNext:'कल नया क्विज़ आएगा, आज के प्रदर्शन के हिसाब से।',dLock:'पहला पाठ पूरा करें। उसके बाद हर दिन आपके लिए एक क्विज़ आएगा।',qs:'सवाल',focus:'ध्यान',easy:'आसान',mid:'संतुलित',hard:'चुनौती',dstreak:'दिन क्विज़ लगातार',later:'बाद में',arrived:'आपका आज का क्विज़ आ गया!',arrivedP:'आपने जो सीखा है उसमें से चुना गया, जो कठिन लगता है उस पर ज़्यादा ध्यान।',weakT:'आगे इनका अभ्यास करें',week:'पिछले 7 दिन'}};
 
 /* ---------- state ---------- */
+const UI_EN=true; // interface is always English; base language only changes meanings and pronunciation
 const KEY='bhashaquest.kn.v1';
 const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
 const fresh=()=>({base:'en',xp:0,streak:0,last:'',day:'',dxp:0,goal:30,done:{},tests:{},str:{},sound:true,bestSpeed:0,daily:null,dstreak:0,dlast:'',dhist:{},course:'kn',cs:{},xhist:{}});
@@ -647,7 +648,7 @@ if(!st.cs||!Object.keys(st.cs).length)st.cs={kn:pickC()};
 Object.assign(st,freshC(),st.cs[st.course]||{});loadCourse(st.course);
 const cloud={cfg:window.BQ_FIREBASE&&window.BQ_FIREBASE.apiKey?window.BQ_FIREBASE:null,ready:false,user:null,status:'',busy:false};
 const save=()=>{st.cs[st.course]=pickC();try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}if(typeof schedulePush==='function')schedulePush()};
-const t=k=>{const v=T[st.base][k],L=st.base==='en'?C.name:C.hname,f=x=>typeof x==='string'?x.replace(/\{L\}/g,L):x;return Array.isArray(v)?v.map(f):f(v)};
+const t=k=>{const v=T.en[k],L=UI_EN?C.name:C.hname,f=x=>typeof x==='string'?x.replace(/\{L\}/g,L):x;return Array.isArray(v)?v.map(f):f(v)};
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -656,7 +657,7 @@ const lab=it=>kindOf(it)==='let'?(st.base==='en'?it.t:it.d):(st.base==='en'?it.e
 const pron=it=>st.base==='en'?it.t:it.d;
 const hint=it=>st.base==='en'?it.e:it.h;
 const sOf=it=>(st.str[it.k]||{s:0}).s;
-const unitName=u=>st.base==='en'?u.en:u.hi;
+const unitName=u=>UI_EN?u.en:u.hi;
 
 function addXp(n){
   if(!n)return;const d=today();
@@ -706,7 +707,7 @@ const IC={
 
 /* ---------- header & tabs ---------- */
 let tab='learn';
-function hdr(){$('#hLogo').textContent=C.logo;$('#hCourse').textContent=C.native+' ▾';$('#navL').textContent=UNITS[1].ls[0][0].k;$('#hStreak').textContent=st.streak;$('#hXp').textContent=st.xp;document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t(e.dataset.t));document.documentElement.lang=st.base}
+function hdr(){$('#hCourse').textContent=C.name+' ▾';$('#hStreak').textContent=st.streak;$('#hXp').textContent=st.xp;document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t(e.dataset.t));document.documentElement.lang='en'}
 function render(){
   hdr();document.querySelectorAll('#tabs button').forEach(b=>b.toggleAttribute('aria-current',b.dataset.tab===tab));
   ({learn:rLearn,letters:rLetters,practice:rPractice,me:rMe})[tab]();
@@ -720,15 +721,15 @@ function rLearn(){
   const p=pct(),dg=st.day===today()?st.dxp:0,g=Math.min(1,dg/st.goal),rank=t('rank')[Math.min(5,Math.floor(p/17))];
   const CR=2*Math.PI*38;
   let h=dailyCard()+`<div class="hero" data-a="progress" role="button" tabindex="0" aria-label="Course progress details"><button class="ring" data-a="xpsheet" aria-label="Daily goal and XP"><svg viewBox="0 0 86 86"><circle cx="43" cy="43" r="38" fill="none" stroke="var(--line)" stroke-width="9"/><circle cx="43" cy="43" r="38" fill="none" stroke="var(--r)" stroke-width="9" stroke-linecap="round" stroke-dasharray="${CR}" stroke-dashoffset="${CR*(1-g)}"/></svg><span>${dg}/${st.goal}<br>XP</span></button>
-  <div><h2><span class="kn">${esc(C.native)}</span> · ${p}% ${esc(t('known'))}</h2><p>${esc(rank)} · ${esc(t('lvl'))} ${1+Math.floor(st.xp/100)} · ${esc(t('goal'))}</p><div class="bar"><i style="width:${p}%"></i></div></div></div>`;
+  <div><h2>${p}% ${esc(t('known'))}</h2><p>${esc(rank)} · ${esc(t('lvl'))} ${1+Math.floor(st.xp/100)} · ${esc(t('goal'))}</p><div class="bar"><i style="width:${p}%"></i></div></div></div>`;
   const off=[0,48,72,48,0,-48,-72,-48];let k=0,curSet=false;
   UNITS.forEach((u,ui)=>{
     const lockU=!unitUnlocked(ui),dn=u.ls.filter((_,l)=>st.done[ui+'-'+l]).length;
-    h+=`<div class="unit${lockU?' lock':''}" style="background:${u.c}" data-a="unit" data-u="${ui}" role="button" tabindex="0"><div><div class="n">${esc(t('unit'))} ${ui+1} · ${dn}/${u.ls.length}${st.tests[ui]?' · ★':''}</div><h3>${esc(unitName(u))}</h3></div><div class="kn">${esc(u.kn)}</div></div><div class="path" style="--uc:${u.c};--uc2:${u.c}">`;
+    h+=`<div class="unit${lockU?' lock':''}" style="background:${u.c}" data-a="unit" data-u="${ui}" role="button" tabindex="0"><div><div class="n">${esc(t('unit'))} ${ui+1} · ${dn}/${u.ls.length}${st.tests[ui]?' · ★':''}</div><h3>${esc(unitName(u))}</h3></div><div class="kn">${unitPct(ui)}%</div></div><div class="path" style="--uc:${u.c};--uc2:${u.c}">`;
     u.ls.forEach((l,li)=>{
       const done=!!st.done[ui+'-'+li],open=lessonUnlocked(ui,li),cur=open&&!done&&!curSet;if(cur)curSet=true;
-      const prev=l.slice(0,3).map(i=>i.k).join(' ');
-      h+=`<button class="node${done?' done':''}${!open?' locked':''}${cur?' cur':''}" data-go="${esc(t('go'))}" data-a="lesson" data-u="${ui}" data-l="${li}" style="transform:translateX(${off[k++%8]}px)" aria-label="${esc(t('lesson'))} ${li+1}"><span class="c">${done?IC.check:open?IC.star:IC.lock}</span><small class="kn">${esc(prev)}</small></button>`;
+      const en1=i=>kindOf(i)==='let'?i.t:i.e.split(/[\/(]/)[0].trim();const prev=(UNITS[ui].kind==='let'?l.slice(0,3):l.slice(0,2)).map(en1).join(' · ');
+      h+=`<button class="node${done?' done':''}${!open?' locked':''}${cur?' cur':''}" data-go="${esc(t('go'))}" data-a="lesson" data-u="${ui}" data-l="${li}" style="transform:translateX(${off[k++%8]}px)" aria-label="${esc(t('lesson'))} ${li+1}"><span class="c">${done?IC.check:open?IC.star:IC.lock}</span><small>${esc(prev)}</small></button>`;
     });
     const to=testUnlocked(ui),passed=!!st.tests[ui],cur=to&&!passed&&!curSet;if(cur)curSet=true;
     h+=`<button class="node test${passed?' done':''}${!to?' locked':''}${cur?' cur':''}" data-go="${esc(t('go'))}" data-a="test" data-u="${ui}" style="transform:translateX(${off[k++%8]}px)"><span class="c">${to?IC.trophy:IC.lock}</span><small>${esc(t('test'))}</small></button></div>`;
@@ -763,9 +764,9 @@ $('#view').addEventListener('click',e=>{
 
 /* ---------- Letters tab ---------- */
 function rLetters(){
-  let h=`<div class="sec"><h2 class="kn">${esc(C.alpha)}</h2><p>${esc(t('chartP'))}</p><div class="detail" id="det" data-a="say" data-i="0" role="button" tabindex="0"><button class="spk" style="width:46px;height:46px" aria-label="Play">${IC.spk}</button><b class="kn">${esc(ALL[0].k)}</b><div><div style="font-weight:800;font-size:20px">${esc(lab(ALL[0]))}</div><div class="note">${esc(hint(ALL[0]))}</div></div></div>`;
+  let h=`<div class="sec"><h2>${esc(C.name)} alphabet</h2><p>${esc(t('chartP'))}</p><div class="detail" id="det" data-a="say" data-i="0" role="button" tabindex="0"><button class="spk" style="width:46px;height:46px" aria-label="Play">${IC.spk}</button><b class="kn">${esc(ALL[0].k)}</b><div><div style="font-weight:800;font-size:20px">${esc(lab(ALL[0]))}</div><div class="note">${esc(hint(ALL[0]))}</div></div></div>`;
   UNITS.forEach((u,ui)=>{if(u.kind!=='let')return;
-    h+=`<h3 style="margin:6px 0 8px">${esc(unitName(u))} <span class="kn" style="color:var(--mut)">${esc(u.kn)}</span></h3><div class="grid">`;
+    h+=`<h3 style="margin:6px 0 8px">${esc(unitName(u))}</h3><div class="grid">`;
     u.ls.flat().forEach(it=>{const s=sOf(it),i=ALL.indexOf(it);h+=`<button class="lt s${s>=4?3:s>=2?2:s>=1?1:0}" data-a="say" data-i="${i}"><b class="kn">${esc(it.k)}</b><span>${esc(lab(it))}</span></button>`});
     h+='</div>';
   });
@@ -776,7 +777,7 @@ function showDetail(it){const d=$('#det');if(d){d.dataset.i=ALL.indexOf(it);d.in
 /* ---------- Practice tab ---------- */
 function rPractice(){
   const card=(a,col,ic,ti,p,extra='')=>`<button class="pcard" data-a="${a}"><span class="ic" style="background:${col}">${ic}</span><span><h3>${esc(ti)}</h3><p>${esc(p)}${extra}</p></span></button>`;
-  $('#view').innerHTML=`<div class="sec"><h2>${esc(t('practice'))}</h2><p>${esc(st.base==='en'?'Keep what you learned fresh.':'जो सीखा है, उसे ताज़ा रखें।')}</p>
+  $('#view').innerHTML=`<div class="sec"><h2>${esc(t('practice'))}</h2><p>${esc(UI_EN?'Keep what you learned fresh.':'जो सीखा है, उसे ताज़ा रखें।')}</p>
   ${dailyCard()}
   ${card('review','#0f9e8e',IC.brain.replace('<svg','<svg width="32" height="32"'),t('review'),t('reviewP'))}
   ${card('speed','#d62839',IC.bolt.replace('<svg','<svg width="32" height="32"'),t('speed'),t('speedP'),` · ${esc(t('best'))}: ${st.bestSpeed}`)}
@@ -791,13 +792,13 @@ function rMe(){
   $('#view').innerHTML=`<div class="sec"><h2>${esc(t('me'))}</h2>
   <div class="stats"><button data-a="streaksheet"><b>${st.streak}</b><span>${esc(t('streak'))}</span></button><button data-a="xpsheet"><b>${st.xp}</b><span>XP · ${esc(t('lvl'))} ${1+Math.floor(st.xp/100)}</span></button>
   <button data-a="gotab" data-v="letters"><b>${lk}/${L.length}</b><span>${esc(t('lettersK'))}</span></button><button data-a="progress"><b>${wk}/${W.length}</b><span>${esc(t('wordsK'))}</span></button>
-  <button data-a="progress"><b>${pct()}%</b><span class="kn">${esc(C.native)}</span></button><button data-a="speed"><b>${st.bestSpeed}</b><span>${esc(t('speed'))}</span></button></div>
-  <div class="row"><b>${esc(t('base'))}</b>${seg2('base',st.base,[['en','English'],['hi','हिंदी']])}</div>
+  <button data-a="progress"><b>${pct()}%</b><span>${esc(C.name)} ${esc(UI_EN?'learned':'')}</span></button><button data-a="speed"><b>${st.bestSpeed}</b><span>${esc(t('speed'))}</span></button></div>
+  <div class="row"><b>${esc(t('base'))}</b>${seg2('base',st.base,[['en','English'],['hi','Hindi']])}</div>
   <div class="row"><b>${esc(t('dgoal'))}</b>${seg2('goal',st.goal,[[10,'10'],[30,'30'],[50,'50']])}</div>
   <div class="row"><b>${esc(t('sound'))}</b>${seg2('snd',st.sound,[[true,t('on')]].concat([[false,t('off')]]))}</div>
   <div class="row" style="flex-wrap:wrap"><div><b>${esc(t('voice'))}</b><div class="note">${esc(vk==='kn'?t('kannadaVoice'):vk==='hi'?t('hindiVoice'):vk==='en'?'English voice':t('noVoice'))}${vk!=='kn'?' · '+esc(t('voiceTip')):''}</div></div><button class="spk" data-a="test-voice" aria-label="Test voice">${IC.spk}</button></div>
-  <h3 style="margin:22px 0 4px">${esc(t('course'))}</h3><div class="langs">${Object.values(COURSES).map(c=>`<button data-a="course" data-v="${c.code}" style="display:flex;justify-content:space-between;align-items:center;border:2px solid ${c.code===st.course?'var(--ok)':'var(--line)'};border-radius:14px;padding:8px 14px;background:${c.code===st.course?'var(--okbg)':'var(--bg)'};min-height:48px"><b>${c.name} <span class="kn">${esc(c.native)}</span></b><span>${coursePct(c.code)}%</span></button>`).join('')}
-  ${[['Tamil','தமிழ்'],['Malayalam','മലയാളം'],['Marathi','मराठी']].map(([a,b])=>`<div><span>${a} ${b}</span><span class="note">${esc(t('soon'))}</span></div>`).join('')}</div>
+  <h3 style="margin:22px 0 4px">${esc(t('course'))}</h3><div class="langs">${Object.values(COURSES).map(c=>`<button data-a="course" data-v="${c.code}" style="display:flex;justify-content:space-between;align-items:center;border:2px solid ${c.code===st.course?'var(--ok)':'var(--line)'};border-radius:14px;padding:8px 14px;background:${c.code===st.course?'var(--okbg)':'var(--bg)'};min-height:48px"><b>${c.name}</b><span>${coursePct(c.code)}%</span></button>`).join('')}
+  ${['Tamil','Malayalam','Marathi'].map(a=>`<div><span>${a}</span><span class="note">${esc(t('soon'))}</span></div>`).join('')}</div>
   ${accountHTML()}<button class="btn alt" style="margin-top:22px" data-a="reset">${esc(t('reset'))}</button></div>`;}
 function confirmReset(){
   const m=document.createElement('div');m.className='modal';m.innerHTML=`<div><b style="font-size:19px">${esc(t('resetQ'))}</b><button class="btn red" id="ry">${esc(t('yes'))}</button><button class="btn alt" id="rn">${esc(t('cancel'))}</button></div>`;
@@ -810,7 +811,7 @@ const play=$('#play'),pb=$('#pbody'),pf=$('#pfoot');
 function openPlay(){play.hidden=false;document.body.style.overflow='hidden'}
 function closePlay(){play.hidden=true;document.body.style.overflow='';clearInterval(S&&S.tm);S=null;try{speechSynthesis.cancel()}catch(e){}render()}
 $('#px').onclick=closePlay;
-function hearts(){$('#phearts').innerHTML=S.mode==='speed'?`<span class="timer" id="tmr">${S.left}s</span>`:NH()?`<span style="color:var(--mut)">${S.qi}/${S.total}</span>`:`<button style="background:none;border:0;display:flex;align-items:center;gap:3px;font-weight:800;color:var(--r);min-height:44px" id="hInfo">${IC.heart}${S.hearts}</button>`;const hi=$('#hInfo');if(hi)hi.onclick=()=>toast(st.base==='en'?'You lose a heart for each mistake. Lose all 5 and the lesson restarts.':'हर गलती पर एक दिल जाता है। पाँचों गए तो पाठ फिर से शुरू होगा।')}
+function hearts(){$('#phearts').innerHTML=S.mode==='speed'?`<span class="timer" id="tmr">${S.left}s</span>`:NH()?`<span style="color:var(--mut)">${S.qi}/${S.total}</span>`:`<button style="background:none;border:0;display:flex;align-items:center;gap:3px;font-weight:800;color:var(--r);min-height:44px" id="hInfo">${IC.heart}${S.hearts}</button>`;const hi=$('#hInfo');if(hi)hi.onclick=()=>toast(UI_EN?'You lose a heart for each mistake. Lose all 5 and the lesson restarts.':'हर गलती पर एक दिल जाता है। पाँचों गए तो पाठ फिर से शुरू होगा।')}
 function prog(){$('#pfill').style.width=(100*(S.phase==='learn'?S.ci/(S.items.length+1):NH()?(S.qi-1)/S.total:S.okN/S.goal))+'%'}
 function foot(html,cls=''){pf.className=cls;pf.firstElementChild.innerHTML=html}
 
@@ -970,7 +971,7 @@ function finish(){
   save();addXp(xp);
   const acc=NH()?Math.round(100*S.firstOk/S.total):Math.round(100*S.firstOk/Math.max(1,S.goal));
   pb.innerHTML=`<div class="end"><div style="color:${pass?'var(--y)':'var(--r)'}">${(pass?IC.trophy:IC.lock).replace('<svg','<svg width="100" height="100"')}</div><h2>${esc(title)}</h2><p>${esc(sub)}</p>
-  <div class="tiles3"><div><b>+${xp}</b><span>${esc(t('xp'))}</span></div><div><b>${acc}%</b><span>${esc(NH()?t('score'):t('acc'))}</span></div><div><b>${pct()}%</b><span class="kn">${esc(C.native)}</span></div></div>
+  <div class="tiles3"><div><b>+${xp}</b><span>${esc(t('xp'))}</span></div><div><b>${acc}%</b><span>${esc(NH()?t('score'):t('acc'))}</span></div><div><b>${pct()}%</b><span>${esc(C.name)}</span></div></div>
   ${S.mode==='lesson'?`<div class="chips kn">${S.items.map(i=>`<span>${esc(i.k)}</span>`).join('')}</div>`:''}${S.mode==='daily'&&S.wr.length?`<p style="margin:18px 0 0;font-weight:800">${esc(t('weakT'))}</p><div class="chips kn">${[...new Set(S.wr)].map(i=>`<span title="${esc(lab(i))}">${esc(i.k)}</span>`).join('')}</div>`:''}</div>`;
   foot(`<button class="btn" id="cn">${esc(t('cont'))}</button>`,pass?'ok':'bad');$('#cn').onclick=closePlay;
   $('#pfill').style.width='100%';if(pass){fx('win');confetti()}else fx('bad');
@@ -993,7 +994,7 @@ function speedQ(){
 }
 function endSpeed(){
   const best=S.score>st.bestSpeed;if(best)st.bestSpeed=S.score;save();addXp(Math.min(20,S.score));
-  pb.innerHTML=`<div class="end"><div style="color:var(--r)">${IC.bolt.replace('<svg','<svg width="100" height="100"')}</div><h2>${S.score} ${esc(st.base==='en'?'correct':'सही')}</h2><p>${esc(t('best'))}: ${st.bestSpeed}</p></div>`;
+  pb.innerHTML=`<div class="end"><div style="color:var(--r)">${IC.bolt.replace('<svg','<svg width="100" height="100"')}</div><h2>${S.score} ${esc(UI_EN?'correct':'सही')}</h2><p>${esc(t('best'))}: ${st.bestSpeed}</p></div>`;
   foot(`<button class="btn" id="cn">${esc(t('cont'))}</button>`,'ok');$('#cn').onclick=closePlay;if(best){fx('win');confetti()}
 }
 
@@ -1027,10 +1028,10 @@ function getDaily(){if(!st.daily||st.daily.date!==today()){st.daily=buildDaily()
 function weekDots(){let h='';for(let i=6;i>=0;i--){const d=new Date();d.setDate(d.getDate()-i);const sc=st.dhist[dstr(d)];h+=`<i style="${sc!=null?`background:${sc>=80?'var(--ok)':sc>=50?'var(--y)':'var(--r)'};color:#fff`:''}">${'SMTWTFS'[d.getDay()]}</i>`}return `<div class="wk" title="${esc(t('week'))}">${h}</div>`}
 function dailyCard(){
   const d=getDaily();
-  if(!d)return `<button class="daily lk" data-a="lesson" data-u="0" data-l="0"><span class="ic">${IC.cal}</span><div><h3>${esc(st.base==='en'?'Daily quiz':'रोज़ का क्विज़')}</h3><p>${esc(t('dLock'))}</p></div></button>`;
+  if(!d)return `<button class="daily lk" data-a="lesson" data-u="0" data-l="0"><span class="ic">${IC.cal}</span><div><h3>${esc(UI_EN?'Daily quiz':'रोज़ का क्विज़')}</h3><p>${esc(t('dLock'))}</p></div></button>`;
   if(d.done)return `<button class="daily dn" data-a="streaksheet"><span class="ic">${IC.cal}</span><div><h3>${esc(t('dDoneT'))} · ${d.score}%</h3><p>${esc(t('dailyNext'))} · ${st.dstreak} ${esc(t('dstreak'))}</p>${weekDots()}</div></button>`;
-  const focus=[...new Set(d.keys)].slice(0,4).join('  ');
-  return `<button class="daily" data-a="daily"><span class="ic">${IC.cal}</span><div><h3>${esc(t('dReady'))}</h3><p>${d.keys.length+(d.match?1:0)} ${esc(t('qs'))} · ${esc(t(d.lvl))} · ${esc(t('focus'))}: <span class="kn">${esc(focus)}</span></p><span class="go">${esc(t('start'))}</span></div></button>`;
+  const focus=[...new Set(d.keys)].slice(0,3).map(k=>{const i=BYK.get(k);return i?(kindOf(i)==='let'?i.t:i.e):''}).filter(Boolean).join(', ');
+  return `<button class="daily" data-a="daily"><span class="ic">${IC.cal}</span><div><h3>${esc(t('dReady'))}</h3><p>${d.keys.length+(d.match?1:0)} ${esc(t('qs'))} · ${esc(t(d.lvl))} · ${esc(t('focus'))}: ${esc(focus)}</p><span class="go">${esc(t('start'))}</span></div></button>`;
 }
 function startDaily(){
   const d=getDaily();if(!d||d.done)return;
@@ -1057,7 +1058,7 @@ function switchCourse(code){
 }
 $('#hCourse').onclick=()=>{
   const m=document.createElement('div');m.className='modal';
-  m.innerHTML=`<div><b style="font-size:20px">${esc(t('course'))}</b>${Object.values(COURSES).map(c=>`<button class="btn ${c.code===st.course?'':'alt'}" data-c="${c.code}"><span class="kn">${esc(c.native)}</span> · ${c.name} · ${coursePct(c.code)}%</button>`).join('')}<p class="note" style="margin:0">Tamil, Malayalam, Marathi · ${esc(t('soon'))}</p><button class="btn alt" data-c="">${esc(t('cancel'))}</button></div>`;
+  m.innerHTML=`<div><b style="font-size:20px">${esc(t('course'))}</b>${Object.values(COURSES).map(c=>`<button class="btn ${c.code===st.course?'':'alt'}" data-c="${c.code}">${c.name} · ${coursePct(c.code)}%</button>`).join('')}<p class="note" style="margin:0">Tamil, Malayalam, Marathi · ${esc(t('soon'))}</p><button class="btn alt" data-c="">${esc(t('cancel'))}</button></div>`;
   document.body.appendChild(m);m.onclick=e=>{const b=e.target.closest('[data-c]');if(b){m.remove();if(b.dataset.c)switchCourse(b.dataset.c)}else if(e.target===m)m.remove()};
 };
 
@@ -1072,8 +1073,8 @@ const LP='bhashaquest.loginPrompt';let lpMem='';
 function loginPref(v){if(v!==undefined){lpMem=v;try{localStorage.setItem(LP,v)}catch(e){}}else{try{return localStorage.getItem(LP)||lpMem}catch(e){return lpMem}}}
 function askLogin(){
   if(!cloud.ready||cloud.user||loginPref()||S||document.querySelector('.modal'))return;
-  const en=st.base==='en',m=document.createElement('div');m.className='modal';
-  m.innerHTML=`<div style="text-align:center"><b class="kn" style="display:grid;place-items:center;width:64px;height:64px;margin:auto;border-radius:18px;background:var(--r);color:#fff;font-size:38px;box-shadow:0 4px 0 var(--rd)">${esc(C.logo)}</b>
+  const en=UI_EN,m=document.createElement('div');m.className='modal';
+  m.innerHTML=`<div style="text-align:center"><b class="kn" style="display:grid;place-items:center;width:64px;height:64px;margin:auto;border-radius:18px;background:var(--r);color:#fff;font-size:38px;box-shadow:0 4px 0 var(--rd)">B</b>
    <b style="font-size:22px;line-height:1.2">${en?'Keep your progress safe':'अपनी प्रगति सुरक्षित रखें'}</b>
    <p class="note" style="margin:0">${en?'Sign in with Google to save your progress and continue on any device. Only your learning progress is stored, privately.':'Google से साइन इन करें, ताकि प्रगति सेव रहे और किसी भी डिवाइस पर जारी रहे। सिर्फ़ आपकी प्रगति निजी रूप से सेव होती है।'}</p>
    <button class="btn" id="lgY">${en?'Sign in with Google':'Google से साइन इन करें'}</button>
@@ -1101,7 +1102,7 @@ async function signIn(){
   if(!cloud.ready)return;const {auth}=cloud,p=new auth.GoogleAuthProvider();p.setCustomParameters({prompt:'select_account'});
   try{await auth.signInWithPopup(cloud.A,p)}catch(e){if(e.code==='auth/popup-blocked'||e.code==='auth/operation-not-supported-in-this-environment')await auth.signInWithRedirect(cloud.A,p).catch(x=>toast(authMsg(x)));else toast(authMsg(e))}
 }
-async function signOut(){if(!cloud.ready)return;clearTimeout(cloud.tm);await pushNow();await cloud.auth.signOut(cloud.A);toast(st.base==='en'?'Signed out. Progress stays on this device.':'साइन आउट। प्रगति इस डिवाइस पर रहेगी।')}
+async function signOut(){if(!cloud.ready)return;clearTimeout(cloud.tm);await pushNow();await cloud.auth.signOut(cloud.A);toast(UI_EN?'Signed out. Progress stays on this device.':'साइन आउट। प्रगति इस डिवाइस पर रहेगी।')}
 const userDoc=()=>cloud.fs.doc(cloud.db,'users',cloud.user.uid);
 function exportState(){save0();const o={};['base','xp','streak','last','day','dxp','goal','sound','course','xhist'].forEach(k=>o[k]=st[k]);o.cs=st.cs;return o}
 function save0(){st.cs[st.course]=pickC();try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
@@ -1155,9 +1156,9 @@ async function pullMerge(){
     save0();await pushNow();cloud.busy=false;if(!S)render();
   }catch(e){cloud.busy=false;cloud.status='error'}
 }
-function syncText(){const en=st.base==='en';return cloud.status==='error'?(en?'Sync problem, will retry':'सिंक में दिक्कत, फिर कोशिश होगी'):cloud.busy?(en?'Syncing…':'सिंक हो रहा है…'):cloud.status?(en?'Synced at ':'सिंक हुआ ')+cloud.status:(en?'Synced':'सिंक हुआ')}
+function syncText(){const en=UI_EN;return cloud.status==='error'?(en?'Sync problem, will retry':'सिंक में दिक्कत, फिर कोशिश होगी'):cloud.busy?(en?'Syncing…':'सिंक हो रहा है…'):cloud.status?(en?'Synced at ':'सिंक हुआ ')+cloud.status:(en?'Synced':'सिंक हुआ')}
 function accountHTML(){
-  if(!cloud.cfg)return '';const en=st.base==='en';
+  if(!cloud.cfg)return '';const en=UI_EN;
   let h=`<h3 style="margin:22px 0 4px">${en?'Account and sync':'खाता और सिंक'}</h3>`;
   if(!cloud.ready)return h+`<p class="note">${cloud.err?(en?'Sign-in could not load. Progress is still saved on this device.':'साइन-इन लोड नहीं हुआ। प्रगति इस डिवाइस पर सेव है।'):(en?'Loading sign-in…':'साइन-इन लोड हो रहा है…')}</p>`;
   if(!cloud.user)return h+`<p class="note" style="margin:0 0 10px">${en?'Optional. Without signing in, progress is saved only in this browser. Sign in to keep it safe and use it on any device.':'वैकल्पिक। साइन इन के बिना प्रगति सिर्फ़ इस ब्राउज़र में रहती है। हर डिवाइस पर इस्तेमाल के लिए साइन इन करें।'}</p>
@@ -1169,7 +1170,7 @@ function accountHTML(){
    <button class="btn alt" data-a="delacct" style="margin-top:10px;color:var(--r)">${en?'Delete my cloud data and account':'मेरा क्लाउड डेटा और खाता मिटाएँ'}</button>`;
 }
 function confirmDelete(){
-  const en=st.base==='en',m=document.createElement('div');m.className='modal';
+  const en=UI_EN,m=document.createElement('div');m.className='modal';
   m.innerHTML=`<div><b style="font-size:19px">${en?'Delete your cloud data and sign-in account?':'क्लाउड डेटा और खाता मिटा दें?'}</b><p class="note" style="margin:0">${en?'This permanently removes your saved progress from the server and deletes your Bhasha Quest sign-in. Progress on this device stays. This cannot be undone.':'यह सर्वर से आपकी प्रगति और साइन-इन खाता हमेशा के लिए मिटा देगा। इस डिवाइस की प्रगति रहेगी। यह वापस नहीं होगा।'}</p><button class="btn red" id="dy">${en?'Delete permanently':'हमेशा के लिए मिटाएँ'}</button><button class="btn alt" id="dn">${esc(t('cancel'))}</button></div>`;
   document.body.appendChild(m);m.querySelector('#dn').onclick=()=>m.remove();
   m.querySelector('#dy').onclick=async()=>{m.remove();clearTimeout(cloud.tm);const {auth,fs}=cloud,u=cloud.user;
@@ -1178,7 +1179,7 @@ function confirmDelete(){
     cloud.user=null;toast(en?'Your cloud data and account are deleted.':'क्लाउड डेटा और खाता मिट गया।');render()};
 }
 /* ---------- detail sheets: every header/summary element opens one ---------- */
-const en=()=>st.base==='en';
+const en=()=>UI_EN;
 function sheet(title,body,onAct){
   const m=document.createElement('div');m.className='modal sheetwrap';
   m.innerHTML=`<div class="sheet" role="dialog" aria-label="${esc(title)}"><div class="sh-h"><b>${esc(title)}</b><button class="sh-x" aria-label="Close">×</button></div>${body}</div>`;
@@ -1199,7 +1200,7 @@ function streakSheet(){
   const row=days.map(x=>{const k=dstr(x),v=xh[k]||0;return `<div class="col ${v?'on':''}"><i style="--h:${v?Math.min(64,12+v):6}px"></i>${'SMTWTFS'[x.getDay()]}</div>`}).join('');
   sheet(t('streak'),`<div class="bigstat">${document.querySelector('#bStreak svg').outerHTML}<div><b>${st.streak}</b><div class="note">${doneToday?(en()?'Done for today. Come back tomorrow to keep it going.':'आज का हो गया। कल फिर आएँ।'):(en()?'Earn any XP today to keep your streak.':'स्ट्रीक बनाए रखने के लिए आज कुछ XP कमाएँ।')}</div></div></div>
    <div><b>${en()?'XP earned, last 7 days':'पिछले 7 दिनों के XP'}</b><div class="days" style="margin-top:8px">${row}</div></div>
-   <div><b>${esc(st.base==='en'?'Daily quiz':'रोज़ का क्विज़')} · ${st.dstreak} ${esc(t('dstreak'))}</b>${weekDots()}</div>
+   <div><b>${esc(UI_EN?'Daily quiz':'रोज़ का क्विज़')} · ${st.dstreak} ${esc(t('dstreak'))}</b>${weekDots()}</div>
    ${d&&!d.done?`<button class="btn" data-sa="daily">${esc(t('dReady'))}</button>`:`<button class="btn" data-sa="next">${doneToday?(en()?'Keep learning':'और सीखें'):(en()?'Do a lesson now':'अभी एक पाठ करें')}</button>`}`,act);
 }
 function xpSheet(){
@@ -1217,7 +1218,7 @@ function xpSheet(){
 function unitPct(u){const its=UNITS[u].ls.flat();return Math.round(100*its.filter(i=>sOf(i)>=2).length/its.length)}
 function progressSheet(){
   const L=ALL.filter(i=>kindOf(i)==='let'),W=ALL.filter(i=>kindOf(i)!=='let');
-  const rows=UNITS.map((u,i)=>{const lock=!unitUnlocked(i),p=unitPct(i);return `<button data-sa="unit:${i}"><span class="kn" style="color:${u.c}">${esc(u.kn.split(' ')[0])}</span><span><b>${i+1}. ${esc(unitName(u))}</b><div class="mini"><i style="width:${p}%"></i></div></span><small>${lock?IC.lock.replace('<svg','<svg width="18" height="18"'):st.tests[i]?'★ '+p+'%':p+'%'}</small></button>`}).join('');
+  const rows=UNITS.map((u,i)=>{const lock=!unitUnlocked(i),p=unitPct(i);return `<button data-sa="unit:${i}"><span style="display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:${u.c};color:#fff;font-weight:800">${i+1}</span><span><b>${esc(unitName(u))}</b><div class="mini"><i style="width:${p}%"></i></div></span><small>${lock?IC.lock.replace('<svg','<svg width="18" height="18"'):st.tests[i]?'★ '+p+'%':p+'%'}</small></button>`}).join('');
   sheet(`${C.name} · ${pct()}%`,`<p class="note" style="margin:0">${en()?'An item counts as learned once you have answered it right at least twice. Tap a unit to see everything in it.':'कोई अक्षर या शब्द दो बार सही जवाब देने पर सीखा हुआ माना जाता है। यूनिट देखने के लिए टैप करें।'}</p>
    <div class="stats" style="margin:0"><button data-sa="next"><b>${L.filter(i=>sOf(i)>=2).length}/${L.length}</b><span>${esc(t('lettersK'))}</span></button><button data-sa="next"><b>${W.filter(i=>sOf(i)>=2).length}/${W.length}</b><span>${esc(t('wordsK'))}</span></button></div>
    <div class="lst">${rows}</div>`,act);
