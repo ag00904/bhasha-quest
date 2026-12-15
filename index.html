@@ -123,6 +123,13 @@ nav button[aria-current]{color:var(--r)}
 .end{text-align:center;padding-top:30px}.end h2{font-size:32px;margin:10px 0 4px;line-height:1.1}
 .tiles3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:22px 0}
 .tiles3 div{border:2px solid var(--line);border-radius:16px;padding:8px}.tiles3 b{display:block;font-size:24px}.tiles3 span{font-size:13px;color:var(--mut);font-weight:700}
+.daily{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:center;width:100%;text-align:left;border:0;border-radius:22px;padding:16px;margin-bottom:12px;background:var(--r);color:#fff;box-shadow:0 5px 0 var(--rd)}
+.daily .ic{width:58px;height:58px;border-radius:16px;background:#fff;color:var(--r);display:grid;place-items:center}.daily .ic svg{width:34px;height:34px}
+.daily h3{margin:0;font-size:20px;line-height:1.15}.daily p{margin:2px 0 0;font-size:14px;opacity:.92}
+.daily .go{display:inline-block;margin-top:8px;background:var(--y);color:#1d1726;font-weight:800;border-radius:12px;padding:4px 16px;box-shadow:0 3px 0 var(--yd)}
+.daily.dn{background:var(--card);color:var(--ink);border:2px solid var(--line);box-shadow:none}.daily.dn .ic{background:var(--y);color:#1d1726}
+.daily.lk{background:var(--card);color:var(--mut);border:2px dashed var(--line);box-shadow:none}.daily.lk .ic{background:var(--line);color:var(--mut)}
+.wk{display:flex;gap:5px;margin-top:8px}.wk i{width:22px;height:22px;border-radius:7px;background:var(--line);font-style:normal;font-size:10px;display:grid;place-items:center;font-weight:800}
 .timer{font-weight:800;font-size:18px;color:var(--r)}
 .conf{position:fixed;top:-20px;width:10px;height:16px;z-index:30;animation:fall 2.4s linear forwards;border-radius:2px}
 @keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
@@ -383,13 +390,13 @@ const UNITS=[
 const ALL=[];UNITS.forEach((u,ui)=>u.ls.forEach((l,li)=>l.forEach(it=>{it.u=ui;it.l=li;ALL.push(it)})));
 
 /* ---------- UI text ---------- */
-const T={en:{learn:'Learn',letters:'Letters',practice:'Practice',me:'Profile',unit:'Unit',lesson:'Lesson',test:'Unit test',start:'Start',check:'Check',cont:'Continue',next:'Next',back:'Back',startQuiz:'Start quiz',skip:'Skip to quiz',nice:['Nice!','Great job!','Correct!','Excellent!','Shabaash!'],wrongA:'Correct answer:',whatMeans:'What does this mean?',whatSound:'Which sound is this?',pickKn:'Pick the Kannada for',listen:'What do you hear?',match:'Match the pairs',build:'Build the word',sen:'Write this in Kannada',locked:'Finish the step before this first',known:'of Kannada learned',goal:'Daily goal',newLearn:'New in this lesson',tapHear:'Tap the speaker to hear it',lessonDone:'Lesson complete!',out:'Out of hearts',outP:'Mistakes happen. Try the lesson again.',retry:'Try again',xp:'XP',acc:'Accuracy',learnedN:'Learned',testPass:'Unit passed!',testFail:'Not quite yet',testP:'You need 80% to pass. Review and try again.',testIntro:'15 questions from the whole unit. Score 80% to unlock the next unit.',score:'Score',chartP:'Tap any letter to hear it. Colours show how well you know it.',review:'Smart review',reviewP:'Your weakest words and letters, brought back to strengthen them',speed:'Speed round',speedP:'60 seconds. Answer as many as you can.',listenD:'Listening drill',listenDP:'Hear Kannada and pick what you heard',best:'Best',nothing:'Finish a lesson first, then practice here.',time:'Time',base:'I learn from',course:'Courses',soon:'Coming soon',dgoal:'Daily goal',sound:'Sound effects',voice:'Voice',reset:'Reset progress',resetQ:'Delete all progress on this device?',cancel:'Cancel',yes:'Yes, reset',streak:'Day streak',lvl:'Level',lettersK:'Letters known',wordsK:'Words known',on:'On',off:'Off',rank:['Newcomer','Explorer','Reader','Speaker','Conversationalist','Kannada star'],go:'START',kannadaVoice:'Kannada voice',hindiVoice:'Hindi voice reading the Devanagari spelling',noVoice:'No speech voice found on this device',voiceTip:'For a native Kannada voice on Android, install Google Text-to-speech and add Kannada.',lessonOf:'Lesson',ofU:'Unit'},
-hi:{learn:'सीखें',letters:'अक्षर',practice:'अभ्यास',me:'प्रोफ़ाइल',unit:'यूनिट',lesson:'पाठ',test:'यूनिट टेस्ट',start:'शुरू',check:'जाँचें',cont:'आगे',next:'अगला',back:'पीछे',startQuiz:'क्विज़ शुरू करें',skip:'सीधे क्विज़',nice:['बढ़िया!','शाबाश!','सही!','बहुत ख़ूब!','कमाल!'],wrongA:'सही उत्तर:',whatMeans:'इसका मतलब क्या है?',whatSound:'यह कौन-सी ध्वनि है?',pickKn:'कन्नड़ में चुनें:',listen:'आपने क्या सुना?',match:'जोड़े मिलाएँ',build:'शब्द बनाएँ',sen:'इसे कन्नड़ में लिखें',locked:'पहले पिछला चरण पूरा करें',known:'कन्नड़ सीख ली',goal:'आज का लक्ष्य',newLearn:'इस पाठ में नया',tapHear:'सुनने के लिए स्पीकर दबाएँ',lessonDone:'पाठ पूरा!',out:'दिल ख़त्म',outP:'गलतियाँ होती हैं। पाठ दोबारा करें।',retry:'फिर से',xp:'XP',acc:'सटीकता',learnedN:'सीखे',testPass:'यूनिट पास!',testFail:'अभी नहीं',testP:'पास होने के लिए 80% चाहिए। दोहराकर फिर कोशिश करें।',testIntro:'पूरी यूनिट से 15 सवाल। अगली यूनिट खोलने के लिए 80% लाएँ।',score:'स्कोर',chartP:'किसी भी अक्षर को सुनने के लिए दबाएँ। रंग बताता है कि आप उसे कितना जानते हैं।',review:'स्मार्ट दोहराव',reviewP:'आपके सबसे कमज़ोर शब्द और अक्षर, मज़बूत करने के लिए',speed:'स्पीड राउंड',speedP:'60 सेकंड। जितने हो सकें, जवाब दें।',listenD:'सुनने का अभ्यास',listenDP:'कन्नड़ सुनें और सही चुनें',best:'सबसे अच्छा',nothing:'पहले एक पाठ पूरा करें, फिर यहाँ अभ्यास करें।',time:'समय',base:'मैं सीखता/सीखती हूँ',course:'कोर्स',soon:'जल्द आ रहा है',dgoal:'रोज़ का लक्ष्य',sound:'आवाज़ प्रभाव',voice:'आवाज़',reset:'प्रगति मिटाएँ',resetQ:'इस डिवाइस की सारी प्रगति मिटा दें?',cancel:'रद्द करें',yes:'हाँ, मिटाएँ',streak:'दिन लगातार',lvl:'लेवल',lettersK:'अक्षर आते हैं',wordsK:'शब्द आते हैं',on:'चालू',off:'बंद',rank:['नया शिष्य','खोजी','पाठक','वक्ता','बातूनी','कन्नड़ सितारा'],go:'शुरू',kannadaVoice:'कन्नड़ आवाज़',hindiVoice:'हिंदी आवाज़ देवनागरी उच्चारण पढ़ती है',noVoice:'इस डिवाइस पर कोई आवाज़ नहीं मिली',voiceTip:'Android पर असली कन्नड़ आवाज़ के लिए Google Text-to-speech में कन्नड़ जोड़ें।',lessonOf:'पाठ',ofU:'यूनिट'}};
+const T={en:{learn:'Learn',letters:'Letters',practice:'Practice',me:'Profile',unit:'Unit',lesson:'Lesson',test:'Unit test',start:'Start',check:'Check',cont:'Continue',next:'Next',back:'Back',startQuiz:'Start quiz',skip:'Skip to quiz',nice:['Nice!','Great job!','Correct!','Excellent!','Shabaash!'],wrongA:'Correct answer:',whatMeans:'What does this mean?',whatSound:'Which sound is this?',pickKn:'Pick the Kannada for',listen:'What do you hear?',match:'Match the pairs',build:'Build the word',sen:'Write this in Kannada',locked:'Finish the step before this first',known:'of Kannada learned',goal:'Daily goal',newLearn:'New in this lesson',tapHear:'Tap the speaker to hear it',lessonDone:'Lesson complete!',out:'Out of hearts',outP:'Mistakes happen. Try the lesson again.',retry:'Try again',xp:'XP',acc:'Accuracy',learnedN:'Learned',testPass:'Unit passed!',testFail:'Not quite yet',testP:'You need 80% to pass. Review and try again.',testIntro:'15 questions from the whole unit. Score 80% to unlock the next unit.',score:'Score',chartP:'Tap any letter to hear it. Colours show how well you know it.',review:'Smart review',reviewP:'Your weakest words and letters, brought back to strengthen them',speed:'Speed round',speedP:'60 seconds. Answer as many as you can.',listenD:'Listening drill',listenDP:'Hear Kannada and pick what you heard',best:'Best',nothing:'Finish a lesson first, then practice here.',time:'Time',base:'I learn from',course:'Courses',soon:'Coming soon',dgoal:'Daily goal',sound:'Sound effects',voice:'Voice',reset:'Reset progress',resetQ:'Delete all progress on this device?',cancel:'Cancel',yes:'Yes, reset',streak:'Day streak',lvl:'Level',lettersK:'Letters known',wordsK:'Words known',on:'On',off:'Off',rank:['Newcomer','Explorer','Reader','Speaker','Conversationalist','Kannada star'],go:'START',kannadaVoice:'Kannada voice',hindiVoice:'Hindi voice reading the Devanagari spelling',noVoice:'No speech voice found on this device',voiceTip:'For a native Kannada voice on Android, install Google Text-to-speech and add Kannada.',lessonOf:'Lesson',ofU:'Unit',dReady:"Today's quiz has arrived",dDoneT:"Today's quiz is done",dailyDone:'Daily quiz done!',dailyNext:'A new quiz arrives tomorrow, built from how you did today.',dLock:'Finish your first lesson. After that, a quiz made for you will arrive every day.',qs:'questions',focus:'Focus',easy:'Gentle',mid:'Balanced',hard:'Challenge',dstreak:'day quiz streak',later:'Later',arrived:'Your daily quiz is here!',arrivedP:'Picked from everything you have learned, with extra focus on what you find hard.',weakT:'Practise these next',week:'Last 7 days'},
+hi:{learn:'सीखें',letters:'अक्षर',practice:'अभ्यास',me:'प्रोफ़ाइल',unit:'यूनिट',lesson:'पाठ',test:'यूनिट टेस्ट',start:'शुरू',check:'जाँचें',cont:'आगे',next:'अगला',back:'पीछे',startQuiz:'क्विज़ शुरू करें',skip:'सीधे क्विज़',nice:['बढ़िया!','शाबाश!','सही!','बहुत ख़ूब!','कमाल!'],wrongA:'सही उत्तर:',whatMeans:'इसका मतलब क्या है?',whatSound:'यह कौन-सी ध्वनि है?',pickKn:'कन्नड़ में चुनें:',listen:'आपने क्या सुना?',match:'जोड़े मिलाएँ',build:'शब्द बनाएँ',sen:'इसे कन्नड़ में लिखें',locked:'पहले पिछला चरण पूरा करें',known:'कन्नड़ सीख ली',goal:'आज का लक्ष्य',newLearn:'इस पाठ में नया',tapHear:'सुनने के लिए स्पीकर दबाएँ',lessonDone:'पाठ पूरा!',out:'दिल ख़त्म',outP:'गलतियाँ होती हैं। पाठ दोबारा करें।',retry:'फिर से',xp:'XP',acc:'सटीकता',learnedN:'सीखे',testPass:'यूनिट पास!',testFail:'अभी नहीं',testP:'पास होने के लिए 80% चाहिए। दोहराकर फिर कोशिश करें।',testIntro:'पूरी यूनिट से 15 सवाल। अगली यूनिट खोलने के लिए 80% लाएँ।',score:'स्कोर',chartP:'किसी भी अक्षर को सुनने के लिए दबाएँ। रंग बताता है कि आप उसे कितना जानते हैं।',review:'स्मार्ट दोहराव',reviewP:'आपके सबसे कमज़ोर शब्द और अक्षर, मज़बूत करने के लिए',speed:'स्पीड राउंड',speedP:'60 सेकंड। जितने हो सकें, जवाब दें।',listenD:'सुनने का अभ्यास',listenDP:'कन्नड़ सुनें और सही चुनें',best:'सबसे अच्छा',nothing:'पहले एक पाठ पूरा करें, फिर यहाँ अभ्यास करें।',time:'समय',base:'मैं सीखता/सीखती हूँ',course:'कोर्स',soon:'जल्द आ रहा है',dgoal:'रोज़ का लक्ष्य',sound:'आवाज़ प्रभाव',voice:'आवाज़',reset:'प्रगति मिटाएँ',resetQ:'इस डिवाइस की सारी प्रगति मिटा दें?',cancel:'रद्द करें',yes:'हाँ, मिटाएँ',streak:'दिन लगातार',lvl:'लेवल',lettersK:'अक्षर आते हैं',wordsK:'शब्द आते हैं',on:'चालू',off:'बंद',rank:['नया शिष्य','खोजी','पाठक','वक्ता','बातूनी','कन्नड़ सितारा'],go:'शुरू',kannadaVoice:'कन्नड़ आवाज़',hindiVoice:'हिंदी आवाज़ देवनागरी उच्चारण पढ़ती है',noVoice:'इस डिवाइस पर कोई आवाज़ नहीं मिली',voiceTip:'Android पर असली कन्नड़ आवाज़ के लिए Google Text-to-speech में कन्नड़ जोड़ें।',lessonOf:'पाठ',ofU:'यूनिट',dReady:'आज का क्विज़ आ गया',dDoneT:'आज का क्विज़ हो गया',dailyDone:'आज का क्विज़ पूरा!',dailyNext:'कल नया क्विज़ आएगा, आज के प्रदर्शन के हिसाब से।',dLock:'पहला पाठ पूरा करें। उसके बाद हर दिन आपके लिए एक क्विज़ आएगा।',qs:'सवाल',focus:'ध्यान',easy:'आसान',mid:'संतुलित',hard:'चुनौती',dstreak:'दिन क्विज़ लगातार',later:'बाद में',arrived:'आपका आज का क्विज़ आ गया!',arrivedP:'आपने जो सीखा है उसमें से चुना गया, जो कठिन लगता है उस पर ज़्यादा ध्यान।',weakT:'आगे इनका अभ्यास करें',week:'पिछले 7 दिन'}};
 
 /* ---------- state ---------- */
 const KEY='bhashaquest.kn.v1';
 const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
-const fresh=()=>({base:'en',xp:0,streak:0,last:'',day:'',dxp:0,goal:30,done:{},tests:{},str:{},sound:true,bestSpeed:0});
+const fresh=()=>({base:'en',xp:0,streak:0,last:'',day:'',dxp:0,goal:30,done:{},tests:{},str:{},sound:true,bestSpeed:0,daily:null,dstreak:0,dlast:'',dhist:{}});
 let st=fresh();
 try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s)st=Object.assign(fresh(),s)}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
@@ -466,7 +473,7 @@ const pct=()=>Math.round(100*ALL.filter(i=>sOf(i)>=2).length/ALL.length);
 function rLearn(){
   const p=pct(),dg=st.day===today()?st.dxp:0,g=Math.min(1,dg/st.goal),rank=t('rank')[Math.min(5,Math.floor(p/17))];
   const C=2*Math.PI*38;
-  let h=`<div class="hero"><div class="ring"><svg viewBox="0 0 86 86"><circle cx="43" cy="43" r="38" fill="none" stroke="var(--line)" stroke-width="9"/><circle cx="43" cy="43" r="38" fill="none" stroke="var(--r)" stroke-width="9" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C*(1-g)}"/></svg><span>${dg}/${st.goal}<br>XP</span></div>
+  let h=dailyCard()+`<div class="hero"><div class="ring"><svg viewBox="0 0 86 86"><circle cx="43" cy="43" r="38" fill="none" stroke="var(--line)" stroke-width="9"/><circle cx="43" cy="43" r="38" fill="none" stroke="var(--r)" stroke-width="9" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C*(1-g)}"/></svg><span>${dg}/${st.goal}<br>XP</span></div>
   <div><h2><span class="kn">ಕನ್ನಡ</span> · ${p}% ${esc(t('known'))}</h2><p>${esc(rank)} · ${esc(t('lvl'))} ${1+Math.floor(st.xp/100)} · ${esc(t('goal'))}</p><div class="bar"><i style="width:${p}%"></i></div></div></div>`;
   const off=[0,48,72,48,0,-48,-72,-48];let k=0,curSet=false;
   UNITS.forEach((u,ui)=>{
@@ -491,6 +498,7 @@ $('#view').addEventListener('click',e=>{
   else if(a==='review')startPractice('review');
   else if(a==='listen')startPractice('listen');
   else if(a==='speed')startSpeed();
+  else if(a==='daily')startDaily();
   else if(a==='base'){st.base=b.dataset.v;save();render()}
   else if(a==='goal'){st.goal=+b.dataset.v;save();render()}
   else if(a==='snd'){st.sound=!st.sound;save();render()}
@@ -514,6 +522,7 @@ function showDetail(it){const d=$('#det');if(d)d.innerHTML=`<b class="kn">${esc(
 function rPractice(){
   const card=(a,col,ic,ti,p,extra='')=>`<button class="pcard" data-a="${a}"><span class="ic" style="background:${col}">${ic}</span><span><h3>${esc(ti)}</h3><p>${esc(p)}${extra}</p></span></button>`;
   $('#view').innerHTML=`<div class="sec"><h2>${esc(t('practice'))}</h2><p>${esc(st.base==='en'?'Keep what you learned fresh.':'जो सीखा है, उसे ताज़ा रखें।')}</p>
+  ${dailyCard()}
   ${card('review','#0f9e8e',IC.brain.replace('<svg','<svg width="32" height="32"'),t('review'),t('reviewP'))}
   ${card('speed','#d62839',IC.bolt.replace('<svg','<svg width="32" height="32"'),t('speed'),t('speedP'),` · ${esc(t('best'))}: ${st.bestSpeed}`)}
   ${SS?card('listen','#2f7ff5',IC.ear.replace('<svg','<svg width="32" height="32"'),t('listenD'),t('listenDP')):''}</div>`;
@@ -546,8 +555,8 @@ const play=$('#play'),pb=$('#pbody'),pf=$('#pfoot');
 function openPlay(){play.hidden=false;document.body.style.overflow='hidden'}
 function closePlay(){play.hidden=true;document.body.style.overflow='';clearInterval(S&&S.tm);S=null;try{speechSynthesis.cancel()}catch(e){}render()}
 $('#px').onclick=closePlay;
-function hearts(){$('#phearts').innerHTML=S.mode==='speed'?`<span class="timer" id="tmr">${S.left}s</span>`:S.mode==='test'?`<span style="color:var(--mut)">${S.qi}/${S.total}</span>`:IC.heart+S.hearts}
-function prog(){$('#pfill').style.width=(100*(S.phase==='learn'?S.ci/(S.items.length+1):S.mode==='test'?(S.qi-1)/S.total:S.okN/S.goal))+'%'}
+function hearts(){$('#phearts').innerHTML=S.mode==='speed'?`<span class="timer" id="tmr">${S.left}s</span>`:NH()?`<span style="color:var(--mut)">${S.qi}/${S.total}</span>`:IC.heart+S.hearts}
+function prog(){$('#pfill').style.width=(100*(S.phase==='learn'?S.ci/(S.items.length+1):NH()?(S.qi-1)/S.total:S.okN/S.goal))+'%'}
 function foot(html,cls=''){pf.className=cls;pf.firstElementChild.innerHTML=html}
 
 function pool(it){
@@ -577,7 +586,7 @@ function startLesson(u,l){
 function startTest(u){
   const items=UNITS[u].ls.flat();let qs=makeQs(shuf(items),15,{match:false});
   while(qs.length<15)qs=qs.concat(makeQs(shuf(items),15-qs.length,{match:false}));
-  S={mode:'test',u,items,phase:'intro',queue:qs.slice(0,15),total:15,qi:0,okN:0,goal:15,firstOk:0,mist:0};
+  S={mode:'test',u,items,phase:'intro',queue:qs.slice(0,15),total:15,qi:0,okN:0,goal:15,firstOk:0,mist:0,wr:[]};
   openPlay();hearts();prog();
   pb.innerHTML=`<div class="end"><div style="color:${UNITS[u].c}">${IC.trophy.replace('<svg','<svg width="90" height="90"')}</div><h2>${esc(t('test'))}: ${esc(unitName(UNITS[u]))}</h2><p>${esc(t('testIntro'))}</p></div>`;
   foot(`<button class="btn" id="go">${esc(t('start'))}</button>`);$('#go').onclick=()=>{S.phase='quiz';nextQ()};
@@ -621,7 +630,8 @@ function bump0(it){if(!st.str[it.k])st.str[it.k]={s:0,c:0,w:0,t:Date.now()}}
 /* questions */
 function nextQ(){
   if(!S.queue.length)return finish();
-  S.q=S.queue.shift();S.q.tries=(S.q.tries||0);S.sel=null;S.qi++;hearts();prog();
+  S.q=S.queue.shift();S.q.tries=(S.q.tries||0);
+  if(S.q.it){if(S.q.ty==='listen'&&!SS)S.q.ty='m2k';if(S.q.ty==='build'&&(kindOf(S.q.it)==='let'||S.q.it.k.includes(' ')||seg(clean(S.q.it.k)).length<2))S.q.ty='m2k';if(S.q.ty==='sen'&&!S.q.it.k.includes(' '))S.q.ty='k2m'}S.sel=null;S.qi++;hearts();prog();
   const q=S.q,it=q.it;let h='';
   if(q.ty==='k2m'){
     q.opts=opts(it);h=`<div class="q"><h2>${esc(kindOf(it)==='let'?t('whatSound'):t('whatMeans'))}</h2><div class="big"><div class="glyph kn${it.k.length>6?' sm':''}">${esc(it.k)}</div>${SS?`<button class="spk" id="say" aria-label="Play">${IC.spk}</button>`:''}</div>
@@ -672,7 +682,8 @@ pb.addEventListener('click',e=>{
   }
 });
 const rand=a=>a[Math.random()*a.length|0];
-function loseHeart(){if(S.mode==='test')return;S.hearts--;S.mist++;hearts();if(S.hearts<=0){S.locked=true;setTimeout(()=>{S.locked=false;fail()},600)}}
+const NH=()=>S&&(S.mode==='test'||S.mode==='daily');
+function loseHeart(){if(NH())return;S.hearts--;S.mist++;hearts();if(S.hearts<=0){S.locked=true;setTimeout(()=>{S.locked=false;fail()},600)}}
 function check(){
   const q=S.q,it=q.it;let ok;
   if(q.opts)ok=q.opts[S.sel]===it;
@@ -680,9 +691,9 @@ function check(){
   pb.querySelectorAll('.opt').forEach(b=>{const o=q.opts&&q.opts[+b.dataset.i];if(o===it)b.classList.add('right');else if(+b.dataset.i===S.sel)b.classList.add('wrong');b.disabled=true});
   bump(it,ok);
   if(ok){fx('ok');S.okN++;if(!q.tries)S.firstOk++}
-  else{fx('bad');q.tries++;if(S.mode!=='test'){loseHeart();S.queue.push({ty:q.ty==='listen'?'k2m':q.ty,it})}else S.mist++}
-  if(S.mode==='test')prog2();else prog();
-  if(!ok&&S.hearts<=0)return;
+  else{fx('bad');q.tries++;if(!NH()){loseHeart();S.queue.push({ty:q.ty==='listen'?'k2m':q.ty,it})}else{S.mist++;S.wr.push(it)}}
+  if(NH())prog2();else prog();
+  if(!ok&&!NH()&&S.hearts<=0)return;
   const ans=`<span class="kn">${esc(it.k)}</span> · ${esc(pron(it))} · ${esc(lab(it))}`;
   foot(`<div class="fb">${ok?esc(rand(t('nice'))):esc(t('wrongA'))}<small>${ans}</small></div><button class="btn${ok?'':' red'}" id="cn">${esc(t('cont'))}</button>`,ok?'ok':'bad');
   $('#cn').onclick=nextQ;if(!ok||kindOf(it)!=='let')speak(it);
@@ -697,13 +708,14 @@ function confetti(){const cols=['#ffc61a','#d62839','#0f9e8e','#2f7ff5','#f27a1a
 function finish(){
   let title,sub='',xp=0,pass=true;
   if(S.mode==='lesson'){st.done[S.u+'-'+S.l]=1;xp=10+(S.mist===0?5:0);title=t('lessonDone')}
+  else if(S.mode==='daily'){const sc=Math.round(100*S.firstOk/S.total);const d=st.daily;d.done=true;d.score=sc;st.dhist[d.date]=sc;const y=new Date();y.setDate(y.getDate()-1);st.dstreak=st.dlast===dstr(y)?st.dstreak+1:1;st.dlast=d.date;xp=15+(sc===100?5:0);title=t('dailyDone');sub=t('dailyNext')}
   else if(S.mode==='test'){const sc=Math.round(100*S.firstOk/S.total);pass=sc>=80;if(pass){st.tests[S.u]=Math.max(st.tests[S.u]||0,sc);xp=25}title=pass?t('testPass'):t('testFail');sub=pass?'':t('testP')}
   else{xp=Math.min(15,S.firstOk);title=t('lessonDone')}
   save();addXp(xp);
-  const acc=S.mode==='test'?Math.round(100*S.firstOk/S.total):Math.round(100*S.firstOk/Math.max(1,S.goal));
+  const acc=NH()?Math.round(100*S.firstOk/S.total):Math.round(100*S.firstOk/Math.max(1,S.goal));
   pb.innerHTML=`<div class="end"><div style="color:${pass?'var(--y)':'var(--r)'}">${(pass?IC.trophy:IC.lock).replace('<svg','<svg width="100" height="100"')}</div><h2>${esc(title)}</h2><p>${esc(sub)}</p>
-  <div class="tiles3"><div><b>+${xp}</b><span>${esc(t('xp'))}</span></div><div><b>${acc}%</b><span>${esc(S.mode==='test'?t('score'):t('acc'))}</span></div><div><b>${pct()}%</b><span class="kn">ಕನ್ನಡ</span></div></div>
-  ${S.mode==='lesson'?`<div class="chips kn">${S.items.map(i=>`<span>${esc(i.k)}</span>`).join('')}</div>`:''}</div>`;
+  <div class="tiles3"><div><b>+${xp}</b><span>${esc(t('xp'))}</span></div><div><b>${acc}%</b><span>${esc(NH()?t('score'):t('acc'))}</span></div><div><b>${pct()}%</b><span class="kn">ಕನ್ನಡ</span></div></div>
+  ${S.mode==='lesson'?`<div class="chips kn">${S.items.map(i=>`<span>${esc(i.k)}</span>`).join('')}</div>`:''}${S.mode==='daily'&&S.wr.length?`<p style="margin:18px 0 0;font-weight:800">${esc(t('weakT'))}</p><div class="chips kn">${[...new Set(S.wr)].map(i=>`<span title="${esc(lab(i))}">${esc(i.k)}</span>`).join('')}</div>`:''}</div>`;
   foot(`<button class="btn" id="cn">${esc(t('cont'))}</button>`,pass?'ok':'bad');$('#cn').onclick=closePlay;
   $('#pfill').style.width='100%';if(pass){fx('win');confetti()}else fx('bad');
 }
@@ -729,7 +741,60 @@ function endSpeed(){
   foot(`<button class="btn" id="cn">${esc(t('cont'))}</button>`,'ok');$('#cn').onclick=closePlay;if(best){fx('win');confetti()}
 }
 
+/* ---------- daily quiz: built from what you know + how you perform ---------- */
+const BYK=new Map(ALL.map(i=>[i.k,i]));
+const dstr=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+IC.cal='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="M9 15l2 2 4-4"/></svg>';
+function perf(){let c=0,w=0;for(const k in st.str){c+=st.str[k].c||0;w+=st.str[k].w||0}return {c,w,acc:c+w?c/(c+w):1}}
+function chooseTy(it,lvl){
+  const kd=kindOf(it),multi=kd==='sen'||it.k.includes(' ');
+  const o={easy:['k2m','k2m','m2k'],mid:['k2m','m2k','listen'],hard:['m2k','listen','listen']}[lvl].slice();
+  if(multi)o.push('sen',lvl==='easy'?'k2m':'sen');else if(kd==='word'&&lvl!=='easy')o.push('build','build');
+  return rand(o);
+}
+function buildDaily(){
+  const seen=ALL.filter(i=>st.str[i.k]);if(seen.length<4)return null;
+  const {c,w,acc}=perf(),now=Date.now();
+  const lvl=acc>=.85&&seen.length>=20?'hard':acc<.6&&c+w>=10?'easy':'mid';
+  const n=lvl==='easy'?8:lvl==='hard'?12:10;
+  const weak=it=>{const r=st.str[it.k];const days=Math.min(14,(now-(r.t||now))/864e5);return (5-r.s)*2+(r.w||0)*1.5-(r.c||0)*.3+days*.6+Math.random()};
+  const byWeak=seen.slice().sort((a,b)=>weak(b)-weak(a));
+  const byNew=seen.slice().sort((a,b)=>(st.str[b.k].t||0)-(st.str[a.k].t||0));
+  const pick=[],add=it=>{if(!pick.includes(it))pick.push(it)};
+  byWeak.slice(0,Math.ceil(n*.6)).forEach(add);
+  for(const it of byNew){if(pick.length>=Math.ceil(n*.8))break;add(it)}
+  for(const it of shuf(seen)){if(pick.length>=n)break;add(it)}
+  for(let i=0;pick.length<n;i++)pick.push(byWeak[i%byWeak.length]);
+  const singles=[...new Set(pick)].filter(i=>!i.k.includes(' '));
+  return {date:today(),keys:pick.map(i=>i.k),types:pick.map(i=>chooseTy(i,lvl)),match:lvl!=='easy'&&singles.length>=4,lvl,acc:Math.round(acc*100),done:false,score:0};
+}
+function getDaily(){if(!st.daily||st.daily.date!==today()){st.daily=buildDaily();save()}return st.daily}
+function weekDots(){let h='';for(let i=6;i>=0;i--){const d=new Date();d.setDate(d.getDate()-i);const sc=st.dhist[dstr(d)];h+=`<i style="${sc!=null?`background:${sc>=80?'var(--ok)':sc>=50?'var(--y)':'var(--r)'};color:#fff`:''}">${'SMTWTFS'[d.getDay()]}</i>`}return `<div class="wk" title="${esc(t('week'))}">${h}</div>`}
+function dailyCard(){
+  const d=getDaily();
+  if(!d)return `<div class="daily lk"><span class="ic">${IC.cal}</span><div><h3>${esc(st.base==='en'?'Daily quiz':'रोज़ का क्विज़')}</h3><p>${esc(t('dLock'))}</p></div></div>`;
+  if(d.done)return `<div class="daily dn"><span class="ic">${IC.cal}</span><div><h3>${esc(t('dDoneT'))} · ${d.score}%</h3><p>${esc(t('dailyNext'))} · ${st.dstreak} ${esc(t('dstreak'))}</p>${weekDots()}</div></div>`;
+  const focus=[...new Set(d.keys)].slice(0,4).join('  ');
+  return `<button class="daily" data-a="daily"><span class="ic">${IC.cal}</span><div><h3>${esc(t('dReady'))}</h3><p>${d.keys.length+(d.match?1:0)} ${esc(t('qs'))} · ${esc(t(d.lvl))} · ${esc(t('focus'))}: <span class="kn">${esc(focus)}</span></p><span class="go">${esc(t('start'))}</span></div></button>`;
+}
+function startDaily(){
+  const d=getDaily();if(!d||d.done)return;
+  let qs=d.keys.map((k,i)=>({ty:d.types[i],it:BYK.get(k)})).filter(q=>q.it);
+  if(d.match){const m=shuf([...new Set(qs.map(q=>q.it))].filter(i=>!i.k.includes(' '))).slice(0,4);qs.splice(Math.min(qs.length,5),0,{ty:'match',items:m})}
+  S={mode:'daily',phase:'quiz',queue:qs,total:qs.length,goal:qs.length,qi:0,okN:0,firstOk:0,mist:0,hearts:0,wr:[]};
+  openPlay();nextQ();
+}
+let arrivedShown=false;
+function arrived(){
+  const d=getDaily();if(arrivedShown||!d||d.done)return;arrivedShown=true;
+  const m=document.createElement('div');m.className='modal';
+  m.innerHTML=`<div style="text-align:center"><div style="color:var(--r)">${IC.cal.replace('<svg','<svg width="72" height="72"')}</div><b style="font-size:22px;line-height:1.2">${esc(t('arrived'))}</b><p class="note" style="margin:0">${esc(t('arrivedP'))}</p><p style="margin:0;font-weight:700">${d.keys.length+(d.match?1:0)} ${esc(t('qs'))} · ${esc(t(d.lvl))}</p><button class="btn" id="dy">${esc(t('start'))}</button><button class="btn alt" id="dn">${esc(t('later'))}</button></div>`;
+  document.body.appendChild(m);m.querySelector('#dn').onclick=()=>m.remove();m.querySelector('#dy').onclick=()=>{m.remove();startDaily()};
+}
+
 render();
+setTimeout(arrived,500);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&st.daily&&st.daily.date!==today()){arrivedShown=false;if(!S){render();arrived()}}});
 }
 </script>
 </body>

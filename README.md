@@ -7,6 +7,7 @@ A Duolingo-style game for learning Kannada (ಕನ್ನಡ) from English or Hin
 - **Learn, then get quizzed** (like chess.com openings): each lesson starts with study cards and then gives you a quiz on those same items
 - Quiz types: meaning or sound pick, pick the Kannada, listening, match pairs, build a word from letters, arrange a sentence
 - Hearts, XP, levels, daily goal, streak, and a "% of Kannada learned" figure based on how well you know each item
+- **Daily quiz**: a new quiz arrives every day, built from everything you've learned. About 60% of it is your weakest items, judged by mistakes, low strength, and how long since you last saw them. The rest is recent items plus a few older ones to keep them fresh. How hard it is (Gentle, Balanced or Challenge, 8 to 12 questions) depends on your overall accuracy. It has its own streak, a 7-day history and a "practise these next" list.
 - **Unit tests**: you need 80% to unlock the next unit
 - Practice: smart review of your weakest items, a 60-second speed round, and a listening drill
 - A script chart where each letter is coloured by how well you know it
