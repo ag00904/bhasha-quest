@@ -11,5 +11,6 @@ window.BQ_FIREBASE = {
   messagingSenderId: "500411154126",
   appId: "1:500411154126:web:f4be0c6261f8d11a865a9f"
 };
-// Optional but recommended: reCAPTCHA v3 site key for Firebase App Check (blocks scripted abuse of your database).
+// Optional but recommended: reCAPTCHA Enterprise (Fraud Defense) site key for Firebase App Check.
+// It's a public key. Enterprise keys have no secret in the app or the Firebase console.
 window.BQ_APPCHECK_SITE_KEY = '';

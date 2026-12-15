@@ -1053,7 +1053,7 @@ async function initCloud(){
   try{
     const [app,auth,fs]=await Promise.all([import(FBB+'firebase-app.js'),import(FBB+'firebase-auth.js'),import(FBB+'firebase-firestore.js')]);
     const a=app.initializeApp(cloud.cfg);
-    if(window.BQ_APPCHECK_SITE_KEY){const ac=await import(FBB+'firebase-app-check.js');ac.initializeAppCheck(a,{provider:new ac.ReCaptchaV3Provider(window.BQ_APPCHECK_SITE_KEY),isTokenAutoRefreshEnabled:true})}
+    if(window.BQ_APPCHECK_SITE_KEY){const ac=await import(FBB+'firebase-app-check.js');ac.initializeAppCheck(a,{provider:new ac.ReCaptchaEnterpriseProvider(window.BQ_APPCHECK_SITE_KEY),isTokenAutoRefreshEnabled:true})}
     Object.assign(cloud,{auth,fs,A:auth.getAuth(a),db:fs.getFirestore(a),ready:true});
     await auth.setPersistence(cloud.A,auth.browserLocalPersistence).catch(()=>{});
     auth.getRedirectResult(cloud.A).catch(e=>toast(authMsg(e)));

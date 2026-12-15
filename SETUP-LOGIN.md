@@ -28,8 +28,11 @@ Commit the change. GitHub Pages updates in about a minute, and **Profile → Acc
 (You can also paste the config to Claude and it will commit it for you. These values are not secret.)
 
 ## 5. Recommended hardening (do these too)
-- **App Check** (blocks scripts and bots from using your database): go to **Build → App Check → Apps → your web app → reCAPTCHA v3** and register it.
-  Put the site key in `firebase-config.js` as `window.BQ_APPCHECK_SITE_KEY = "…"`, then click **Enforce** for Cloud Firestore and Authentication.
+- **App Check** (blocks scripts and bots from using your database). Classic reCAPTCHA v3 is deprecated for App Check, so use **reCAPTCHA Enterprise (Fraud Defense)**. It's free up to 10,000 checks a month.
+  1. Go to Google Cloud console → **Security → reCAPTCHA** (project `bhasha-quest-b0de6`) → **Create key**. Choose a Website / score-based key for domain `ag00904.github.io`, with no checkbox challenge.
+  2. Go to Firebase → **Security → App Check → Apps → web app → reCAPTCHA Enterprise / Fraud Defense**, paste the **site key**, and save.
+  3. Put the same site key in `firebase-config.js` as `window.BQ_APPCHECK_SITE_KEY = "…"`.
+  4. Check that sign-in and sync still work, watch **App Check → APIs** show verified requests, then click **Enforce** for Cloud Firestore and Authentication.
 - **Restrict the API key**: go to Google Cloud console → **APIs & Services → Credentials** → the "Browser key". Under **Website restrictions**, add `https://ag00904.github.io/*`.
 - **Check the rules** with **Firestore → Rules → Rules Playground**:
   - `get /users/ABC` while signed in as uid `ABC` → **allowed**
