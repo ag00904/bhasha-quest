@@ -215,7 +215,7 @@
 | ಸ್ವಲ್ಪ ನಿಧಾನವಾಗಿ ಮಾತಾಡಿ | swalpa nidhaanavaagi maataaDi | 0 | 0 |
 | ಬನ್ನಿ, ಕುಳಿತುಕೊಳ್ಳಿ | banni, kuLitukoLLi | 0 | 0 |
 
-## te: 201 items — Commons word recording: 165 · only inside corpus sentences: 9 · not found: 27
+## te: 201 items — Commons word recording: 164 · only inside corpus sentences: 8 · not found: 29
 
 ### let (97)
 | item | romanized | Commons files | corpus hits |
@@ -227,7 +227,7 @@
 | ఉ | u | 2 | 0 |
 | ఊ | uu | 2 | 0 |
 | ఋ | ru | 2 | 0 |
-| ఎ | e | 0 | 4 |
+| ఎ | e | 1 | 4 |
 | ఏ | ee | 7 | 22 |
 | ఐ | ai | 2 | 3 |
 | ఒ | o | 2 | 0 |
@@ -253,7 +253,7 @@
 | త | ta | 3 | 0 |
 | థ | tha | 2 | 0 |
 | ద | da | 3 | 5 |
-| ధ | dha | 3 | 0 |
+| ధ | dha | 0 | 0 |
 | న | na | 3 | 5 |
 | ప | pa | 3 | 6 |
 | ఫ | pha | 1 | 0 |
@@ -369,7 +369,7 @@
 | భోజనం | bhOjanam | 8 | 3 |
 | అన్నం | annam | 2 | 1 |
 | కాఫీ | kaafee | 3 | 0 |
-| టీ | Tee | 1 | 0 |
+| టీ | Tee | 0 | 0 |
 | పండు | panDu | 4 | 3 |
 | అరటిపండు | araTipanDu | 3 | 0 |
 | ఉప్పు | uppu | 4 | 3 |
@@ -429,3 +429,219 @@
 | మీకు తెలుగు వచ్చా? | meeku telugu vachchaa? | 0 | 0 |
 | కొంచెం నెమ్మదిగా మాట్లాడండి | konchem nemmadigaa maaTlaaDanDi | 0 | 0 |
 | రండి, కూర్చోండి | ranDi, koorchOnDi | 0 | 0 |
+
+## mr: 202 items — Commons word recording: 156 · only inside corpus sentences: 0 · not found: 46
+
+### let (99)
+| item | romanized | Commons files | corpus hits |
+|---|---|---|---|
+| अ | a | 2 | 0 |
+| आ | aa | 1 | 0 |
+| इ | i | 1 | 0 |
+| ई | ii | 1 | 0 |
+| उ | u | 1 | 0 |
+| ऊ | uu | 1 | 0 |
+| ऋ | ru | 1 | 0 |
+| ए | e | 1 | 0 |
+| ऐ | ai | 1 | 0 |
+| ओ | o | 1 | 0 |
+| औ | au | 1 | 0 |
+| अं | am | 2 | 0 |
+| अः | ah | 1 | 0 |
+| ॲ | ae | 1 | 0 |
+| ऑ | aw | 1 | 0 |
+| क | ka | 1 | 0 |
+| ख | kha | 1 | 0 |
+| ग | ga | 1 | 0 |
+| घ | gha | 1 | 0 |
+| ङ | nga | 1 | 0 |
+| च | cha | 2 | 0 |
+| छ | chha | 1 | 0 |
+| ज | ja | 2 | 0 |
+| झ | jha | 1 | 0 |
+| ञ | nya | 1 | 0 |
+| ट | Ta | 1 | 0 |
+| ठ | Tha | 1 | 0 |
+| ड | Da | 1 | 0 |
+| ढ | Dha | 1 | 0 |
+| ण | Na | 1 | 0 |
+| त | ta | 1 | 0 |
+| थ | tha | 1 | 0 |
+| द | da | 1 | 0 |
+| ध | dha | 1 | 0 |
+| न | na | 1 | 0 |
+| प | pa | 1 | 0 |
+| फ | pha | 1 | 0 |
+| ब | ba | 1 | 0 |
+| भ | bha | 1 | 0 |
+| म | ma | 1 | 0 |
+| य | ya | 1 | 0 |
+| र | ra | 1 | 0 |
+| ल | la | 1 | 0 |
+| व | va | 1 | 0 |
+| श | sha | 1 | 0 |
+| ष | Sha | 1 | 0 |
+| स | sa | 1 | 0 |
+| ह | ha | 1 | 0 |
+| ळ | La | 1 | 0 |
+| क्ष | ksha | 1 | 0 |
+| ज्ञ | dnya | 1 | 0 |
+| का | kaa | 1 | 0 |
+| कि | ki | 1 | 0 |
+| की | kii | 1 | 0 |
+| कु | ku | 1 | 0 |
+| कू | kuu | 1 | 0 |
+| कृ | kru | 0 | 0 |
+| के | ke | 1 | 0 |
+| कै | kai | 1 | 0 |
+| को | ko | 1 | 0 |
+| कौ | kau | 1 | 0 |
+| कं | kam | 1 | 0 |
+| कः | kah | 0 | 0 |
+| कॅ | kae | 0 | 0 |
+| कॉ | kaw | 0 | 0 |
+| मा | maa | 1 | 0 |
+| नी | nii | 1 | 0 |
+| रु | ru | 1 | 0 |
+| बे | be | 1 | 0 |
+| टो | To | 1 | 0 |
+| हू | huu | 1 | 0 |
+| पै | pai | 1 | 0 |
+| गि | gi | 1 | 0 |
+| दो | do | 1 | 0 |
+| ली | lii | 1 | 0 |
+| वे | ve | 1 | 0 |
+| सौ | sau | 1 | 0 |
+| क्क | kka | 0 | 0 |
+| त्त | tta | 0 | 0 |
+| न्न | nna | 0 | 0 |
+| ल्ल | lla | 0 | 0 |
+| स्त | sta | 0 | 0 |
+| द्ध | ddha | 0 | 0 |
+| ष्ट | shTa | 0 | 0 |
+| स्व | swa | 0 | 0 |
+| त्र | tra | 0 | 0 |
+| प्र | pra | 0 | 0 |
+| न्य | nya | 0 | 0 |
+| म्ह | mha | 0 | 0 |
+| ० | 0 | 0 | 0 |
+| १ | 1 | 1 | 0 |
+| २ | 2 | 1 | 0 |
+| ३ | 3 | 1 | 0 |
+| ४ | 4 | 1 | 0 |
+| ५ | 5 | 1 | 0 |
+| ६ | 6 | 1 | 0 |
+| ७ | 7 | 0 | 0 |
+| ८ | 8 | 0 | 0 |
+| ९ | 9 | 1 | 0 |
+
+### word (95)
+| item | romanized | Commons files | corpus hits |
+|---|---|---|---|
+| नमस्कार | namaskaar | 1 | 0 |
+| हो | ho | 1 | 0 |
+| नाही | naahee | 1 | 0 |
+| ठीक आहे | Theek aahe | 0 | 0 |
+| धन्यवाद | dhanyavaad | 0 | 0 |
+| माफ करा | maaph karaa | 0 | 0 |
+| कसे आहात? | kase aahaat? | 0 | 0 |
+| मी ठीक आहे | mee Theek aahe | 0 | 0 |
+| तुमचे नाव काय आहे? | tumche naav kaay aahe? | 0 | 0 |
+| माझे नाव | maajhe naav | 0 | 0 |
+| पुन्हा भेटू | punhaa bheToo | 0 | 0 |
+| मला माहीत नाही | malaa maaheet naahee | 0 | 0 |
+| एक | ek | 1 | 0 |
+| दोन | don | 1 | 0 |
+| तीन | teen | 1 | 0 |
+| चार | chaar | 1 | 0 |
+| पाच | paach | 1 | 0 |
+| सहा | sahaa | 1 | 0 |
+| सात | saat | 1 | 0 |
+| आठ | aaTh | 1 | 0 |
+| नऊ | naoo | 1 | 0 |
+| दहा | dahaa | 1 | 0 |
+| मी | mee | 1 | 0 |
+| तू | too | 1 | 0 |
+| तुम्ही | tumhee | 1 | 0 |
+| आम्ही | aamhee | 1 | 0 |
+| तो | to | 1 | 0 |
+| ती | tee | 1 | 0 |
+| ते | te | 1 | 0 |
+| हे | he | 1 | 0 |
+| आई | aaee | 2 | 0 |
+| बाबा | baabaa | 2 | 0 |
+| दादा | daadaa | 0 | 0 |
+| ताई | taaee | 0 | 0 |
+| भाऊ | bhaaoo | 1 | 0 |
+| बहीण | baheeN | 1 | 0 |
+| मुलगा | mulgaa | 1 | 0 |
+| मुलगी | mulgee | 1 | 0 |
+| आजोबा | aajobaa | 1 | 0 |
+| आजी | aajee | 1 | 0 |
+| मित्र | mitra | 1 | 0 |
+| घर | ghar | 1 | 0 |
+| पाणी | paaNee | 1 | 0 |
+| दूध | doodh | 2 | 0 |
+| जेवण | jevaN | 1 | 0 |
+| भात | bhaat | 4 | 0 |
+| चहा | chahaa | 2 | 0 |
+| कॉफी | kawphee | 0 | 0 |
+| फळ | phaL | 2 | 0 |
+| केळे | keLe | 1 | 0 |
+| मीठ | meeTh | 1 | 0 |
+| साखर | saakhar | 1 | 0 |
+| भाजी | bhaajee | 3 | 0 |
+| पोळी | poLee | 3 | 0 |
+| लाल | laal | 1 | 0 |
+| हिरवा | hirvaa | 1 | 0 |
+| निळा | niLaa | 1 | 0 |
+| पिवळा | pivLaa | 1 | 0 |
+| पांढरा | paandhraa | 1 | 0 |
+| काळा | kaaLaa | 1 | 0 |
+| नारिंगी | naaringee | 1 | 0 |
+| या | yaa | 1 | 0 |
+| जा | jaa | 1 | 0 |
+| खा | khaa | 1 | 0 |
+| पी | pee | 1 | 0 |
+| बघ | bagh | 1 | 0 |
+| कर | kar | 0 | 0 |
+| बसा | basaa | 1 | 0 |
+| हवे | have | 0 | 0 |
+| नको | nako | 0 | 0 |
+| माहीत आहे | maaheet aahe | 0 | 0 |
+| काय | kaay | 1 | 0 |
+| कोण | koN | 1 | 0 |
+| कुठे | kuThe | 1 | 0 |
+| केव्हा | kevhaa | 1 | 0 |
+| किती | kitee | 0 | 0 |
+| का? | kaa? | 1 | 0 |
+| उजवीकडे | ujveekaDe | 0 | 0 |
+| डावीकडे | Daaveekade | 0 | 0 |
+| सरळ | saraL | 1 | 0 |
+| इथे | ithe | 1 | 0 |
+| तिथे | tithe | 1 | 0 |
+| दुकान | dukaan | 1 | 0 |
+| सोमवार | somvaar | 1 | 0 |
+| मंगळवार | mangaLvaar | 1 | 0 |
+| बुधवार | budhvaar | 1 | 0 |
+| गुरुवार | guruvaar | 1 | 0 |
+| शुक्रवार | shukravaar | 1 | 0 |
+| शनिवार | shanivaar | 1 | 0 |
+| रविवार | ravivaar | 1 | 0 |
+| आज | aaj | 1 | 0 |
+| उद्या | udyaa | 1 | 0 |
+| काल | kaal | 1 | 0 |
+| सकाळ | sakaaL | 2 | 0 |
+| रात्र | raatra | 2 | 0 |
+
+### sen (8)
+| item | romanized | Commons files | corpus hits |
+|---|---|---|---|
+| मला पाणी हवे आहे | malaa paaNee have aahe | 0 | 0 |
+| हे कितीला आहे? | he kiteelaa aahe? | 0 | 0 |
+| दुकान कुठे आहे? | dukaan kuThe aahe? | 0 | 0 |
+| जेवण झाले का? | jevaN jhaale kaa? | 0 | 0 |
+| मला थोडी मराठी येते | malaa thoDee maraaThee yete | 0 | 0 |
+| तुम्हाला मराठी येते का? | tumhaalaa maraaThee yete kaa? | 0 | 0 |
+| थोडे हळू बोला | thoDe haLoo bolaa | 0 | 0 |
+| या, बसा | yaa, basaa | 0 | 0 |

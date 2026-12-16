@@ -69,8 +69,8 @@
    "kind": "let",
    "unit": "Vowels",
    "commons": [
-    "File:LL-Q33673 (kan)-Shilpa Bhat N H-ಎ.wav",
     "File:LL-Q33673 (kan)-Ashoka KG-ಎ.wav",
+    "File:LL-Q33673 (kan)-Shilpa Bhat N H-ಎ.wav",
     "File:LL-Q33673 (kan)-Shruthi D S-ಎ.wav"
    ],
    "corpus_hits": 2,
@@ -860,8 +860,8 @@
    "kind": "word",
    "unit": "Greetings",
    "commons": [
-    "File:LL-Q33673 (kan)-Shilpa Bhat N H-ಕ್ಷಮಿಸಿ.wav",
-    "File:LL-Q33673 (kan)-Ashoka KG-ಕ್ಷಮಿಸಿ.wav"
+    "File:LL-Q33673 (kan)-Ashoka KG-ಕ್ಷಮಿಸಿ.wav",
+    "File:LL-Q33673 (kan)-Shilpa Bhat N H-ಕ್ಷಮಿಸಿ.wav"
    ],
    "corpus_hits": 0,
    "sentence_exact": 0
@@ -1688,8 +1688,8 @@
    "kind": "word",
    "unit": "Questions and places",
    "commons": [
-    "File:LL-Q33673 (kan)-Shilpa Bhat N H-ಯಾರು.wav",
-    "File:LL-Q33673 (kan)-Shruthi D S-ಯಾರು.wav"
+    "File:LL-Q33673 (kan)-Shruthi D S-ಯಾರು.wav",
+    "File:LL-Q33673 (kan)-Shilpa Bhat N H-ಯಾರು.wav"
    ],
    "corpus_hits": 0,
    "sentence_exact": 0
@@ -2057,8 +2057,8 @@
     "File:LL-Q8097 (tel)-Tmamatha-ఈ.wav",
     "File:LL-Q8097 (tel)-Divya4232-వాల్-ఈ.wav",
     "File:LL-Q8097 (tel)-V Bhavya-ఈ.wav",
-    "File:LL-Q8097 (tel)-Bhuvanaalla-ఈ.wav",
     "File:LL-Q8097 (tel)-Jithu EnrichIndegi-ఈ.wav",
+    "File:LL-Q8097 (tel)-Bhuvanaalla-ఈ.wav",
     "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-ఈ.wav"
    ],
    "corpus_hits": 396,
@@ -2105,7 +2105,9 @@
    "t": "e",
    "kind": "let",
    "unit": "Vowels",
-   "commons": [],
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-ఎ.wav"
+   ],
    "corpus_hits": 4,
    "sentence_exact": 0
   },
@@ -2427,11 +2429,7 @@
    "t": "dha",
    "kind": "let",
    "unit": "Consonants 2",
-   "commons": [
-    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-ధ.wav",
-    "File:LL-Q8097 (tel)-V Bhavya-ధ.wav",
-    "File:LL-Q8097 (tel)-Kasyap-ధ.wav"
-   ],
+   "commons": [],
    "corpus_hits": 0,
    "sentence_exact": 0
   },
@@ -2784,8 +2782,8 @@
    "commons": [
     "File:LL-Q8097 (tel)-Baswameenakshi-మా.wav",
     "File:LL-Q8097 (tel)-V Bhavya-మా.wav",
-    "File:LL-Q8097 (tel)-Mounika Mudigonda-మా.wav",
-    "File:LL-Q8097 (tel)-Tmamatha-మా.wav"
+    "File:LL-Q8097 (tel)-Tmamatha-మా.wav",
+    "File:LL-Q8097 (tel)-Mounika Mudigonda-మా.wav"
    ],
    "corpus_hits": 12,
    "sentence_exact": 0
@@ -2796,12 +2794,12 @@
    "kind": "let",
    "unit": "Vowel signs",
    "commons": [
-    "File:LL-Q8097 (tel)-Mounika Mudigonda-నీ.wav",
     "File:LL-Q8097 (tel)-Bhuvanaalla-నీ.wav",
+    "File:LL-Q8097 (tel)-Mounika Mudigonda-నీ.wav",
+    "File:LL-Q8097 (tel)-Baswameenakshi-నీ.wav",
+    "File:LL-Q8097 (tel)-Jithu EnrichIndegi-నీ.wav",
     "File:LL-Q8097 (tel)-Tmamatha-నీ.wav",
     "File:LL-Q8097 (tel)-V Bhavya-నీ.wav",
-    "File:LL-Q8097 (tel)-Jithu EnrichIndegi-నీ.wav",
-    "File:LL-Q8097 (tel)-Baswameenakshi-నీ.wav",
     "File:LL-Q8097 (tel)-Pavani916-నీ.wav",
     "File:LL-Q8097 (tel)-Kasyap-నీ.wav"
    ],
@@ -3152,8 +3150,8 @@
    "commons": [
     "File:LL-Q8097 (tel)-V Bhavya-తెలియదు.wav",
     "File:LL-Q8097 (tel)-Jaganeddala-తెలియదు.wav",
-    "File:LL-Q8097 (tel)-N Lakshmi devi-తెలియదు.wav",
-    "File:LL-Q8097 (tel)-Tmamatha-తెలియదు.wav"
+    "File:LL-Q8097 (tel)-Tmamatha-తెలియదు.wav",
+    "File:LL-Q8097 (tel)-N Lakshmi devi-తెలియదు.wav"
    ],
    "corpus_hits": 7,
    "sentence_exact": 0
@@ -3288,8 +3286,8 @@
    "commons": [
     "File:LL-Q8097 (tel)-Mounika Mudigonda-రెండు.wav",
     "File:LL-Q8097 (tel)-Tmamatha-రెండు.wav",
-    "File:LL-Q8097 (tel)-V Bhavya-రెండు.wav",
     "File:LL-Q8097 (tel)-Pavani916-రెండు.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-రెండు.wav",
     "File:LL-Q8097 (tel)-Baswameenakshi-రెండు.wav",
     "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-రెండు.wav"
    ],
@@ -3302,9 +3300,9 @@
    "kind": "word",
    "unit": "Counting 1–10",
    "commons": [
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-మూడు.wav",
     "File:LL-Q8097 (tel)-N Lakshmi devi-మూడు.wav",
     "File:LL-Q8097 (tel)-Mounika Mudigonda-మూడు.wav",
-    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-మూడు.wav",
     "File:LL-Q8097 (tel)-Jaganeddala-మూడు.wav",
     "File:LL-Q8097 (tel)-Rukmini Induru-మూడు.wav",
     "File:LL-Q8097 (tel)-V Bhavya-మూడు.wav",
@@ -3322,9 +3320,9 @@
    "commons": [
     "File:LL-Q8097 (tel)-Mounika Mudigonda-నాలుగు.wav",
     "File:LL-Q8097 (tel)-V Bhavya-నాలుగు.wav",
-    "File:LL-Q8097 (tel)-Jaganeddala-నాలుగు.wav",
     "File:LL-Q8097 (tel)-N Lakshmi devi-నాలుగు.wav",
     "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-నాలుగు.wav",
+    "File:LL-Q8097 (tel)-Jaganeddala-నాలుగు.wav",
     "File:LL-Q8097 (tel)-Tmamatha-నాలుగు.wav",
     "File:LL-Q8097 (tel)-Pavani916-నాలుగు.wav"
    ],
@@ -3339,8 +3337,8 @@
    "commons": [
     "File:LL-Q8097 (tel)-V Bhavya-ఐదు.wav",
     "File:LL-Q8097 (tel)-Jaganeddala-ఐదు.wav",
-    "File:LL-Q8097 (tel)-Tmamatha-ఐదు.wav",
-    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-ఐదు.wav"
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-ఐదు.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-ఐదు.wav"
    ],
    "corpus_hits": 16,
    "sentence_exact": 0
@@ -3407,8 +3405,8 @@
    "unit": "Counting 1–10",
    "commons": [
     "File:LL-Q8097 (tel)-Jaganeddala-పది.wav",
-    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-పది.wav",
     "File:LL-Q8097 (tel)-Tmamatha-పది.wav",
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-పది.wav",
     "File:LL-Q8097 (tel)-V Bhavya-పది.wav"
    ],
    "corpus_hits": 12,
@@ -3420,14 +3418,14 @@
    "kind": "word",
    "unit": "Me and you",
    "commons": [
-    "File:LL-Q8097 (tel)-Divya4232-నేను.wav",
-    "File:LL-Q8097 (tel)-V Bhavya-నేను.wav",
     "File:LL-Q8097 (tel)-Tmamatha-నేను.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-నేను.wav",
+    "File:LL-Q8097 (tel)-Divya4232-నేను.wav",
     "File:LL-Q8097 (tel)-Pravallika16-నేను.wav",
     "File:LL-Q8097 (tel)-Mounika Mudigonda-నేను.wav",
-    "File:LL-Q8097 (tel)-Kasyap-నేను.wav",
     "File:LL-Q8097 (tel)-Jithu EnrichIndegi-నేను.wav",
     "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-నేను.wav",
+    "File:LL-Q8097 (tel)-Kasyap-నేను.wav",
     "File:LL-Q8097 (tel)-Bhuvanaalla-నేను.wav",
     "File:LL-Q8097 (tel)-Baswameenakshi-నేను.wav"
    ],
@@ -3441,9 +3439,9 @@
    "unit": "Me and you",
    "commons": [
     "File:LL-Q8097 (tel)-Jaganeddala-నువ్వు.wav",
-    "File:LL-Q8097 (tel)-V Bhavya-నువ్వు.wav",
     "File:LL-Q8097 (tel)-Tmamatha-నువ్వు.wav",
-    "File:LL-Q8097 (tel)-Kasyap-నువ్వు.wav"
+    "File:LL-Q8097 (tel)-Kasyap-నువ్వు.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-నువ్వు.wav"
    ],
    "corpus_hits": 0,
    "sentence_exact": 0
@@ -3472,9 +3470,9 @@
    "unit": "Me and you",
    "commons": [
     "File:LL-Q8097 (tel)-Mounika Mudigonda-మేము.wav",
+    "File:LL-Q8097 (tel)-Kasyap-మేము.wav",
     "File:LL-Q8097 (tel)-Pavani916-మేము.wav",
     "File:LL-Q8097 (tel)-V Bhavya-మేము.wav",
-    "File:LL-Q8097 (tel)-Kasyap-మేము.wav",
     "File:LL-Q8097 (tel)-Bhuvanaalla-మేము.wav",
     "File:LL-Q8097 (tel)-Tmamatha-మేము.wav",
     "File:LL-Q8097 (tel)-Baswameenakshi-మేము.wav"
@@ -3505,8 +3503,8 @@
    "kind": "word",
    "unit": "Me and you",
    "commons": [
-    "File:LL-Q8097 (tel)-Mounika Mudigonda-ఆమె.wav",
     "File:LL-Q8097 (tel)-Baswameenakshi-ఆమె.wav",
+    "File:LL-Q8097 (tel)-Mounika Mudigonda-ఆమె.wav",
     "File:LL-Q8097 (tel)-V Bhavya-ఆమె.wav",
     "File:LL-Q8097 (tel)-Kasyap-ఆమె.wav",
     "File:LL-Q8097 (tel)-Tmamatha-ఆమె.wav",
@@ -3522,8 +3520,8 @@
    "kind": "word",
    "unit": "Me and you",
    "commons": [
-    "File:LL-Q8097 (tel)-V Bhavya-వాళ్ళు.wav",
     "File:LL-Q8097 (tel)-Bhuvanaalla-వాళ్ళు.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-వాళ్ళు.wav",
     "File:LL-Q8097 (tel)-Mounika Mudigonda-వాళ్ళు.wav",
     "File:LL-Q8097 (tel)-Baswameenakshi-వాళ్ళు.wav",
     "File:LL-Q8097 (tel)-Tmamatha-వాళ్ళు.wav",
@@ -3538,11 +3536,11 @@
    "kind": "word",
    "unit": "Me and you",
    "commons": [
-    "File:LL-Q8097 (tel)-Pavani916-ఇది.wav",
     "File:LL-Q8097 (tel)-Mounika Mudigonda-ఇది.wav",
+    "File:LL-Q8097 (tel)-Pavani916-ఇది.wav",
     "File:LL-Q8097 (tel)-Kasyap-ఇది.wav",
-    "File:LL-Q8097 (tel)-Tmamatha-ఇది.wav",
     "File:LL-Q8097 (tel)-V Bhavya-ఇది.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-ఇది.wav",
     "File:LL-Q8097 (tel)-Baswameenakshi-ఇది.wav",
     "File:LL-Q8097 (tel)-Bhuvanaalla-ఇది.wav"
    ],
@@ -3571,8 +3569,8 @@
    "kind": "word",
    "unit": "Family",
    "commons": [
-    "File:LL-Q8097 (tel)-Vjsuseela-అమ్మ.wav",
     "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-అమ్మ.wav",
+    "File:LL-Q8097 (tel)-Vjsuseela-అమ్మ.wav",
     "File:LL-Q8097 (tel)-V Bhavya-అమ్మ.wav"
    ],
    "corpus_hits": 2,
@@ -3651,9 +3649,9 @@
    "commons": [
     "File:LL-Q8097 (tel)-Tmamatha-కొడుకు.wav",
     "File:LL-Q8097 (tel)-V Bhavya-కొడుకు.wav",
-    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-కొడుకు.wav",
     "File:LL-Q8097 (tel)-Pavani916-కొడుకు.wav",
     "File:LL-Q8097 (tel)-Divya4232-కొడుకు.wav",
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-కొడుకు.wav",
     "File:LL-Q8097 (tel)-Jaganeddala-కొడుకు.wav"
    ],
    "corpus_hits": 3,
@@ -3711,11 +3709,11 @@
    "kind": "word",
    "unit": "Family",
    "commons": [
-    "File:LL-Q8097 (tel)-Jaganeddala-ఇల్లు.wav",
     "File:LL-Q8097 (tel)-V Bhavya-ఇల్లు.wav",
+    "File:LL-Q8097 (tel)-Jaganeddala-ఇల్లు.wav",
     "File:LL-Q8097 (tel)-Pavani916-ఇల్లు.wav",
-    "File:LL-Q8097 (tel)-Tmamatha-ఇల్లు.wav",
-    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-ఇల్లు.wav"
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-ఇల్లు.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-ఇల్లు.wav"
    ],
    "corpus_hits": 0,
    "sentence_exact": 0
@@ -3738,11 +3736,11 @@
    "kind": "word",
    "unit": "Food and drink",
    "commons": [
-    "File:LL-Q8097 (tel)-Divya4232-పాలు.wav",
-    "File:LL-Q8097 (tel)-Kasyap-పాలు.wav",
     "File:LL-Q8097 (tel)-Vjsuseela-పాలు.wav",
+    "File:LL-Q8097 (tel)-Kasyap-పాలు.wav",
     "File:LL-Q8097 (tel)-V Bhavya-పాలు.wav",
     "File:LL-Q8097 (tel)-Pravallika16-పాలు.wav",
+    "File:LL-Q8097 (tel)-Divya4232-పాలు.wav",
     "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-పాలు.wav",
     "File:LL-Q8097 (tel)-ప్రశాంతి-పాలు.wav"
    ],
@@ -3759,8 +3757,8 @@
     "File:LL-Q8097 (tel)-V Bhavya-భోజనం.wav",
     "File:LL-Q8097 (tel)-ప్రశాంతి-భోజనం.wav",
     "File:LL-Q8097 (tel)-Mounika Mudigonda-భోజనం.wav",
-    "File:LL-Q8097 (tel)-Jaganeddala-భోజనం.wav",
     "File:LL-Q8097 (tel)-Kasyap-భోజనం.wav",
+    "File:LL-Q8097 (tel)-Jaganeddala-భోజనం.wav",
     "File:LL-Q8097 (tel)-N Lakshmi devi-భోజనం.wav",
     "File:LL-Q8097 (tel)-Pavani916-భోజనం.wav"
    ],
@@ -3797,9 +3795,7 @@
    "t": "Tee",
    "kind": "word",
    "unit": "Food and drink",
-   "commons": [
-    "File:LL-Q8097 (tel)-V Bhavya-టీ.wav"
-   ],
+   "commons": [],
    "corpus_hits": 0,
    "sentence_exact": 0
   },
@@ -3836,8 +3832,8 @@
    "kind": "word",
    "unit": "Food and drink",
    "commons": [
-    "File:LL-Q8097 (tel)-V Bhavya-ఉప్పు.wav",
     "File:LL-Q8097 (tel)-Divya4232-ఉప్పు.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-ఉప్పు.wav",
     "File:LL-Q8097 (tel)-ప్రశాంతి-ఉప్పు.wav",
     "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-ఉప్పు.wav"
    ],
@@ -3878,8 +3874,8 @@
    "commons": [
     "File:LL-Q8097 (tel)-V Bhavya-రొట్టె.wav",
     "File:LL-Q8097 (tel)-Jaganeddala-రొట్టె.wav",
-    "File:LL-Q8097 (tel)-ప్రశాంతి-రొట్టె.wav",
     "File:LL-Q8097 (tel)-Pavani916-రొట్టె.wav",
+    "File:LL-Q8097 (tel)-ప్రశాంతి-రొట్టె.wav",
     "File:LL-Q8097 (tel)-Tmamatha-రొట్టె.wav",
     "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-రొట్టె.wav"
    ],
@@ -4041,8 +4037,8 @@
    "commons": [
     "File:LL-Q8097 (tel)-V Bhavya-చూడు.wav",
     "File:LL-Q8097 (tel)-Jaganeddala-చూడు.wav",
-    "File:LL-Q8097 (tel)-Pavani916-చూడు.wav",
     "File:LL-Q8097 (tel)-Divya4232-చూడు.wav",
+    "File:LL-Q8097 (tel)-Pavani916-చూడు.wav",
     "File:LL-Q8097 (tel)-Tmamatha-చూడు.wav"
    ],
    "corpus_hits": 1,
@@ -4160,8 +4156,8 @@
    "kind": "word",
    "unit": "Questions and places",
    "commons": [
-    "File:LL-Q8097 (tel)-V Bhavya-ఎప్పుడు.wav",
     "File:LL-Q8097 (tel)-Jishnu12684-ఎప్పుడు.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-ఎప్పుడు.wav",
     "File:LL-Q8097 (tel)-Jithu EnrichIndegi-ఎప్పుడు.wav",
     "File:LL-Q8097 (tel)-Kasyap-ఎప్పుడు.wav",
     "File:LL-Q8097 (tel)-Bhuvanaalla-ఎప్పుడు.wav"
@@ -4248,8 +4244,8 @@
    "commons": [
     "File:LL-Q8097 (tel)-V Bhavya-అక్కడ.wav",
     "File:LL-Q8097 (tel)-Baswameenakshi-అక్కడ.wav",
-    "File:LL-Q8097 (tel)-Pavani916-అక్కడ.wav",
     "File:LL-Q8097 (tel)-Tmamatha-అక్కడ.wav",
+    "File:LL-Q8097 (tel)-Pavani916-అక్కడ.wav",
     "File:LL-Q8097 (tel)-Mounika Mudigonda-అక్కడ.wav"
    ],
    "corpus_hits": 10,
@@ -4273,8 +4269,8 @@
    "kind": "word",
    "unit": "Days and time",
    "commons": [
-    "File:LL-Q8097 (tel)-V Bhavya-సోమవారం.wav",
-    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-సోమవారం.wav"
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-సోమవారం.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-సోమవారం.wav"
    ],
    "corpus_hits": 4,
    "sentence_exact": 0
@@ -4285,8 +4281,8 @@
    "kind": "word",
    "unit": "Days and time",
    "commons": [
-    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-మంగళవారం.wav",
     "File:LL-Q8097 (tel)-V Bhavya-మంగళవారం.wav",
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-మంగళవారం.wav",
     "File:LL-Q8097 (tel)-Divya4232-మంగళవారం.wav",
     "File:LL-Q8097 (tel)-Pravallika16-మంగళవారం.wav"
    ],
@@ -4488,6 +4484,2156 @@
   {
    "k": "రండి, కూర్చోండి",
    "t": "ranDi, koorchOnDi",
+   "kind": "sen",
+   "unit": "Real conversations",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  }
+ ],
+ "mr": [
+  {
+   "k": "अ",
+   "t": "a",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-अ.wav",
+    "File:LL-Q1571 (mar)-Sabretooth-अ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "आ",
+   "t": "aa",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-आ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "इ",
+   "t": "i",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-इ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ई",
+   "t": "ii",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-ई.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "उ",
+   "t": "u",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-उ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ऊ",
+   "t": "uu",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-ऊ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ऋ",
+   "t": "ru",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-ऋ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ए",
+   "t": "e",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-ए.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ऐ",
+   "t": "ai",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-ऐ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ओ",
+   "t": "o",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-ओ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "औ",
+   "t": "au",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-औ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "अं",
+   "t": "am",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-अं.wav",
+    "File:LL-Q1571 (mar)-Sabretooth-अं.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "अः",
+   "t": "ah",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-अः.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ॲ",
+   "t": "ae",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-ॲ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ऑ",
+   "t": "aw",
+   "kind": "let",
+   "unit": "Vowels",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-ऑ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "क",
+   "t": "ka",
+   "kind": "let",
+   "unit": "Consonants 1",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-क.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ख",
+   "t": "kha",
+   "kind": "let",
+   "unit": "Consonants 1",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-ख.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ग",
+   "t": "ga",
+   "kind": "let",
+   "unit": "Consonants 1",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-ग.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "घ",
+   "t": "gha",
+   "kind": "let",
+   "unit": "Consonants 1",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-घ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ङ",
+   "t": "nga",
+   "kind": "let",
+   "unit": "Consonants 1",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-ङ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "च",
+   "t": "cha",
+   "kind": "let",
+   "unit": "Consonants 1",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore--च.wav",
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-च.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "छ",
+   "t": "chha",
+   "kind": "let",
+   "unit": "Consonants 1",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-छ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ज",
+   "t": "ja",
+   "kind": "let",
+   "unit": "Consonants 1",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-ज.wav",
+    "File:LL-Q1571 (mar)-सुबोध कुलकर्णी-ज.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "झ",
+   "t": "jha",
+   "kind": "let",
+   "unit": "Consonants 1",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-झ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ञ",
+   "t": "nya",
+   "kind": "let",
+   "unit": "Consonants 1",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-ञ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ट",
+   "t": "Ta",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-ट.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ठ",
+   "t": "Tha",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-ठ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ड",
+   "t": "Da",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-ड.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ढ",
+   "t": "Dha",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-ढ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ण",
+   "t": "Na",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-ण.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "त",
+   "t": "ta",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-त.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "थ",
+   "t": "tha",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-थ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "द",
+   "t": "da",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-द.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ध",
+   "t": "dha",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-ध.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "न",
+   "t": "na",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-न.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "प",
+   "t": "pa",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-प.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "फ",
+   "t": "pha",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-फ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ब",
+   "t": "ba",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-ब.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "भ",
+   "t": "bha",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-भ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "म",
+   "t": "ma",
+   "kind": "let",
+   "unit": "Consonants 2",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-म.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "य",
+   "t": "ya",
+   "kind": "let",
+   "unit": "Consonants 3",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-य.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "र",
+   "t": "ra",
+   "kind": "let",
+   "unit": "Consonants 3",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-र.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ल",
+   "t": "la",
+   "kind": "let",
+   "unit": "Consonants 3",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-ल.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "व",
+   "t": "va",
+   "kind": "let",
+   "unit": "Consonants 3",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-व.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "श",
+   "t": "sha",
+   "kind": "let",
+   "unit": "Consonants 3",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-श.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ष",
+   "t": "Sha",
+   "kind": "let",
+   "unit": "Consonants 3",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-ष.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "स",
+   "t": "sa",
+   "kind": "let",
+   "unit": "Consonants 3",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-स.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ह",
+   "t": "ha",
+   "kind": "let",
+   "unit": "Consonants 3",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-ह.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ळ",
+   "t": "La",
+   "kind": "let",
+   "unit": "Consonants 3",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-ळ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "क्ष",
+   "t": "ksha",
+   "kind": "let",
+   "unit": "Consonants 3",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-क्ष.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ज्ञ",
+   "t": "dnya",
+   "kind": "let",
+   "unit": "Consonants 3",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-ज्ञ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "का",
+   "t": "kaa",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-का.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "कि",
+   "t": "ki",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-कि.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "की",
+   "t": "kii",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-की.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "कु",
+   "t": "ku",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-कु.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "कू",
+   "t": "kuu",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-कू.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "कृ",
+   "t": "kru",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "के",
+   "t": "ke",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-के.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "कै",
+   "t": "kai",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-कै.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "को",
+   "t": "ko",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-को.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "कौ",
+   "t": "kau",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-कौ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "कं",
+   "t": "kam",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-कं.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "कः",
+   "t": "kah",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "कॅ",
+   "t": "kae",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "कॉ",
+   "t": "kaw",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "मा",
+   "t": "maa",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-मा.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "नी",
+   "t": "nii",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-नी.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "रु",
+   "t": "ru",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-रु.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "बे",
+   "t": "be",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-बे.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "टो",
+   "t": "To",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-टो.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "हू",
+   "t": "huu",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-हू.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "पै",
+   "t": "pai",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-पै.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "गि",
+   "t": "gi",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-गि.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "दो",
+   "t": "do",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-दो.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ली",
+   "t": "lii",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-ली.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "वे",
+   "t": "ve",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-वे.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "सौ",
+   "t": "sau",
+   "kind": "let",
+   "unit": "Vowel signs",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-सौ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "क्क",
+   "t": "kka",
+   "kind": "let",
+   "unit": "Joined letters",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "त्त",
+   "t": "tta",
+   "kind": "let",
+   "unit": "Joined letters",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "न्न",
+   "t": "nna",
+   "kind": "let",
+   "unit": "Joined letters",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ल्ल",
+   "t": "lla",
+   "kind": "let",
+   "unit": "Joined letters",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "स्त",
+   "t": "sta",
+   "kind": "let",
+   "unit": "Joined letters",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "द्ध",
+   "t": "ddha",
+   "kind": "let",
+   "unit": "Joined letters",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ष्ट",
+   "t": "shTa",
+   "kind": "let",
+   "unit": "Joined letters",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "स्व",
+   "t": "swa",
+   "kind": "let",
+   "unit": "Joined letters",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "त्र",
+   "t": "tra",
+   "kind": "let",
+   "unit": "Joined letters",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "प्र",
+   "t": "pra",
+   "kind": "let",
+   "unit": "Joined letters",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "न्य",
+   "t": "nya",
+   "kind": "let",
+   "unit": "Joined letters",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "म्ह",
+   "t": "mha",
+   "kind": "let",
+   "unit": "Joined letters",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "नमस्कार",
+   "t": "namaskaar",
+   "kind": "word",
+   "unit": "Greetings",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-नमस्कार.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "हो",
+   "t": "ho",
+   "kind": "word",
+   "unit": "Greetings",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-हो.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "नाही",
+   "t": "naahee",
+   "kind": "word",
+   "unit": "Greetings",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-नाही.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ठीक आहे",
+   "t": "Theek aahe",
+   "kind": "word",
+   "unit": "Greetings",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "धन्यवाद",
+   "t": "dhanyavaad",
+   "kind": "word",
+   "unit": "Greetings",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "माफ करा",
+   "t": "maaph karaa",
+   "kind": "word",
+   "unit": "Greetings",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "कसे आहात?",
+   "t": "kase aahaat?",
+   "kind": "word",
+   "unit": "Greetings",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "मी ठीक आहे",
+   "t": "mee Theek aahe",
+   "kind": "word",
+   "unit": "Greetings",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "तुमचे नाव काय आहे?",
+   "t": "tumche naav kaay aahe?",
+   "kind": "word",
+   "unit": "Greetings",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "माझे नाव",
+   "t": "maajhe naav",
+   "kind": "word",
+   "unit": "Greetings",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "पुन्हा भेटू",
+   "t": "punhaa bheToo",
+   "kind": "word",
+   "unit": "Greetings",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "मला माहीत नाही",
+   "t": "malaa maaheet naahee",
+   "kind": "word",
+   "unit": "Greetings",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "०",
+   "t": "0",
+   "kind": "let",
+   "unit": "Marathi digits",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "१",
+   "t": "1",
+   "kind": "let",
+   "unit": "Marathi digits",
+   "commons": [
+    "File:LL-Q1571 (mar)-Ujjwala (Ujjwala Barve)-१.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "२",
+   "t": "2",
+   "kind": "let",
+   "unit": "Marathi digits",
+   "commons": [
+    "File:LL-Q1571 (mar)-Vj18081991-ओशनसॅट-२.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "३",
+   "t": "3",
+   "kind": "let",
+   "unit": "Marathi digits",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-३.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "४",
+   "t": "4",
+   "kind": "let",
+   "unit": "Marathi digits",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-४.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "५",
+   "t": "5",
+   "kind": "let",
+   "unit": "Marathi digits",
+   "commons": [
+    "File:LL-Q1571 (mar)-Ujjwala (Ujjwala Barve)-५.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "६",
+   "t": "6",
+   "kind": "let",
+   "unit": "Marathi digits",
+   "commons": [
+    "File:LL-Q1571 (mar)-Neelima64-यूटीसी-६.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "७",
+   "t": "7",
+   "kind": "let",
+   "unit": "Marathi digits",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "८",
+   "t": "8",
+   "kind": "let",
+   "unit": "Marathi digits",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "९",
+   "t": "9",
+   "kind": "let",
+   "unit": "Marathi digits",
+   "commons": [
+    "File:LL-Q1571 (mar)-Neelima64-यूटीसी-९.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "एक",
+   "t": "ek",
+   "kind": "word",
+   "unit": "Counting 1–10",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-एक.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "दोन",
+   "t": "don",
+   "kind": "word",
+   "unit": "Counting 1–10",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-दोन.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "तीन",
+   "t": "teen",
+   "kind": "word",
+   "unit": "Counting 1–10",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-तीन.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "चार",
+   "t": "chaar",
+   "kind": "word",
+   "unit": "Counting 1–10",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-चार.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "पाच",
+   "t": "paach",
+   "kind": "word",
+   "unit": "Counting 1–10",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-पाच.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "सहा",
+   "t": "sahaa",
+   "kind": "word",
+   "unit": "Counting 1–10",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-सहा.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "सात",
+   "t": "saat",
+   "kind": "word",
+   "unit": "Counting 1–10",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-सात.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "आठ",
+   "t": "aaTh",
+   "kind": "word",
+   "unit": "Counting 1–10",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-आठ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "नऊ",
+   "t": "naoo",
+   "kind": "word",
+   "unit": "Counting 1–10",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-नऊ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "दहा",
+   "t": "dahaa",
+   "kind": "word",
+   "unit": "Counting 1–10",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-दहा.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "मी",
+   "t": "mee",
+   "kind": "word",
+   "unit": "Me and you",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-मी.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "तू",
+   "t": "too",
+   "kind": "word",
+   "unit": "Me and you",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-तू.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "तुम्ही",
+   "t": "tumhee",
+   "kind": "word",
+   "unit": "Me and you",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-तुम्ही.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "आम्ही",
+   "t": "aamhee",
+   "kind": "word",
+   "unit": "Me and you",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-आम्ही.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "तो",
+   "t": "to",
+   "kind": "word",
+   "unit": "Me and you",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-तो.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ती",
+   "t": "tee",
+   "kind": "word",
+   "unit": "Me and you",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-ती.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ते",
+   "t": "te",
+   "kind": "word",
+   "unit": "Me and you",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-ते.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "हे",
+   "t": "he",
+   "kind": "word",
+   "unit": "Me and you",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-हे.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "आई",
+   "t": "aaee",
+   "kind": "word",
+   "unit": "Family",
+   "commons": [
+    "File:LL-Q1571 (mar)-SangeetaRH-आई.wav",
+    "File:LL-Q1571 (mar)-Manjusha Gore-आई.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "बाबा",
+   "t": "baabaa",
+   "kind": "word",
+   "unit": "Family",
+   "commons": [
+    "File:LL-Q1571 (mar)-SangeetaRH-बाबा.wav",
+    "File:LL-Q1571 (mar)-JayashreeVI-बाबा.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "दादा",
+   "t": "daadaa",
+   "kind": "word",
+   "unit": "Family",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "ताई",
+   "t": "taaee",
+   "kind": "word",
+   "unit": "Family",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "भाऊ",
+   "t": "bhaaoo",
+   "kind": "word",
+   "unit": "Family",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-भाऊ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "बहीण",
+   "t": "baheeN",
+   "kind": "word",
+   "unit": "Family",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-बहीण.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "मुलगा",
+   "t": "mulgaa",
+   "kind": "word",
+   "unit": "Family",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-मुलगा.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "मुलगी",
+   "t": "mulgee",
+   "kind": "word",
+   "unit": "Family",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-मुलगी.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "आजोबा",
+   "t": "aajobaa",
+   "kind": "word",
+   "unit": "Family",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-आजोबा.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "आजी",
+   "t": "aajee",
+   "kind": "word",
+   "unit": "Family",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-आजी.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "मित्र",
+   "t": "mitra",
+   "kind": "word",
+   "unit": "Family",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-मित्र.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "घर",
+   "t": "ghar",
+   "kind": "word",
+   "unit": "Family",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-घर.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "पाणी",
+   "t": "paaNee",
+   "kind": "word",
+   "unit": "Food and drink",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-पाणी.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "दूध",
+   "t": "doodh",
+   "kind": "word",
+   "unit": "Food and drink",
+   "commons": [
+    "File:LL-Q1571 (mar)-Vj18081991-दूध.wav",
+    "File:LL-Q1571 (mar)-Neelima64-दूध.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "जेवण",
+   "t": "jevaN",
+   "kind": "word",
+   "unit": "Food and drink",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-जेवण.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "भात",
+   "t": "bhaat",
+   "kind": "word",
+   "unit": "Food and drink",
+   "commons": [
+    "File:LL-Q1571 (mar)-Meghanee Gambhir-भात.wav",
+    "File:LL-Q1571 (mar)-विनया लुकतुके-भात.wav",
+    "File:LL-Q1571 (mar)-Neelima64-भात.wav",
+    "File:LL-Q1571 (mar)-SangeetaRH-भात.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "चहा",
+   "t": "chahaa",
+   "kind": "word",
+   "unit": "Food and drink",
+   "commons": [
+    "File:LL-Q1571 (mar)-Sanjusao-चहा.wav",
+    "File:LL-Q1571 (mar)-Manjusha Gore-चहा.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "कॉफी",
+   "t": "kawphee",
+   "kind": "word",
+   "unit": "Food and drink",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "फळ",
+   "t": "phaL",
+   "kind": "word",
+   "unit": "Food and drink",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-फळ.wav",
+    "File:LL-Q1571 (mar)-Vj18081991-फळ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "केळे",
+   "t": "keLe",
+   "kind": "word",
+   "unit": "Food and drink",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-केळे.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "मीठ",
+   "t": "meeTh",
+   "kind": "word",
+   "unit": "Food and drink",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-मीठ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "साखर",
+   "t": "saakhar",
+   "kind": "word",
+   "unit": "Food and drink",
+   "commons": [
+    "File:LL-Q1571 (mar)-SangeetaRH-साखर.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "भाजी",
+   "t": "bhaajee",
+   "kind": "word",
+   "unit": "Food and drink",
+   "commons": [
+    "File:LL-Q1571 (mar)-Meghanee Gambhir-भाजी.wav",
+    "File:LL-Q1571 (mar)-SangeetaRH-भाजी.wav",
+    "File:LL-Q1571 (mar)-विनया लुकतुके-भाजी.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "पोळी",
+   "t": "poLee",
+   "kind": "word",
+   "unit": "Food and drink",
+   "commons": [
+    "File:LL-Q1571 (mar)-Meghanee Gambhir-पोळी.wav",
+    "File:LL-Q1571 (mar)-SangeetaRH-पोळी.wav",
+    "File:LL-Q1571 (mar)-विनया लुकतुके-पोळी.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "लाल",
+   "t": "laal",
+   "kind": "word",
+   "unit": "Colours",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-लाल.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "हिरवा",
+   "t": "hirvaa",
+   "kind": "word",
+   "unit": "Colours",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-हिरवा.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "निळा",
+   "t": "niLaa",
+   "kind": "word",
+   "unit": "Colours",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-निळा.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "पिवळा",
+   "t": "pivLaa",
+   "kind": "word",
+   "unit": "Colours",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-पिवळा.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "पांढरा",
+   "t": "paandhraa",
+   "kind": "word",
+   "unit": "Colours",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-पांढरा.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "काळा",
+   "t": "kaaLaa",
+   "kind": "word",
+   "unit": "Colours",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-काळा.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "नारिंगी",
+   "t": "naaringee",
+   "kind": "word",
+   "unit": "Colours",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-नारिंगी.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "या",
+   "t": "yaa",
+   "kind": "word",
+   "unit": "Action words",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-या.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "जा",
+   "t": "jaa",
+   "kind": "word",
+   "unit": "Action words",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-जा.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "खा",
+   "t": "khaa",
+   "kind": "word",
+   "unit": "Action words",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-खा.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "पी",
+   "t": "pee",
+   "kind": "word",
+   "unit": "Action words",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-पी.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "बघ",
+   "t": "bagh",
+   "kind": "word",
+   "unit": "Action words",
+   "commons": [
+    "File:LL-Q1571 (mar)-नीलिमा रास्ते-बघ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "कर",
+   "t": "kar",
+   "kind": "word",
+   "unit": "Action words",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "बसा",
+   "t": "basaa",
+   "kind": "word",
+   "unit": "Action words",
+   "commons": [
+    "File:LL-Q1571 (mar)-JayashreeVI-बसा.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "हवे",
+   "t": "have",
+   "kind": "word",
+   "unit": "Action words",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "नको",
+   "t": "nako",
+   "kind": "word",
+   "unit": "Action words",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "माहीत आहे",
+   "t": "maaheet aahe",
+   "kind": "word",
+   "unit": "Action words",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "काय",
+   "t": "kaay",
+   "kind": "word",
+   "unit": "Questions and places",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-काय.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "कोण",
+   "t": "koN",
+   "kind": "word",
+   "unit": "Questions and places",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-कोण.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "कुठे",
+   "t": "kuThe",
+   "kind": "word",
+   "unit": "Questions and places",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-कुठे.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "केव्हा",
+   "t": "kevhaa",
+   "kind": "word",
+   "unit": "Questions and places",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-केव्हा.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "किती",
+   "t": "kitee",
+   "kind": "word",
+   "unit": "Questions and places",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "का?",
+   "t": "kaa?",
+   "kind": "word",
+   "unit": "Questions and places",
+   "commons": [
+    "File:LL-Q1571 (mar)-नंदिनी रानडे-का.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "उजवीकडे",
+   "t": "ujveekaDe",
+   "kind": "word",
+   "unit": "Questions and places",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "डावीकडे",
+   "t": "Daaveekade",
+   "kind": "word",
+   "unit": "Questions and places",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "सरळ",
+   "t": "saraL",
+   "kind": "word",
+   "unit": "Questions and places",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-सरळ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "इथे",
+   "t": "ithe",
+   "kind": "word",
+   "unit": "Questions and places",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-इथे.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "तिथे",
+   "t": "tithe",
+   "kind": "word",
+   "unit": "Questions and places",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-तिथे.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "दुकान",
+   "t": "dukaan",
+   "kind": "word",
+   "unit": "Questions and places",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-दुकान.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "सोमवार",
+   "t": "somvaar",
+   "kind": "word",
+   "unit": "Days and time",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-सोमवार.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "मंगळवार",
+   "t": "mangaLvaar",
+   "kind": "word",
+   "unit": "Days and time",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-मंगळवार.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "बुधवार",
+   "t": "budhvaar",
+   "kind": "word",
+   "unit": "Days and time",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-बुधवार.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "गुरुवार",
+   "t": "guruvaar",
+   "kind": "word",
+   "unit": "Days and time",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-गुरुवार.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "शुक्रवार",
+   "t": "shukravaar",
+   "kind": "word",
+   "unit": "Days and time",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-शुक्रवार.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "शनिवार",
+   "t": "shanivaar",
+   "kind": "word",
+   "unit": "Days and time",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-शनिवार.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "रविवार",
+   "t": "ravivaar",
+   "kind": "word",
+   "unit": "Days and time",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-रविवार.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "आज",
+   "t": "aaj",
+   "kind": "word",
+   "unit": "Days and time",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-आज.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "उद्या",
+   "t": "udyaa",
+   "kind": "word",
+   "unit": "Days and time",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-उद्या.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "काल",
+   "t": "kaal",
+   "kind": "word",
+   "unit": "Days and time",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-काल.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "सकाळ",
+   "t": "sakaaL",
+   "kind": "word",
+   "unit": "Days and time",
+   "commons": [
+    "File:LL-Q1571 (mar)-SangeetaRH-सकाळ.wav",
+    "File:LL-Q1571 (mar)-Ujjwala Barve-सकाळ.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "रात्र",
+   "t": "raatra",
+   "kind": "word",
+   "unit": "Days and time",
+   "commons": [
+    "File:LL-Q1571 (mar)-Manjusha Gore-रात्र.wav",
+    "File:LL-Q1571 (mar)-Aynier12-रात्र.wav"
+   ],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "मला पाणी हवे आहे",
+   "t": "malaa paaNee have aahe",
+   "kind": "sen",
+   "unit": "Real conversations",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "हे कितीला आहे?",
+   "t": "he kiteelaa aahe?",
+   "kind": "sen",
+   "unit": "Real conversations",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "दुकान कुठे आहे?",
+   "t": "dukaan kuThe aahe?",
+   "kind": "sen",
+   "unit": "Real conversations",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "जेवण झाले का?",
+   "t": "jevaN jhaale kaa?",
+   "kind": "sen",
+   "unit": "Real conversations",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "मला थोडी मराठी येते",
+   "t": "malaa thoDee maraaThee yete",
+   "kind": "sen",
+   "unit": "Real conversations",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "तुम्हाला मराठी येते का?",
+   "t": "tumhaalaa maraaThee yete kaa?",
+   "kind": "sen",
+   "unit": "Real conversations",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "थोडे हळू बोला",
+   "t": "thoDe haLoo bolaa",
+   "kind": "sen",
+   "unit": "Real conversations",
+   "commons": [],
+   "corpus_hits": 0,
+   "sentence_exact": 0
+  },
+  {
+   "k": "या, बसा",
+   "t": "yaa, basaa",
    "kind": "sen",
    "unit": "Real conversations",
    "commons": [],
