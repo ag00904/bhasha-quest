@@ -1,8 +1,6 @@
 name: Audio coverage scan
 on:
   workflow_dispatch:
-  push:
-    paths: ['tools/audio_scan.py', '.github/workflows/audio-scan.yml']
 permissions:
   contents: write
 jobs:

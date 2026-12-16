@@ -2,7 +2,7 @@ name: Build audio from native recordings
 on:
   workflow_dispatch:
   push:
-    paths: ['tools/audio_build.py', '.github/workflows/audio-build.yml']
+    paths: ['tools/audio_build.py', 'tools/audio_scan.py', '.github/workflows/audio-build.yml']
 permissions:
   contents: write
 jobs:
@@ -14,6 +14,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: python tools/audio_scan.py
       - run: python tools/audio_build.py
       - name: Commit audio
         run: |
