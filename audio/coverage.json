@@ -69,8 +69,8 @@
    "kind": "let",
    "unit": "Vowels",
    "commons": [
-    "File:LL-Q33673 (kan)-Ashoka KG-ಎ.wav",
     "File:LL-Q33673 (kan)-Shilpa Bhat N H-ಎ.wav",
+    "File:LL-Q33673 (kan)-Ashoka KG-ಎ.wav",
     "File:LL-Q33673 (kan)-Shruthi D S-ಎ.wav"
    ],
    "corpus_hits": 2,
@@ -1688,8 +1688,8 @@
    "kind": "word",
    "unit": "Questions and places",
    "commons": [
-    "File:LL-Q33673 (kan)-Shruthi D S-ಯಾರು.wav",
-    "File:LL-Q33673 (kan)-Shilpa Bhat N H-ಯಾರು.wav"
+    "File:LL-Q33673 (kan)-Shilpa Bhat N H-ಯಾರು.wav",
+    "File:LL-Q33673 (kan)-Shruthi D S-ಯಾರು.wav"
    ],
    "corpus_hits": 0,
    "sentence_exact": 0
@@ -2025,8 +2025,8 @@
     "File:LL-Q8097 (tel)-Tmamatha-ఆ.wav",
     "File:LL-Q8097 (tel)-Jithu EnrichIndegi-ఆ.wav",
     "File:LL-Q8097 (tel)-Pavani916-ఆ.wav",
-    "File:LL-Q8097 (tel)-Kasyap-ఆ.wav",
     "File:LL-Q8097 (tel)-Baswameenakshi-ఆ.wav",
+    "File:LL-Q8097 (tel)-Kasyap-ఆ.wav",
     "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-ఆ.wav",
     "File:LL-Q8097 (tel)-V Bhavya-ఆ.wav",
     "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-ఆ.wav"
@@ -2057,8 +2057,8 @@
     "File:LL-Q8097 (tel)-Tmamatha-ఈ.wav",
     "File:LL-Q8097 (tel)-Divya4232-వాల్-ఈ.wav",
     "File:LL-Q8097 (tel)-V Bhavya-ఈ.wav",
-    "File:LL-Q8097 (tel)-Jithu EnrichIndegi-ఈ.wav",
     "File:LL-Q8097 (tel)-Bhuvanaalla-ఈ.wav",
+    "File:LL-Q8097 (tel)-Jithu EnrichIndegi-ఈ.wav",
     "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-ఈ.wav"
    ],
    "corpus_hits": 396,
@@ -2105,9 +2105,7 @@
    "t": "e",
    "kind": "let",
    "unit": "Vowels",
-   "commons": [
-    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-ఎ.wav"
-   ],
+   "commons": [],
    "corpus_hits": 4,
    "sentence_exact": 0
   },
@@ -2122,8 +2120,8 @@
     "File:LL-Q8097 (tel)-Baswameenakshi-ఏ.wav",
     "File:LL-Q8097 (tel)-V Bhavya-ఏ.wav",
     "File:LL-Q8097 (tel)-Kasyap-ఏ.wav",
-    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-ఏ.wav",
-    "File:LL-Q8097 (tel)-V Bhavya-లోమో ఎల్ సి-ఏ.wav"
+    "File:LL-Q8097 (tel)-V Bhavya-లోమో ఎల్ సి-ఏ.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-ఏ.wav"
    ],
    "corpus_hits": 22,
    "sentence_exact": 0
@@ -2331,9 +2329,9 @@
    "kind": "let",
    "unit": "Consonants 2",
    "commons": [
+    "File:LL-Q8097 (tel)-Kasyap-ట.wav",
     "File:LL-Q8097 (tel)-V Bhavya-ట.wav",
-    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-ట.wav",
-    "File:LL-Q8097 (tel)-Kasyap-ట.wav"
+    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-ట.wav"
    ],
    "corpus_hits": 0,
    "sentence_exact": 0
@@ -2429,7 +2427,11 @@
    "t": "dha",
    "kind": "let",
    "unit": "Consonants 2",
-   "commons": [],
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-ధ.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-ధ.wav",
+    "File:LL-Q8097 (tel)-Kasyap-ధ.wav"
+   ],
    "corpus_hits": 0,
    "sentence_exact": 0
   },
@@ -2592,8 +2594,8 @@
    "kind": "let",
    "unit": "Consonants 3",
    "commons": [
-    "File:LL-Q8097 (tel)-V Bhavya-స.wav",
     "File:LL-Q8097 (tel)-Dollyrajupslp-స.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-స.wav",
     "File:LL-Q8097 (tel)-V Bhavya-అనుబంధం-ఇంటిపేర్లు-స.wav"
    ],
    "corpus_hits": 3,
@@ -2782,8 +2784,8 @@
    "commons": [
     "File:LL-Q8097 (tel)-Baswameenakshi-మా.wav",
     "File:LL-Q8097 (tel)-V Bhavya-మా.wav",
-    "File:LL-Q8097 (tel)-Tmamatha-మా.wav",
-    "File:LL-Q8097 (tel)-Mounika Mudigonda-మా.wav"
+    "File:LL-Q8097 (tel)-Mounika Mudigonda-మా.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-మా.wav"
    ],
    "corpus_hits": 12,
    "sentence_exact": 0
@@ -2796,10 +2798,10 @@
    "commons": [
     "File:LL-Q8097 (tel)-Bhuvanaalla-నీ.wav",
     "File:LL-Q8097 (tel)-Mounika Mudigonda-నీ.wav",
-    "File:LL-Q8097 (tel)-Baswameenakshi-నీ.wav",
-    "File:LL-Q8097 (tel)-Jithu EnrichIndegi-నీ.wav",
     "File:LL-Q8097 (tel)-Tmamatha-నీ.wav",
     "File:LL-Q8097 (tel)-V Bhavya-నీ.wav",
+    "File:LL-Q8097 (tel)-Baswameenakshi-నీ.wav",
+    "File:LL-Q8097 (tel)-Jithu EnrichIndegi-నీ.wav",
     "File:LL-Q8097 (tel)-Pavani916-నీ.wav",
     "File:LL-Q8097 (tel)-Kasyap-నీ.wav"
    ],
@@ -3150,8 +3152,8 @@
    "commons": [
     "File:LL-Q8097 (tel)-V Bhavya-తెలియదు.wav",
     "File:LL-Q8097 (tel)-Jaganeddala-తెలియదు.wav",
-    "File:LL-Q8097 (tel)-Tmamatha-తెలియదు.wav",
-    "File:LL-Q8097 (tel)-N Lakshmi devi-తెలియదు.wav"
+    "File:LL-Q8097 (tel)-N Lakshmi devi-తెలియదు.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-తెలియదు.wav"
    ],
    "corpus_hits": 7,
    "sentence_exact": 0
@@ -3321,8 +3323,8 @@
     "File:LL-Q8097 (tel)-Mounika Mudigonda-నాలుగు.wav",
     "File:LL-Q8097 (tel)-V Bhavya-నాలుగు.wav",
     "File:LL-Q8097 (tel)-N Lakshmi devi-నాలుగు.wav",
-    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-నాలుగు.wav",
     "File:LL-Q8097 (tel)-Jaganeddala-నాలుగు.wav",
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-నాలుగు.wav",
     "File:LL-Q8097 (tel)-Tmamatha-నాలుగు.wav",
     "File:LL-Q8097 (tel)-Pavani916-నాలుగు.wav"
    ],
@@ -3337,8 +3339,8 @@
    "commons": [
     "File:LL-Q8097 (tel)-V Bhavya-ఐదు.wav",
     "File:LL-Q8097 (tel)-Jaganeddala-ఐదు.wav",
-    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-ఐదు.wav",
-    "File:LL-Q8097 (tel)-Tmamatha-ఐదు.wav"
+    "File:LL-Q8097 (tel)-Tmamatha-ఐదు.wav",
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-ఐదు.wav"
    ],
    "corpus_hits": 16,
    "sentence_exact": 0
@@ -3405,8 +3407,8 @@
    "unit": "Counting 1–10",
    "commons": [
     "File:LL-Q8097 (tel)-Jaganeddala-పది.wav",
-    "File:LL-Q8097 (tel)-Tmamatha-పది.wav",
     "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-పది.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-పది.wav",
     "File:LL-Q8097 (tel)-V Bhavya-పది.wav"
    ],
    "corpus_hits": 12,
@@ -3418,14 +3420,14 @@
    "kind": "word",
    "unit": "Me and you",
    "commons": [
-    "File:LL-Q8097 (tel)-Tmamatha-నేను.wav",
     "File:LL-Q8097 (tel)-V Bhavya-నేను.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-నేను.wav",
     "File:LL-Q8097 (tel)-Divya4232-నేను.wav",
     "File:LL-Q8097 (tel)-Pravallika16-నేను.wav",
     "File:LL-Q8097 (tel)-Mounika Mudigonda-నేను.wav",
+    "File:LL-Q8097 (tel)-Kasyap-నేను.wav",
     "File:LL-Q8097 (tel)-Jithu EnrichIndegi-నేను.wav",
     "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-నేను.wav",
-    "File:LL-Q8097 (tel)-Kasyap-నేను.wav",
     "File:LL-Q8097 (tel)-Bhuvanaalla-నేను.wav",
     "File:LL-Q8097 (tel)-Baswameenakshi-నేను.wav"
    ],
@@ -3491,8 +3493,8 @@
     "File:LL-Q8097 (tel)-Tmamatha-అతను.wav",
     "File:LL-Q8097 (tel)-Pravallika16-అతను.wav",
     "File:LL-Q8097 (tel)-V Bhavya-అతను.wav",
-    "File:LL-Q8097 (tel)-N Lakshmi devi-అతను.wav",
-    "File:LL-Q8097 (tel)-Mounika Mudigonda-అతను.wav"
+    "File:LL-Q8097 (tel)-Mounika Mudigonda-అతను.wav",
+    "File:LL-Q8097 (tel)-N Lakshmi devi-అతను.wav"
    ],
    "corpus_hits": 13,
    "sentence_exact": 0
@@ -3536,12 +3538,12 @@
    "kind": "word",
    "unit": "Me and you",
    "commons": [
-    "File:LL-Q8097 (tel)-Mounika Mudigonda-ఇది.wav",
     "File:LL-Q8097 (tel)-Pavani916-ఇది.wav",
+    "File:LL-Q8097 (tel)-Mounika Mudigonda-ఇది.wav",
     "File:LL-Q8097 (tel)-Kasyap-ఇది.wav",
-    "File:LL-Q8097 (tel)-V Bhavya-ఇది.wav",
     "File:LL-Q8097 (tel)-Tmamatha-ఇది.wav",
     "File:LL-Q8097 (tel)-Baswameenakshi-ఇది.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-ఇది.wav",
     "File:LL-Q8097 (tel)-Bhuvanaalla-ఇది.wav"
    ],
    "corpus_hits": 165,
@@ -3569,8 +3571,8 @@
    "kind": "word",
    "unit": "Family",
    "commons": [
-    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-అమ్మ.wav",
     "File:LL-Q8097 (tel)-Vjsuseela-అమ్మ.wav",
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-అమ్మ.wav",
     "File:LL-Q8097 (tel)-V Bhavya-అమ్మ.wav"
    ],
    "corpus_hits": 2,
@@ -3595,10 +3597,10 @@
    "commons": [
     "File:LL-Q8097 (tel)-V Bhavya-అన్న.wav",
     "File:LL-Q8097 (tel)-Pravallika16-అన్న.wav",
-    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-అన్న.wav",
     "File:LL-Q8097 (tel)-Pavani916-అన్న.wav",
     "File:LL-Q8097 (tel)-Tmamatha-అన్న.wav",
     "File:LL-Q8097 (tel)-Jaganeddala-అన్న.wav",
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-అన్న.wav",
     "File:LL-Q8097 (tel)-Divya4232-అన్న.wav"
    ],
    "corpus_hits": 6,
@@ -3623,9 +3625,9 @@
    "kind": "word",
    "unit": "Family",
    "commons": [
-    "File:LL-Q8097 (tel)-Kasyap-తమ్ముడు.wav",
     "File:LL-Q8097 (tel)-Divya4232-తమ్ముడు.wav",
-    "File:LL-Q8097 (tel)-V Bhavya-తమ్ముడు.wav"
+    "File:LL-Q8097 (tel)-V Bhavya-తమ్ముడు.wav",
+    "File:LL-Q8097 (tel)-Kasyap-తమ్ముడు.wav"
    ],
    "corpus_hits": 4,
    "sentence_exact": 0
@@ -3740,9 +3742,9 @@
     "File:LL-Q8097 (tel)-Kasyap-పాలు.wav",
     "File:LL-Q8097 (tel)-V Bhavya-పాలు.wav",
     "File:LL-Q8097 (tel)-Pravallika16-పాలు.wav",
+    "File:LL-Q8097 (tel)-ప్రశాంతి-పాలు.wav",
     "File:LL-Q8097 (tel)-Divya4232-పాలు.wav",
-    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-పాలు.wav",
-    "File:LL-Q8097 (tel)-ప్రశాంతి-పాలు.wav"
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-పాలు.wav"
    ],
    "corpus_hits": 3,
    "sentence_exact": 0
@@ -3795,7 +3797,9 @@
    "t": "Tee",
    "kind": "word",
    "unit": "Food and drink",
-   "commons": [],
+   "commons": [
+    "File:LL-Q8097 (tel)-V Bhavya-టీ.wav"
+   ],
    "corpus_hits": 0,
    "sentence_exact": 0
   },
@@ -3832,8 +3836,8 @@
    "kind": "word",
    "unit": "Food and drink",
    "commons": [
-    "File:LL-Q8097 (tel)-Divya4232-ఉప్పు.wav",
     "File:LL-Q8097 (tel)-V Bhavya-ఉప్పు.wav",
+    "File:LL-Q8097 (tel)-Divya4232-ఉప్పు.wav",
     "File:LL-Q8097 (tel)-ప్రశాంతి-ఉప్పు.wav",
     "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-ఉప్పు.wav"
    ],
@@ -3872,8 +3876,8 @@
    "kind": "word",
    "unit": "Food and drink",
    "commons": [
-    "File:LL-Q8097 (tel)-V Bhavya-రొట్టె.wav",
     "File:LL-Q8097 (tel)-Jaganeddala-రొట్టె.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-రొట్టె.wav",
     "File:LL-Q8097 (tel)-Pavani916-రొట్టె.wav",
     "File:LL-Q8097 (tel)-ప్రశాంతి-రొట్టె.wav",
     "File:LL-Q8097 (tel)-Tmamatha-రొట్టె.wav",
@@ -4156,8 +4160,8 @@
    "kind": "word",
    "unit": "Questions and places",
    "commons": [
-    "File:LL-Q8097 (tel)-Jishnu12684-ఎప్పుడు.wav",
     "File:LL-Q8097 (tel)-V Bhavya-ఎప్పుడు.wav",
+    "File:LL-Q8097 (tel)-Jishnu12684-ఎప్పుడు.wav",
     "File:LL-Q8097 (tel)-Jithu EnrichIndegi-ఎప్పుడు.wav",
     "File:LL-Q8097 (tel)-Kasyap-ఎప్పుడు.wav",
     "File:LL-Q8097 (tel)-Bhuvanaalla-ఎప్పుడు.wav"
@@ -4244,8 +4248,8 @@
    "commons": [
     "File:LL-Q8097 (tel)-V Bhavya-అక్కడ.wav",
     "File:LL-Q8097 (tel)-Baswameenakshi-అక్కడ.wav",
-    "File:LL-Q8097 (tel)-Tmamatha-అక్కడ.wav",
     "File:LL-Q8097 (tel)-Pavani916-అక్కడ.wav",
+    "File:LL-Q8097 (tel)-Tmamatha-అక్కడ.wav",
     "File:LL-Q8097 (tel)-Mounika Mudigonda-అక్కడ.wav"
    ],
    "corpus_hits": 10,
@@ -4347,8 +4351,8 @@
    "unit": "Days and time",
    "commons": [
     "File:LL-Q8097 (tel)-Divya4232-ఆదివారం.wav",
-    "File:LL-Q8097 (tel)-V Bhavya-ఆదివారం.wav",
-    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-ఆదివారం.wav"
+    "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-ఆదివారం.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-ఆదివారం.wav"
    ],
    "corpus_hits": 5,
    "sentence_exact": 0
@@ -4410,8 +4414,8 @@
    "kind": "word",
    "unit": "Days and time",
    "commons": [
-    "File:LL-Q8097 (tel)-V Bhavya-రాత్రి.wav",
     "File:LL-Q8097 (tel)-వీరభద్రుడు (Veeven)-రాత్రి.wav",
+    "File:LL-Q8097 (tel)-V Bhavya-రాత్రి.wav",
     "File:LL-Q8097 (tel)-Jaganeddala-రాత్రి.wav",
     "File:LL-Q8097 (tel)-Tmamatha-రాత్రి.wav"
    ],

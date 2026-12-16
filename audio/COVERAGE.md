@@ -215,7 +215,7 @@
 | ಸ್ವಲ್ಪ ನಿಧಾನವಾಗಿ ಮಾತಾಡಿ | swalpa nidhaanavaagi maataaDi | 0 | 0 |
 | ಬನ್ನಿ, ಕುಳಿತುಕೊಳ್ಳಿ | banni, kuLitukoLLi | 0 | 0 |
 
-## te: 201 items — Commons word recording: 164 · only inside corpus sentences: 8 · not found: 29
+## te: 201 items — Commons word recording: 165 · only inside corpus sentences: 9 · not found: 27
 
 ### let (97)
 | item | romanized | Commons files | corpus hits |
@@ -227,7 +227,7 @@
 | ఉ | u | 2 | 0 |
 | ఊ | uu | 2 | 0 |
 | ఋ | ru | 2 | 0 |
-| ఎ | e | 1 | 4 |
+| ఎ | e | 0 | 4 |
 | ఏ | ee | 7 | 22 |
 | ఐ | ai | 2 | 3 |
 | ఒ | o | 2 | 0 |
@@ -253,7 +253,7 @@
 | త | ta | 3 | 0 |
 | థ | tha | 2 | 0 |
 | ద | da | 3 | 5 |
-| ధ | dha | 0 | 0 |
+| ధ | dha | 3 | 0 |
 | న | na | 3 | 5 |
 | ప | pa | 3 | 6 |
 | ఫ | pha | 1 | 0 |
@@ -369,7 +369,7 @@
 | భోజనం | bhOjanam | 8 | 3 |
 | అన్నం | annam | 2 | 1 |
 | కాఫీ | kaafee | 3 | 0 |
-| టీ | Tee | 0 | 0 |
+| టీ | Tee | 1 | 0 |
 | పండు | panDu | 4 | 3 |
 | అరటిపండు | araTipanDu | 3 | 0 |
 | ఉప్పు | uppu | 4 | 3 |

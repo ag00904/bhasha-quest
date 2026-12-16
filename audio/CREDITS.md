@@ -479,6 +479,318 @@ Recorder: V Bhavya | CC0 | 0.71s |
 Recorder: V Bhavya | CC0 | 0.68s |
 | te | రాత్రి | [File:LL-Q8097 (tel)-V Bhavya-రాత్రి.wav](https://commons.wikimedia.org/wiki/File:LL-Q8097_(tel)-V_Bhavya-%E0%B0%B0%E0%B0%BE%E0%B0%A4%E0%B1%8D%E0%B0%B0%E0%B0%BF.wav) | Speaker: V Bhavya
 Recorder: V Bhavya | CC0 | 0.75s |
+| mr | अ | [File:LL-Q1571 (mar)-नंदिनी रानडे-अ.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%85.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.51s |
+| mr | आ | [File:LL-Q1571 (mar)-नंदिनी रानडे-आ.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%86.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.60s |
+| mr | इ | [File:LL-Q1571 (mar)-नंदिनी रानडे-इ.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%87.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.42s |
+| mr | ई | [File:LL-Q1571 (mar)-नंदिनी रानडे-ई.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%88.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.55s |
+| mr | उ | [File:LL-Q1571 (mar)-नंदिनी रानडे-उ.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%89.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.60s |
+| mr | ऊ | [File:LL-Q1571 (mar)-नंदिनी रानडे-ऊ.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%8A.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.82s |
+| mr | ऋ | [File:LL-Q1571 (mar)-Manjusha Gore-ऋ.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%8B.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.58s |
+| mr | ए | [File:LL-Q1571 (mar)-नंदिनी रानडे-ए.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%8F.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.63s |
+| mr | ऐ | [File:LL-Q1571 (mar)-नंदिनी रानडे-ऐ.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%90.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.57s |
+| mr | ओ | [File:LL-Q1571 (mar)-नंदिनी रानडे-ओ.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%93.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.71s |
+| mr | औ | [File:LL-Q1571 (mar)-नंदिनी रानडे-औ.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%94.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.57s |
+| mr | अं | [File:LL-Q1571 (mar)-नंदिनी रानडे-अं.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%85%E0%A4%82.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.63s |
+| mr | अः | [File:LL-Q1571 (mar)-Manjusha Gore-अः.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%85%E0%A4%83.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.52s |
+| mr | ॲ | [File:LL-Q1571 (mar)-Manjusha Gore-ॲ.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A5%B2.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.45s |
+| mr | ऑ | [File:LL-Q1571 (mar)-Manjusha Gore-ऑ.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%91.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.44s |
+| mr | क | [File:LL-Q1571 (mar)-नंदिनी रानडे-क.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%95.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.56s |
+| mr | ख | [File:LL-Q1571 (mar)-नंदिनी रानडे-ख.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%96.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.73s |
+| mr | ग | [File:LL-Q1571 (mar)-नंदिनी रानडे-ग.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%97.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.64s |
+| mr | घ | [File:LL-Q1571 (mar)-नंदिनी रानडे-घ.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%98.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.69s |
+| mr | ङ | [File:LL-Q1571 (mar)-Manjusha Gore-ङ.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%99.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.58s |
+| mr | च | [File:LL-Q1571 (mar)-नंदिनी रानडे-च.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%9A.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.61s |
+| mr | छ | [File:LL-Q1571 (mar)-नंदिनी रानडे-छ.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%9B.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.63s |
+| mr | ज | [File:LL-Q1571 (mar)-नंदिनी रानडे-ज.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%9C.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.63s |
+| mr | झ | [File:LL-Q1571 (mar)-नंदिनी रानडे-झ.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%9D.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.69s |
+| mr | ञ | [File:LL-Q1571 (mar)-Manjusha Gore-ञ.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%9E.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.58s |
+| mr | ट | [File:LL-Q1571 (mar)-नंदिनी रानडे-ट.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%9F.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.57s |
+| mr | ठ | [File:LL-Q1571 (mar)-नंदिनी रानडे-ठ.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A0.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.53s |
+| mr | ड | [File:LL-Q1571 (mar)-नंदिनी रानडे-ड.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A1.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.60s |
+| mr | ढ | [File:LL-Q1571 (mar)-नंदिनी रानडे-ढ.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A2.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.71s |
+| mr | ण | [File:LL-Q1571 (mar)-नंदिनी रानडे-ण.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A3.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.70s |
+| mr | त | [File:LL-Q1571 (mar)-नंदिनी रानडे-त.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A4.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.62s |
+| mr | थ | [File:LL-Q1571 (mar)-नंदिनी रानडे-थ.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A5.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.55s |
+| mr | द | [File:LL-Q1571 (mar)-नंदिनी रानडे-द.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A6.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.63s |
+| mr | ध | [File:LL-Q1571 (mar)-नंदिनी रानडे-ध.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A7.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.64s |
+| mr | न | [File:LL-Q1571 (mar)-नंदिनी रानडे-न.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A8.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.64s |
+| mr | प | [File:LL-Q1571 (mar)-नंदिनी रानडे-प.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%AA.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.64s |
+| mr | फ | [File:LL-Q1571 (mar)-नंदिनी रानडे-फ.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%AB.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.71s |
+| mr | ब | [File:LL-Q1571 (mar)-नंदिनी रानडे-ब.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%AC.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.68s |
+| mr | भ | [File:LL-Q1571 (mar)-नंदिनी रानडे-भ.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%AD.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.81s |
+| mr | म | [File:LL-Q1571 (mar)-नंदिनी रानडे-म.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%AE.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.66s |
+| mr | य | [File:LL-Q1571 (mar)-नंदिनी रानडे-य.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%AF.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.84s |
+| mr | र | [File:LL-Q1571 (mar)-नंदिनी रानडे-र.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B0.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.66s |
+| mr | ल | [File:LL-Q1571 (mar)-नंदिनी रानडे-ल.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B2.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.67s |
+| mr | व | [File:LL-Q1571 (mar)-नंदिनी रानडे-व.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B5.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.61s |
+| mr | श | [File:LL-Q1571 (mar)-नंदिनी रानडे-श.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B6.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.67s |
+| mr | ष | [File:LL-Q1571 (mar)-Manjusha Gore-ष.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B7.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.67s |
+| mr | स | [File:LL-Q1571 (mar)-नंदिनी रानडे-स.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B8.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.80s |
+| mr | ह | [File:LL-Q1571 (mar)-नंदिनी रानडे-ह.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B9.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.63s |
+| mr | ळ | [File:LL-Q1571 (mar)-नंदिनी रानडे-ळ.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B3.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.59s |
+| mr | क्ष | [File:LL-Q1571 (mar)-नंदिनी रानडे-क्ष.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%95%E0%A5%8D%E0%A4%B7.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.63s |
+| mr | ज्ञ | [File:LL-Q1571 (mar)-नंदिनी रानडे-ज्ञ.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%9C%E0%A5%8D%E0%A4%9E.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.87s |
+| mr | का | [File:LL-Q1571 (mar)-नंदिनी रानडे-का.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%95%E0%A4%BE.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.60s |
+| mr | कि | [File:LL-Q1571 (mar)-नंदिनी रानडे-कि.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%95%E0%A4%BF.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.48s |
+| mr | की | [File:LL-Q1571 (mar)-नंदिनी रानडे-की.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%95%E0%A5%80.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.63s |
+| mr | कु | [File:LL-Q1571 (mar)-नंदिनी रानडे-कु.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%95%E0%A5%81.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.48s |
+| mr | कू | [File:LL-Q1571 (mar)-नंदिनी रानडे-कू.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%95%E0%A5%82.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.78s |
+| mr | के | [File:LL-Q1571 (mar)-नंदिनी रानडे-के.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%95%E0%A5%87.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.68s |
+| mr | कै | [File:LL-Q1571 (mar)-नंदिनी रानडे-कै.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%95%E0%A5%88.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.68s |
+| mr | को | [File:LL-Q1571 (mar)-नंदिनी रानडे-को.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%95%E0%A5%8B.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.63s |
+| mr | कौ | [File:LL-Q1571 (mar)-नंदिनी रानडे-कौ.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%95%E0%A5%8C.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.64s |
+| mr | कं | [File:LL-Q1571 (mar)-नंदिनी रानडे-कं.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%95%E0%A4%82.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.61s |
+| mr | मा | [File:LL-Q1571 (mar)-नंदिनी रानडे-मा.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%AE%E0%A4%BE.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.71s |
+| mr | नी | [File:LL-Q1571 (mar)-नंदिनी रानडे-नी.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A8%E0%A5%80.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.75s |
+| mr | रु | [File:LL-Q1571 (mar)-नंदिनी रानडे-रु.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B0%E0%A5%81.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.59s |
+| mr | बे | [File:LL-Q1571 (mar)-नंदिनी रानडे-बे.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%AC%E0%A5%87.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.79s |
+| mr | टो | [File:LL-Q1571 (mar)-नंदिनी रानडे-टो.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%9F%E0%A5%8B.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.60s |
+| mr | हू | [File:LL-Q1571 (mar)-नंदिनी रानडे-हू.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B9%E0%A5%82.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.75s |
+| mr | पै | [File:LL-Q1571 (mar)-नंदिनी रानडे-पै.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%AA%E0%A5%88.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.59s |
+| mr | गि | [File:LL-Q1571 (mar)-नंदिनी रानडे-गि.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%97%E0%A4%BF.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.53s |
+| mr | दो | [File:LL-Q1571 (mar)-नंदिनी रानडे-दो.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A6%E0%A5%8B.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.75s |
+| mr | ली | [File:LL-Q1571 (mar)-नंदिनी रानडे-ली.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B2%E0%A5%80.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.76s |
+| mr | वे | [File:LL-Q1571 (mar)-नंदिनी रानडे-वे.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B5%E0%A5%87.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.75s |
+| mr | सौ | [File:LL-Q1571 (mar)-नंदिनी रानडे-सौ.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B8%E0%A5%8C.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.60s |
+| mr | नमस्कार | [File:LL-Q1571 (mar)-Manjusha Gore-नमस्कार.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%BE%E0%A4%B0.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.94s |
+| mr | हो | [File:LL-Q1571 (mar)-नंदिनी रानडे-हो.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B9%E0%A5%8B.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.63s |
+| mr | नाही | [File:LL-Q1571 (mar)-Manjusha Gore-नाही.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%A8%E0%A4%BE%E0%A4%B9%E0%A5%80.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.74s |
+| mr | १ | [File:LL-Q1571 (mar)-Ujjwala (Ujjwala Barve)-१.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Ujjwala_(Ujjwala_Barve)-%E0%A5%A7.wav) | Speaker: Ujjwala
+Recorder: Ujjwala Barve | CC BY-SA 4.0 | 0.51s |
+| mr | २ | [File:LL-Q1571 (mar)-Vj18081991-ओशनसॅट-२.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Vj18081991-%E0%A4%93%E0%A4%B6%E0%A4%A8%E0%A4%B8%E0%A5%85%E0%A4%9F-%E0%A5%A8.wav) | Speaker: Vj18081991
+Recorder: Vj18081991 | CC BY-SA 4.0 | 1.67s |
+| mr | ३ | [File:LL-Q1571 (mar)-Manjusha Gore-३.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A5%A9.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.54s |
+| mr | ४ | [File:LL-Q1571 (mar)-Manjusha Gore-४.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A5%AA.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.59s |
+| mr | ५ | [File:LL-Q1571 (mar)-Ujjwala (Ujjwala Barve)-५.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Ujjwala_(Ujjwala_Barve)-%E0%A5%AB.wav) | Speaker: Ujjwala
+Recorder: Ujjwala Barve | CC BY-SA 4.0 | 0.53s |
+| mr | ६ | [File:LL-Q1571 (mar)-Neelima64-यूटीसी-६.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Neelima64-%E0%A4%AF%E0%A5%82%E0%A4%9F%E0%A5%80%E0%A4%B8%E0%A5%80-%E0%A5%AC.wav) | Speaker: Neelima64
+Recorder: Neelima64 | CC BY-SA 4.0 | 1.93s |
+| mr | ९ | [File:LL-Q1571 (mar)-Neelima64-यूटीसी-९.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Neelima64-%E0%A4%AF%E0%A5%82%E0%A4%9F%E0%A5%80%E0%A4%B8%E0%A5%80-%E0%A5%AF.wav) | Speaker: Neelima64
+Recorder: Neelima64 | CC BY-SA 4.0 | 1.55s |
+| mr | एक | [File:LL-Q1571 (mar)-नंदिनी रानडे-एक.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%8F%E0%A4%95.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.76s |
+| mr | दोन | [File:LL-Q1571 (mar)-नंदिनी रानडे-दोन.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A6%E0%A5%8B%E0%A4%A8.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.98s |
+| mr | तीन | [File:LL-Q1571 (mar)-नंदिनी रानडे-तीन.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A4%E0%A5%80%E0%A4%A8.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.85s |
+| mr | चार | [File:LL-Q1571 (mar)-नंदिनी रानडे-चार.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%9A%E0%A4%BE%E0%A4%B0.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.92s |
+| mr | पाच | [File:LL-Q1571 (mar)-नंदिनी रानडे-पाच.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%AA%E0%A4%BE%E0%A4%9A.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.87s |
+| mr | सहा | [File:LL-Q1571 (mar)-नंदिनी रानडे-सहा.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B8%E0%A4%B9%E0%A4%BE.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.77s |
+| mr | सात | [File:LL-Q1571 (mar)-नंदिनी रानडे-सात.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B8%E0%A4%BE%E0%A4%A4.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.83s |
+| mr | आठ | [File:LL-Q1571 (mar)-नंदिनी रानडे-आठ.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%86%E0%A4%A0.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.74s |
+| mr | नऊ | [File:LL-Q1571 (mar)-नंदिनी रानडे-नऊ.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A8%E0%A4%8A.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.80s |
+| mr | दहा | [File:LL-Q1571 (mar)-नंदिनी रानडे-दहा.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A6%E0%A4%B9%E0%A4%BE.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.74s |
+| mr | मी | [File:LL-Q1571 (mar)-Manjusha Gore-मी.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AE%E0%A5%80.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.55s |
+| mr | तू | [File:LL-Q1571 (mar)-नंदिनी रानडे-तू.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A4%E0%A5%82.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.71s |
+| mr | तुम्ही | [File:LL-Q1571 (mar)-Manjusha Gore-तुम्ही.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%A4%E0%A5%81%E0%A4%AE%E0%A5%8D%E0%A4%B9%E0%A5%80.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.89s |
+| mr | आम्ही | [File:LL-Q1571 (mar)-Manjusha Gore-आम्ही.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%86%E0%A4%AE%E0%A5%8D%E0%A4%B9%E0%A5%80.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.60s |
+| mr | तो | [File:LL-Q1571 (mar)-नंदिनी रानडे-तो.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A4%E0%A5%8B.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.60s |
+| mr | ती | [File:LL-Q1571 (mar)-नंदिनी रानडे-ती.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A4%E0%A5%80.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.65s |
+| mr | ते | [File:LL-Q1571 (mar)-नंदिनी रानडे-ते.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A4%E0%A5%87.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.60s |
+| mr | हे | [File:LL-Q1571 (mar)-नंदिनी रानडे-हे.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B9%E0%A5%87.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.68s |
+| mr | आई | [File:LL-Q1571 (mar)-Manjusha Gore-आई.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%86%E0%A4%88.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.69s |
+| mr | बाबा | [File:LL-Q1571 (mar)-SangeetaRH-बाबा.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-SangeetaRH-%E0%A4%AC%E0%A4%BE%E0%A4%AC%E0%A4%BE.wav) | Speaker: SangeetaRH
+Recorder: SangeetaRH | CC BY-SA 4.0 | 0.69s |
+| mr | भाऊ | [File:LL-Q1571 (mar)-Manjusha Gore-भाऊ.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AD%E0%A4%BE%E0%A4%8A.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.52s |
+| mr | बहीण | [File:LL-Q1571 (mar)-Manjusha Gore-बहीण.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AC%E0%A4%B9%E0%A5%80%E0%A4%A3.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.93s |
+| mr | मुलगा | [File:LL-Q1571 (mar)-Manjusha Gore-मुलगा.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AE%E0%A5%81%E0%A4%B2%E0%A4%97%E0%A4%BE.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.62s |
+| mr | मुलगी | [File:LL-Q1571 (mar)-Manjusha Gore-मुलगी.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AE%E0%A5%81%E0%A4%B2%E0%A4%97%E0%A5%80.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.80s |
+| mr | आजोबा | [File:LL-Q1571 (mar)-Manjusha Gore-आजोबा.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%86%E0%A4%9C%E0%A5%8B%E0%A4%AC%E0%A4%BE.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.76s |
+| mr | आजी | [File:LL-Q1571 (mar)-Manjusha Gore-आजी.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%86%E0%A4%9C%E0%A5%80.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.85s |
+| mr | मित्र | [File:LL-Q1571 (mar)-Manjusha Gore-मित्र.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AE%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%B0.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.87s |
+| mr | घर | [File:LL-Q1571 (mar)-Manjusha Gore-घर.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%98%E0%A4%B0.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.61s |
+| mr | पाणी | [File:LL-Q1571 (mar)-Manjusha Gore-पाणी.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AA%E0%A4%BE%E0%A4%A3%E0%A5%80.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.45s |
+| mr | दूध | [File:LL-Q1571 (mar)-Neelima64-दूध.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Neelima64-%E0%A4%A6%E0%A5%82%E0%A4%A7.wav) | Speaker: Neelima64
+Recorder: Neelima64 | CC BY-SA 4.0 | 0.72s |
+| mr | जेवण | [File:LL-Q1571 (mar)-Manjusha Gore-जेवण.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%9C%E0%A5%87%E0%A4%B5%E0%A4%A3.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 1.00s |
+| mr | भात | [File:LL-Q1571 (mar)-SangeetaRH-भात.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-SangeetaRH-%E0%A4%AD%E0%A4%BE%E0%A4%A4.wav) | Speaker: SangeetaRH
+Recorder: SangeetaRH | CC BY-SA 4.0 | 0.68s |
+| mr | चहा | [File:LL-Q1571 (mar)-Manjusha Gore-चहा.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%9A%E0%A4%B9%E0%A4%BE.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.62s |
+| mr | फळ | [File:LL-Q1571 (mar)-Manjusha Gore-फळ.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AB%E0%A4%B3.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.64s |
+| mr | केळे | [File:LL-Q1571 (mar)-Manjusha Gore-केळे.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%95%E0%A5%87%E0%A4%B3%E0%A5%87.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.81s |
+| mr | मीठ | [File:LL-Q1571 (mar)-Manjusha Gore-मीठ.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AE%E0%A5%80%E0%A4%A0.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.90s |
+| mr | साखर | [File:LL-Q1571 (mar)-SangeetaRH-साखर.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-SangeetaRH-%E0%A4%B8%E0%A4%BE%E0%A4%96%E0%A4%B0.wav) | Speaker: SangeetaRH
+Recorder: SangeetaRH | CC BY-SA 4.0 | 0.89s |
+| mr | भाजी | [File:LL-Q1571 (mar)-SangeetaRH-भाजी.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-SangeetaRH-%E0%A4%AD%E0%A4%BE%E0%A4%9C%E0%A5%80.wav) | Speaker: SangeetaRH
+Recorder: SangeetaRH | CC BY-SA 4.0 | 0.76s |
+| mr | पोळी | [File:LL-Q1571 (mar)-SangeetaRH-पोळी.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-SangeetaRH-%E0%A4%AA%E0%A5%8B%E0%A4%B3%E0%A5%80.wav) | Speaker: SangeetaRH
+Recorder: SangeetaRH | CC BY-SA 4.0 | 0.59s |
+| mr | लाल | [File:LL-Q1571 (mar)-Manjusha Gore-लाल.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B2%E0%A4%BE%E0%A4%B2.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.61s |
+| mr | हिरवा | [File:LL-Q1571 (mar)-Manjusha Gore-हिरवा.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B9%E0%A4%BF%E0%A4%B0%E0%A4%B5%E0%A4%BE.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.87s |
+| mr | निळा | [File:LL-Q1571 (mar)-Manjusha Gore-निळा.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%A8%E0%A4%BF%E0%A4%B3%E0%A4%BE.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.62s |
+| mr | पिवळा | [File:LL-Q1571 (mar)-Manjusha Gore-पिवळा.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AA%E0%A4%BF%E0%A4%B5%E0%A4%B3%E0%A4%BE.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.66s |
+| mr | पांढरा | [File:LL-Q1571 (mar)-Manjusha Gore-पांढरा.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AA%E0%A4%BE%E0%A4%82%E0%A4%A2%E0%A4%B0%E0%A4%BE.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 1.11s |
+| mr | काळा | [File:LL-Q1571 (mar)-Manjusha Gore-काळा.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%95%E0%A4%BE%E0%A4%B3%E0%A4%BE.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.54s |
+| mr | नारिंगी | [File:LL-Q1571 (mar)-Manjusha Gore-नारिंगी.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%BF%E0%A4%82%E0%A4%97%E0%A5%80.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 1.25s |
+| mr | या | [File:LL-Q1571 (mar)-नंदिनी रानडे-या.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%AF%E0%A4%BE.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.71s |
+| mr | जा | [File:LL-Q1571 (mar)-नंदिनी रानडे-जा.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%9C%E0%A4%BE.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.65s |
+| mr | खा | [File:LL-Q1571 (mar)-नंदिनी रानडे-खा.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%96%E0%A4%BE.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.53s |
+| mr | पी | [File:LL-Q1571 (mar)-नंदिनी रानडे-पी.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%AA%E0%A5%80.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.72s |
+| mr | बघ | [File:LL-Q1571 (mar)-नीलिमा रास्ते-बघ.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A5%80%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BE_%E0%A4%B0%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87-%E0%A4%AC%E0%A4%98.wav) | Speaker: नीलिमा रास्ते
+Recorder: नीलिमा रास्ते | CC BY-SA 4.0 | 1.10s |
+| mr | बसा | [File:LL-Q1571 (mar)-JayashreeVI-बसा.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-JayashreeVI-%E0%A4%AC%E0%A4%B8%E0%A4%BE.wav) | Speaker: JayashreeVI
+Recorder: JayashreeVI | CC BY-SA 4.0 | 0.78s |
+| mr | काय | [File:LL-Q1571 (mar)-Manjusha Gore-काय.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%95%E0%A4%BE%E0%A4%AF.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.53s |
+| mr | कोण | [File:LL-Q1571 (mar)-Manjusha Gore-कोण.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%95%E0%A5%8B%E0%A4%A3.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.57s |
+| mr | कुठे | [File:LL-Q1571 (mar)-Manjusha Gore-कुठे.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%95%E0%A5%81%E0%A4%A0%E0%A5%87.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.80s |
+| mr | केव्हा | [File:LL-Q1571 (mar)-Manjusha Gore-केव्हा.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%95%E0%A5%87%E0%A4%B5%E0%A5%8D%E0%A4%B9%E0%A4%BE.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.92s |
+| mr | का? | [File:LL-Q1571 (mar)-नंदिनी रानडे-का.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%95%E0%A4%BE.wav) | Speaker: नंदिनी रानडे
+Recorder: नंदिनी रानडे | CC BY-SA 4.0 | 0.60s |
+| mr | सरळ | [File:LL-Q1571 (mar)-Manjusha Gore-सरळ.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B8%E0%A4%B0%E0%A4%B3.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.68s |
+| mr | इथे | [File:LL-Q1571 (mar)-Manjusha Gore-इथे.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%87%E0%A4%A5%E0%A5%87.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.80s |
+| mr | तिथे | [File:LL-Q1571 (mar)-Manjusha Gore-तिथे.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%A4%E0%A4%BF%E0%A4%A5%E0%A5%87.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.67s |
+| mr | दुकान | [File:LL-Q1571 (mar)-Manjusha Gore-दुकान.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%A6%E0%A5%81%E0%A4%95%E0%A4%BE%E0%A4%A8.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.83s |
+| mr | सोमवार | [File:LL-Q1571 (mar)-Manjusha Gore-सोमवार.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B8%E0%A5%8B%E0%A4%AE%E0%A4%B5%E0%A4%BE%E0%A4%B0.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 1.03s |
+| mr | मंगळवार | [File:LL-Q1571 (mar)-Manjusha Gore-मंगळवार.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AE%E0%A4%82%E0%A4%97%E0%A4%B3%E0%A4%B5%E0%A4%BE%E0%A4%B0.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.88s |
+| mr | बुधवार | [File:LL-Q1571 (mar)-Manjusha Gore-बुधवार.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AC%E0%A5%81%E0%A4%A7%E0%A4%B5%E0%A4%BE%E0%A4%B0.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.96s |
+| mr | गुरुवार | [File:LL-Q1571 (mar)-Manjusha Gore-गुरुवार.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%97%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B5%E0%A4%BE%E0%A4%B0.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 1.41s |
+| mr | शुक्रवार | [File:LL-Q1571 (mar)-Manjusha Gore-शुक्रवार.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%B5%E0%A4%BE%E0%A4%B0.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 1.07s |
+| mr | शनिवार | [File:LL-Q1571 (mar)-Manjusha Gore-शनिवार.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B6%E0%A4%A8%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B0.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 1.08s |
+| mr | रविवार | [File:LL-Q1571 (mar)-Manjusha Gore-रविवार.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B0%E0%A4%B5%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B0.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.95s |
+| mr | आज | [File:LL-Q1571 (mar)-Manjusha Gore-आज.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%86%E0%A4%9C.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.60s |
+| mr | उद्या | [File:LL-Q1571 (mar)-Manjusha Gore-उद्या.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%89%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%BE.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.57s |
+| mr | काल | [File:LL-Q1571 (mar)-Manjusha Gore-काल.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%95%E0%A4%BE%E0%A4%B2.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.63s |
+| mr | सकाळ | [File:LL-Q1571 (mar)-SangeetaRH-सकाळ.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-SangeetaRH-%E0%A4%B8%E0%A4%95%E0%A4%BE%E0%A4%B3.wav) | Speaker: SangeetaRH
+Recorder: SangeetaRH | CC BY-SA 4.0 | 1.00s |
+| mr | रात्र | [File:LL-Q1571 (mar)-Manjusha Gore-रात्र.wav](https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B0%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0.wav) | Speaker: Manjusha Gore
+Recorder: Manjusha Gore | CC BY-SA 4.0 | 0.58s |
 
 ## Rejected or failed candidates
 
