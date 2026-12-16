@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Bhasha Quest</title>
-<meta name="claude:search" content="A game-style language learning app for Kannada and Telugu, taught from English or Hindi, in the spirit of Duolingo. Learners move along a winding level map from vowels and consonants to vowel signs, words and real sentences, with learn cards, quizzes, matching, word building, listening, unit tests, hearts, XP, streaks and a timed speed round. Bright yellow and red theme with chunky rounded buttons and a Kannada script chart.">
+<meta name="claude:search" content="A game-style language learning app for Kannada, Telugu and Marathi, taught from English or Hindi, in the spirit of Duolingo. Learners move along a winding level map from vowels and consonants to vowel signs, words and real sentences, with learn cards, quizzes, matching, word building, listening, unit tests, hearts, XP, streaks and a timed speed round. Bright yellow and red theme with chunky rounded buttons and a Kannada script chart.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.gstatic.com https://apis.google.com https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://*.googleapis.com https://*.firebaseapp.com https://www.google.com; frame-src https://*.firebaseapp.com https://accounts.google.com https://apis.google.com https://www.google.com; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script src="firebase-config.js"></script>
@@ -624,9 +624,232 @@ const TE=[
 కొంచెం నెమ్మదిగా మాట్లాడండి|konchem nemmadigaa maaTlaaDanDi|कॊंचॆं नॆम्मदिगा माट्लाडंडि|Please speak a little slowly.|थोड़ा धीरे बोलिए।
 రండి, కూర్చోండి|ranDi, koorchOnDi|रंडि, कूर्चोंडि|Come, please sit.|आइए, बैठिए।`)]}
 ];
+const PM=s=>P(s.trim().split('\n').map(r=>{const a=r.trim().split('|');return [a[0],a[1],a[0]].concat(a.slice(2)).join('|')}).join('\n'));
+const MR=[
+{kind:'let',c:'#e8a317',kn:'स्वर',en:'Vowels',hi:'स्वर',ls:[PM(`
+अ|a|a as in "about"|अ जैसा
+आ|aa|aa as in "father"|आ जैसा
+इ|i|i as in "sit"|इ जैसा
+ई|ii|ee as in "see"|ई जैसा
+उ|u|u as in "put"|उ जैसा
+ऊ|uu|oo as in "moon"|ऊ जैसा`),PM(`
+ऋ|ru|ru as in "rook" (used in Sanskrit words)|मराठी में "रु" जैसा बोलते हैं
+ए|e|e as in "they"|ए जैसा
+ऐ|ai|ai as in "aisle"|ऐ जैसा
+ओ|o|o as in "go"|ओ जैसा
+औ|au|au as in "out"|औ जैसा`),PM(`
+अं|am|a nasal "m" ending (anusvara)|अं जैसा (अनुस्वार)
+अः|ah|a soft breathy "h" (visarga)|अः जैसा (विसर्ग)
+ॲ|ae|a as in "cat" (English words like बॅट)|अंग्रेज़ी "cat" वाला ऍ
+ऑ|aw|o as in "hot" (English words like डॉक्टर)|अंग्रेज़ी "hot" वाला ऑ`)]},
+{kind:'let',c:'#d62839',kn:'व्यंजन १',en:'Consonants 1',hi:'व्यंजन 1',ls:[PM(`
+क|ka|k as in "kite"
+ख|kha|breathy k (k + h)
+ग|ga|g as in "go"
+घ|gha|breathy g (g + h)
+ङ|nga|ng as in "sing"|ङ (जैसे "अंग")`),PM(`
+च|cha|ch as in "chair"; before a, o, u often "ts" (चार = tsaar)|च — अ/ओ/उ से पहले अक्सर "त्स" (चार = त्सार)
+छ|chha|breathy ch
+ज|ja|j as in "jam"; before a, o, u often "dz" (जग = dzag)|ज — अ/ओ/उ से पहले अक्सर "द्ज़" (जग = द्ज़ग)
+झ|jha|breathy j
+ञ|nya|ny as in "canyon"`)]},
+{kind:'let',c:'#0f9e8e',kn:'व्यंजन २',en:'Consonants 2',hi:'व्यंजन 2',ls:[PM(`
+ट|Ta|hard t, tongue curled back
+ठ|Tha|breathy hard t
+ड|Da|hard d, tongue curled back
+ढ|Dha|breathy hard d
+ण|Na|hard n, tongue curled back (very common in Marathi)|ण — मराठी में बहुत आम`),PM(`
+त|ta|soft t, tongue on teeth
+थ|tha|breathy soft t
+द|da|soft d as in "the"
+ध|dha|breathy soft d
+न|na|n as in "nut"`),PM(`
+प|pa|p as in "pen"
+फ|pha|breathy p (often f)
+ब|ba|b as in "bat"
+भ|bha|breathy b
+म|ma|m as in "mat"`)]},
+{kind:'let',c:'#4c4cd6',kn:'व्यंजन ३',en:'Consonants 3',hi:'व्यंजन 3',ls:[PM(`
+य|ya|y as in "yes"
+र|ra|r as in "run" (light tap)
+ल|la|l as in "love"
+व|va|v / w as in "van"`),PM(`
+श|sha|sh as in "shoe"
+ष|Sha|sh with tongue curled back
+स|sa|s as in "sun"
+ह|ha|h as in "hat"
+ळ|La|l with tongue curled back (special to Marathi)|ळ — मराठी का ख़ास अक्षर`),PM(`
+क्ष|ksha|k + sh, as in क्षमा (kshamaa)|क्ष, जैसे क्षमा
+ज्ञ|dnya|said "dnya" in Marathi, as in ज्ञान (dnyaan)|ज्ञ — मराठी में "द्न्य" (ज्ञान = द्न्यान)`)]},
+{kind:'let',c:'#f27a1a',kn:'बाराखडी',en:'Vowel signs',hi:'मात्राएँ (बाराखडी)',ls:[PM(`
+का|kaa|ka + aa sign ा|क + ा
+कि|ki|ka + i sign ि|क + ि
+की|kii|ka + ii sign ी|क + ी
+कु|ku|ka + u sign ु|क + ु
+कू|kuu|ka + uu sign ू|क + ू`),PM(`
+कृ|kru|ka + ru sign ृ|क + ृ
+के|ke|ka + e sign े|क + े
+कै|kai|ka + ai sign ै|क + ै
+को|ko|ka + o sign ो|क + ो
+कौ|kau|ka + au sign ौ|क + ौ`),PM(`
+कं|kam|ka + anusvara ं|क + ं
+कः|kah|ka + visarga ः|क + ः
+कॅ|kae|ka + "cat" sign ॅ|क + ॅ
+कॉ|kaw|ka + "hot" sign ॉ|क + ॉ`),PM(`
+मा|maa|ma + aa|म + ा
+नी|nii|na + ii|न + ी
+रु|ru|ra + u|र + ु
+बे|be|ba + e|ब + े
+टो|To|Ta + o|ट + ो
+हू|huu|ha + uu|ह + ू`),PM(`
+पै|pai|pa + ai|प + ै
+गि|gi|ga + i|ग + ि
+दो|do|da + o|द + ो
+ली|lii|la + ii|ल + ी
+वे|ve|va + e|व + े
+सौ|sau|sa + au|स + ौ`)]},
+{kind:'let',c:'#d6338a',kn:'जोडाक्षरे',en:'Joined letters',hi:'जोडाक्षर',ls:[PM(`
+क्क|kka|double k, as in पक्का (pakkaa)|क्क, जैसे पक्का
+त्त|tta|double t, as in उत्तर (uttar)|त्त, जैसे उत्तर
+न्न|nna|double n, as in अन्न (anna)|न्न, जैसे अन्न
+ल्ल|lla|double l, as in गल्ली (gallee)|ल्ल, जैसे गल्ली
+स्त|sta|s + t, as in रस्ता (rastaa)|स्त, जैसे रस्ता
+द्ध|ddha|d + dh, as in शुद्ध (shuddha)|द्ध, जैसे शुद्ध`),PM(`
+ष्ट|shTa|sh + T, as in गोष्ट (goshTa)|ष्ट, जैसे गोष्ट
+स्व|swa|s + v, as in स्वयंपाक (swayampaak)|स्व, जैसे स्वयंपाक
+त्र|tra|t + r, as in मित्र (mitra)|त्र, जैसे मित्र
+प्र|pra|p + r, as in प्रश्न (prashna)|प्र, जैसे प्रश्न
+न्य|nya|n + y, as in धन्यवाद (dhanyavaad)|न्य, जैसे धन्यवाद
+म्ह|mha|m + h, as in आम्ही (aamhee)|म्ह, जैसे आम्ही`)]},
+{kind:'word',c:'#e8a317',kn:'नमस्कार',en:'Greetings',hi:'अभिवादन',ls:[PM(`
+नमस्कार|namaskaar|hello|नमस्ते
+हो|ho|yes|हाँ
+नाही|naahee|no|नहीं
+ठीक आहे|Theek aahe|okay|ठीक है
+धन्यवाद|dhanyavaad|thank you|धन्यवाद
+माफ करा|maaph karaa|sorry / excuse me|माफ़ कीजिए`),PM(`
+कसे आहात?|kase aahaat?|how are you?|आप कैसे हैं?
+मी ठीक आहे|mee Theek aahe|I am fine|मैं ठीक हूँ
+तुमचे नाव काय आहे?|tumche naav kaay aahe?|what is your name?|आपका नाम क्या है?
+माझे नाव|maajhe naav|my name is…|मेरा नाम… है
+पुन्हा भेटू|punhaa bheToo|see you again (goodbye)|फिर मिलेंगे
+मला माहीत नाही|malaa maaheet naahee|I don't know|मुझे पता नहीं`)]},
+{kind:'let',c:'#d62839',kn:'अंक',en:'Marathi digits',hi:'मराठी अंक',ls:[PM(`
+०|0|zero: शून्य (shoonya)|शून्य — मराठी में भी शून्य|शून्य|शून्य
+१|1|one: एक (ek)|एक — मराठी में एक|एक|एक
+२|2|two: दोन (don)|दो — मराठी में दोन|दोन|दोन
+३|3|three: तीन (teen)|तीन — मराठी में तीन|तीन|तीन
+४|4|four: चार (chaar)|चार — मराठी में चार|चार|चार`),PM(`
+५|5|five: पाच (paach)|पाँच — मराठी में पाच|पाच|पाच
+६|6|six: सहा (sahaa)|छह — मराठी में सहा|सहा|सहा
+७|7|seven: सात (saat)|सात — मराठी में सात|सात|सात
+८|8|eight: आठ (aaTh)|आठ — मराठी में आठ|आठ|आठ
+९|9|nine: नऊ (naoo)|नौ — मराठी में नऊ|नऊ|नऊ`)]},
+{kind:'word',c:'#0f9e8e',kn:'मोजणी',en:'Counting 1–10',hi:'गिनती 1–10',ls:[PM(`
+एक|ek|one|एक
+दोन|don|two|दो
+तीन|teen|three|तीन
+चार|chaar|four|चार
+पाच|paach|five|पाँच`),PM(`
+सहा|sahaa|six|छह
+सात|saat|seven|सात
+आठ|aaTh|eight|आठ
+नऊ|naoo|nine|नौ
+दहा|dahaa|ten|दस`)]},
+{kind:'word',c:'#4c4cd6',kn:'मी आणि तू',en:'Me and you',hi:'मैं और तुम',ls:[PM(`
+मी|mee|I|मैं
+तू|too|you (casual)|तू / तुम
+तुम्ही|tumhee|you (respectful)|आप
+आम्ही|aamhee|we|हम`),PM(`
+तो|to|he|वह (लड़का)
+ती|tee|she|वह (लड़की)
+ते|te|they / that|वे / वह
+हे|he|this|यह`)]},
+{kind:'word',c:'#f27a1a',kn:'कुटुंब',en:'Family',hi:'परिवार',ls:[PM(`
+आई|aaee|mother|माँ
+बाबा|baabaa|father|पिता / पापा
+दादा|daadaa|elder brother|बड़ा भाई
+ताई|taaee|elder sister|बड़ी बहन
+भाऊ|bhaaoo|brother|भाई
+बहीण|baheeN|sister|बहन`),PM(`
+मुलगा|mulgaa|son / boy|बेटा / लड़का
+मुलगी|mulgee|daughter / girl|बेटी / लड़की
+आजोबा|aajobaa|grandfather|दादा / नाना
+आजी|aajee|grandmother|दादी / नानी
+मित्र|mitra|friend|दोस्त
+घर|ghar|house / home|घर`)]},
+{kind:'word',c:'#d6338a',kn:'जेवण',en:'Food and drink',hi:'खाना-पीना',ls:[PM(`
+पाणी|paaNee|water|पानी
+दूध|doodh|milk|दूध
+जेवण|jevaN|meal|खाना (भोजन)
+भात|bhaat|cooked rice|भात (पका चावल)
+चहा|chahaa|tea|चाय
+कॉफी|kawphee|coffee|कॉफ़ी`),PM(`
+फळ|phaL|fruit|फल
+केळे|keLe|banana|केला
+मीठ|meeTh|salt|नमक
+साखर|saakhar|sugar|चीनी
+भाजी|bhaajee|vegetables / sabzi|सब्ज़ी
+पोळी|poLee|chapati / roti|रोटी`)]},
+{kind:'word',c:'#e8a317',kn:'रंग',en:'Colours',hi:'रंग',ls:[PM(`
+लाल|laal|red|लाल
+हिरवा|hirvaa|green|हरा
+निळा|niLaa|blue|नीला
+पिवळा|pivLaa|yellow|पीला`),PM(`
+पांढरा|paandhraa|white|सफ़ेद
+काळा|kaaLaa|black|काला
+नारिंगी|naaringee|orange|नारंगी`)]},
+{kind:'word',c:'#d62839',kn:'क्रियापदे',en:'Action words',hi:'क्रियाएँ',ls:[PM(`
+या|yaa|come (polite)|आइए
+जा|jaa|go|जाओ
+खा|khaa|eat|खाओ
+पी|pee|drink|पियो
+बघ|bagh|look / see|देखो`),PM(`
+कर|kar|do / make|करो
+बसा|basaa|please sit|बैठिए
+हवे|have|want / need|चाहिए
+नको|nako|don't want|नहीं चाहिए
+माहीत आहे|maaheet aahe|(I) know|पता है`)]},
+{kind:'word',c:'#0f9e8e',kn:'प्रश्न',en:'Questions and places',hi:'सवाल और जगहें',ls:[PM(`
+काय|kaay|what|क्या
+कोण|koN|who|कौन
+कुठे|kuThe|where|कहाँ
+केव्हा|kevhaa|when|कब
+किती|kitee|how much / how many|कितना
+का?|kaa?|why?|क्यों?`),PM(`
+उजवीकडे|ujveekaDe|to the right|दाईं ओर
+डावीकडे|Daaveekade|to the left|बाईं ओर
+सरळ|saraL|straight ahead|सीधे
+इथे|ithe|here|यहाँ
+तिथे|tithe|there|वहाँ
+दुकान|dukaan|shop|दुकान`)]},
+{kind:'word',c:'#4c4cd6',kn:'दिवस',en:'Days and time',hi:'दिन और समय',ls:[PM(`
+सोमवार|somvaar|Monday|सोमवार
+मंगळवार|mangaLvaar|Tuesday|मंगलवार
+बुधवार|budhvaar|Wednesday|बुधवार
+गुरुवार|guruvaar|Thursday|गुरुवार`),PM(`
+शुक्रवार|shukravaar|Friday|शुक्रवार
+शनिवार|shanivaar|Saturday|शनिवार
+रविवार|ravivaar|Sunday|रविवार`),PM(`
+आज|aaj|today|आज
+उद्या|udyaa|tomorrow|आने वाला कल
+काल|kaal|yesterday|बीता हुआ कल
+सकाळ|sakaaL|morning|सुबह
+रात्र|raatra|night|रात`)]},
+{kind:'sen',c:'#f27a1a',kn:'संभाषण',en:'Real conversations',hi:'असली बातचीत',ls:[PM(`
+मला पाणी हवे आहे|malaa paaNee have aahe|I want water.|मुझे पानी चाहिए।
+हे कितीला आहे?|he kiteelaa aahe?|How much is this?|यह कितने का है?
+दुकान कुठे आहे?|dukaan kuThe aahe?|Where is the shop?|दुकान कहाँ है?
+जेवण झाले का?|jevaN jhaale kaa?|Have you eaten?|खाना हो गया?`),PM(`
+मला थोडी मराठी येते|malaa thoDee maraaThee yete|I know a little Marathi.|मुझे थोड़ी मराठी आती है।
+तुम्हाला मराठी येते का?|tumhaalaa maraaThee yete kaa?|Do you know Marathi?|क्या आपको मराठी आती है?
+थोडे हळू बोला|thoDe haLoo bolaa|Please speak a little slowly.|थोड़ा धीरे बोलिए।
+या, बसा|yaa, basaa|Come, please sit.|आइए, बैठिए।`)]}
+];
 const COURSES={
  kn:{code:'kn',name:'Kannada',hname:'कन्नड़',native:'ಕನ್ನಡ',alpha:'ಕನ್ನಡ ವರ್ಣಮಾಲೆ',logo:'ಅ',units:KN,ak:/(?:[ಕ-ಹೞ](?:್[ಕ-ಹ])*(?:[ಾ-ೌೕೖೢೣ]|್)?|[ಅ-ಔೠೡ])[ಂಃ]?/gu},
- te:{code:'te',name:'Telugu',hname:'तेलुगु',native:'తెలుగు',alpha:'తెలుగు వర్ణమాల',logo:'అ',units:TE,ak:/(?:[క-హౘ-ౚ](?:్[క-హ])*(?:[ా-ౌౕౖౢౣ]|్)?|[అ-ఔౠౡ])[ఁ-ః]?/gu}};
+ te:{code:'te',name:'Telugu',hname:'तेलुगु',native:'తెలుగు',alpha:'తెలుగు వర్ణమాల',logo:'అ',units:TE,ak:/(?:[క-హౘ-ౚ](?:్[క-హ])*(?:[ా-ౌౕౖౢౣ]|్)?|[అ-ఔౠౡ])[ఁ-ః]?/gu},
+ mr:{code:'mr',name:'Marathi',hname:'मराठी',native:'मराठी',alpha:'मराठी वर्णमाला',logo:'अ',same:true,units:MR,ak:/(?:[\u0915-\u0939\u0958-\u095F\u0978-\u097F]\u093C?(?:\u094D[\u0915-\u0939\u0958-\u095F]\u093C?)*(?:[\u093E-\u094C\u0955-\u0957\u0962\u0963]|\u094D)?|[\u0904-\u0914\u0960\u0961\u0972-\u0977])[\u0900-\u0903]?/gu}};
 let C,UNITS,ALL,BYK,AK;
 function loadCourse(code){C=COURSES[code]||COURSES.kn;UNITS=C.units;AK=C.ak;ALL=[];UNITS.forEach((u,ui)=>u.ls.forEach((l,li)=>l.forEach(it=>{it.u=ui;it.l=li;ALL.push(it)})));BYK=new Map(ALL.map(i=>[i.k,i]))}
 
@@ -653,8 +876,8 @@ const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 const kindOf=it=>UNITS[it.u].kind;
-const lab=it=>kindOf(it)==='let'?(st.base==='en'?it.t:it.d):(st.base==='en'?it.e:it.h);
-const pron=it=>st.base==='en'?it.t:it.d;
+const lab=it=>kindOf(it)==='let'?(st.base==='en'||C.same?it.t:it.d):(st.base==='en'?it.e:it.h);
+const pron=it=>st.base==='en'||C.same?it.t:it.d;
 const hint=it=>st.base==='en'?it.e:it.h;
 const sOf=it=>(st.str[it.k]||{s:0}).s;
 const unitName=u=>UI_EN?u.en:u.hi;
@@ -807,7 +1030,7 @@ function rMe(){
   <div class="row"><b>${esc(t('sound'))}</b>${seg2('snd',st.sound,[[true,t('on')]].concat([[false,t('off')]]))}</div>
   <div class="row" style="flex-wrap:wrap"><div><b>${esc(t('voice'))}</b><div class="note" style="color:var(--ok);font-weight:700">${(()=>{const n=ALL.filter(hasRec).length;return n?`Native-speaker recordings: ${n} of ${ALL.length} items`:''})()}</div><div class="note">${ALL.filter(hasRec).length?'Other items use: ':''}${esc(vk==='kn'?t('kannadaVoice'):vk==='hi'?t('hindiVoice'):vk==='en'?'English voice':t('noVoice'))}${vk!=='kn'?' · '+esc(t('voiceTip')):''}</div></div><button class="spk" data-a="test-voice" aria-label="Test voice">${IC.spk}</button></div>
   <h3 style="margin:22px 0 4px">${esc(t('course'))}</h3><div class="langs">${Object.values(COURSES).map(c=>`<button data-a="course" data-v="${c.code}" style="display:flex;justify-content:space-between;align-items:center;border:2px solid ${c.code===st.course?'var(--ok)':'var(--line)'};border-radius:14px;padding:8px 14px;background:${c.code===st.course?'var(--okbg)':'var(--bg)'};min-height:48px"><b>${c.name}</b><span>${coursePct(c.code)}%</span></button>`).join('')}
-  ${['Tamil','Malayalam','Marathi'].map(a=>`<div><span>${a}</span><span class="note">${esc(t('soon'))}</span></div>`).join('')}</div>
+  ${['Tamil','Malayalam'].map(a=>`<div><span>${a}</span><span class="note">${esc(t('soon'))}</span></div>`).join('')}</div>
   ${accountHTML()}<button class="btn alt" style="margin-top:22px" data-a="reset">${esc(t('reset'))}</button></div>`;}
 function confirmReset(){
   const m=document.createElement('div');m.className='modal';m.innerHTML=`<div><b style="font-size:19px">${esc(t('resetQ'))}</b><button class="btn red" id="ry">${esc(t('yes'))}</button><button class="btn alt" id="rn">${esc(t('cancel'))}</button></div>`;
@@ -1067,7 +1290,7 @@ function switchCourse(code){
 }
 $('#hCourse').onclick=()=>{
   const m=document.createElement('div');m.className='modal';
-  m.innerHTML=`<div><b style="font-size:20px">${esc(t('course'))}</b>${Object.values(COURSES).map(c=>`<button class="btn ${c.code===st.course?'':'alt'}" data-c="${c.code}">${c.name} · ${coursePct(c.code)}%</button>`).join('')}<p class="note" style="margin:0">Tamil, Malayalam, Marathi · ${esc(t('soon'))}</p><button class="btn alt" data-c="">${esc(t('cancel'))}</button></div>`;
+  m.innerHTML=`<div><b style="font-size:20px">${esc(t('course'))}</b>${Object.values(COURSES).map(c=>`<button class="btn ${c.code===st.course?'':'alt'}" data-c="${c.code}">${c.name} · ${coursePct(c.code)}%</button>`).join('')}<p class="note" style="margin:0">Tamil, Malayalam · ${esc(t('soon'))}</p><button class="btn alt" data-c="">${esc(t('cancel'))}</button></div>`;
   document.body.appendChild(m);m.onclick=e=>{const b=e.target.closest('[data-c]');if(b){m.remove();if(b.dataset.c)switchCourse(b.dataset.c)}else if(e.target===m)m.remove()};
 };
 

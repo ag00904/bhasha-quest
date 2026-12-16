@@ -19,7 +19,7 @@ src=open('index.html',encoding='utf-8').read()
 def block(name):
     i=src.index('const %s=['%name); j=src.index('\n];',i); return src[i:j]
 items={}
-for code,name in (('kn','KN'),('te','TE')):
+for code,name in (('kn','KN'),('te','TE'),('mr','MR')):
     b=block(name); units=re.split(r"\n\{kind:'",b)[1:]
     out=[]
     for u in units:
@@ -27,7 +27,7 @@ for code,name in (('kn','KN'),('te','TE')):
         for row in re.findall(r'^([^|`\n]+)\|([^|\n]*)\|',u,re.M):
             out.append({'k':row[0].strip(),'t':row[1],'kind':kind,'unit':title})
     items[code]=out
-Q={'kn':'Q33673','te':'Q8097'}
+Q={'kn':'Q33673','te':'Q8097','mr':'Q1571'}
 API='https://commons.wikimedia.org/w/api.php?'
 def commons(code,word):
     w=re.sub(r'[?!.,।]','',word).strip()
@@ -36,16 +36,17 @@ def commons(code,word):
     try: res=json.loads(get(API+q))['query']['search']
     except Exception: return []
     return [r['title'] for r in res if r['title'].endswith('-%s.wav'%w)]
-slr={'kn':79,'te':66}
+slr={'kn':79,'te':66,'mr':64}
 def corpus(code):
     lines=[]
     for g in ('female','male'):
-        t=get('https://www.openslr.org/resources/%d/line_index_%s.tsv'%(slr[code],g)).decode('utf-8')
+        try: t=get('https://www.openslr.org/resources/%d/line_index_%s.tsv'%(slr[code],g)).decode('utf-8')
+        except Exception: t=''
         lines+= [l.split('\t',1)[1] for l in t.splitlines() if '\t' in l]
     return lines
 report={}
 for code,its in items.items():
-    lines=corpus(code); toks=collections.Counter(tok for l in lines for tok in re.findall(r'[ఀ-೿]+',l))
+    lines=corpus(code); toks=collections.Counter(tok for l in lines for tok in re.findall(r'[ऀ-෿]+',l))
     rows=[]
     for it in its:
         w=re.sub(r'[?!.,।]','',it['k']).strip()
